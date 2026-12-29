@@ -1,6 +1,8 @@
 # INFRAWISE
 ### Intelligent Electricity Infrastructure Analytics & Grid Resilience Platform
 
+LINK: https://infrawise.vercel.app/
+
 INFRAWISE is an electricity infrastructure analytics platform designed to transform historical power-system datasets into actionable intelligence. It combines data engineering, statistical analysis, reliability assessment, geospatial analytics, anomaly detection, and predictive modelling to support evidence-based electricity infrastructure planning.
 
 The platform brings together India-focused electricity analytics and global energy datasets through a unified backend and an interactive web interface.
