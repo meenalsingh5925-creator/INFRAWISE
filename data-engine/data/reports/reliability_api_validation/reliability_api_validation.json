@@ -1,0 +1,72 @@
+{
+    "application": "INFRAWISE",
+    "module": "Reliability API",
+    "base_url": "http://127.0.0.1:8000/api/reliability",
+    "generated_at_utc": "2026-12-29T17:01:55.780620+00:00",
+    "total_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Reliability API overview",
+            "status": "PASS",
+            "details": "HTTP 200; registered=7; available=7"
+        },
+        {
+            "test": "Complete reliability catalog",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=7"
+        },
+        {
+            "test": "Dataset access: annual_summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=14; returned=5"
+        },
+        {
+            "test": "Dataset access: monthly_trends",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=166; returned=5"
+        },
+        {
+            "test": "Dataset access: national_monthly",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=166; returned=5"
+        },
+        {
+            "test": "Dataset access: regional_summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=5; returned=5"
+        },
+        {
+            "test": "Dataset access: anomaly_register",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=1; returned=1"
+        },
+        {
+            "test": "Dataset access: seasonal_summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=4; returned=4"
+        },
+        {
+            "test": "Dataset access: state_summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=36; returned=5"
+        },
+        {
+            "test": "State reliability metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=36; columns=10; validated_columns=10"
+        },
+        {
+            "test": "Pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3; offset=2"
+        },
+        {
+            "test": "Invalid dataset handling",
+            "status": "PASS",
+            "details": "HTTP 404; expected HTTP 404"
+        }
+    ]
+}

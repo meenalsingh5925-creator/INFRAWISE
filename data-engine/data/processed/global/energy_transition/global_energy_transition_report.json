@@ -1,0 +1,32 @@
+{
+    "module": "INFRAWISE Global Energy Transition Analyzer",
+    "status": "SUCCESS",
+    "input_records": 104169,
+    "country_records": 97903,
+    "transition_records": 17737,
+    "unique_countries_or_economies": 209,
+    "transition_categories": [
+        "Renewables",
+        "Fossil",
+        "Clean"
+    ],
+    "duplicate_transition_keys": 0,
+    "india": {
+        "records": 123,
+        "first_year": 1985,
+        "last_year": 2025
+    },
+    "methodology": [
+        "Uses Ember's published Renewables, Fossil and Clean categories.",
+        "Transition categories are kept separate and never summed.",
+        "Country/economy records are analysed separately from regional records.",
+        "Latest observations are selected independently for each country and category.",
+        "Country rankings are descriptive, not performance scores.",
+        "Year-to-year share changes are expressed in percentage points.",
+        "Generation changes are expressed in TWh.",
+        "Missing observations are not imputed.",
+        "Different latest observation years must be considered when comparing countries.",
+        "Clean electricity is not synonymous with renewable electricity because it includes nuclear generation."
+    ],
+    "output_directory": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed/global/energy_transition"
+}

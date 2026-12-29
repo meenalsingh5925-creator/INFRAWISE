@@ -1,0 +1,69 @@
+{
+    "module": "India Demand and Supply Intelligence",
+    "data_scope": "India",
+    "source_files_inspected": 1,
+    "demand_data_available": false,
+    "supply_data_available": false,
+    "deficit_data_available": false,
+    "available_fields": {
+        "demand": [],
+        "supply": [],
+        "deficit": [],
+        "generation": [
+            "PROGRAM_GENERATION",
+            "ACTUAL GENERATION"
+        ]
+    },
+    "file_inventory": [
+        {
+            "file": "india_station_wise_power_generation.csv",
+            "columns": [
+                "REGION_NM",
+                "MON_YR",
+                "REGION",
+                "STATE",
+                "SECTOR",
+                "CATEGORY",
+                "FUEL",
+                "UTILITY",
+                "STATION",
+                "INST_CAP",
+                "PROGRAM_GENERATION",
+                "ACTUAL GENERATION"
+            ],
+            "row_sample_available": true,
+            "classified_fields": {
+                "demand": [],
+                "supply": [],
+                "deficit": [],
+                "generation": [
+                    "PROGRAM_GENERATION",
+                    "ACTUAL GENERATION"
+                ]
+            }
+        }
+    ],
+    "generation_analysis": {
+        "status": "GENERATION_DATA_AVAILABLE",
+        "records": 458,
+        "available_fields": {
+            "demand": [],
+            "supply": [],
+            "deficit": [],
+            "generation": [
+                "program_generation",
+                "actual_generation",
+                "generation_variance",
+                "generation_achievement_pct"
+            ]
+        },
+        "total_actual_generation": 98067.84,
+        "demand_analysis": "NOT_POSSIBLE_WITH_GENERATION_ONLY_DATA"
+    },
+    "limitations": [
+        "Generation is not equivalent to electricity demand.",
+        "Demand and supply comparisons require compatible time periods and units.",
+        "No demand indicators will be estimated from generation alone.",
+        "Additional official demand and availability datasets are required."
+    ]
+}

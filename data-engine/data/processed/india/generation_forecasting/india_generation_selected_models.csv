@@ -1,0 +1,9 @@
+electricity_source,selected_model,validation_wape_pct,validation_mae_twh,validation_rmse_twh,validation_origins,confidence,validation_method
+Bioenergy,Damped linear trend recent ten years,19.277700405984515,2.8284900690424353,3.597800456565059,26,MODERATE,"Rolling-origin, up to five-year horizon"
+Hydro,Linear trend all history,10.419863773069935,13.488435505260732,16.163512330132157,26,MODERATE,"Rolling-origin, up to five-year horizon"
+Solar,Damped linear trend recent ten years,45.47537242546151,16.46402510057389,30.463030030176615,26,LOW,"Rolling-origin, up to five-year horizon"
+Wind,Linear trend recent ten years,16.188899120904082,6.208062373737374,7.664029512672402,26,MODERATE,"Rolling-origin, up to five-year horizon"
+Coal,Linear trend recent ten years,7.860495821293272,71.09206727272473,97.0502607530086,26,HIGH,"Rolling-origin, up to five-year horizon"
+Gas,Damped linear trend recent ten years,19.32534935622018,14.422194187620086,21.802755060262964,26,MODERATE,"Rolling-origin, up to five-year horizon"
+Other fossil,Last observation,35.57358143543489,4.567858333333334,6.113199521663485,26,LOW,"Rolling-origin, up to five-year horizon"
+Nuclear,Damped linear trend recent ten years,13.340730672798323,4.386052034391914,6.20884793499446,26,MODERATE,"Rolling-origin, up to five-year horizon"

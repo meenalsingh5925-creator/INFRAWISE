@@ -1,0 +1,3 @@
+year,type,total_generation_twh,renewable_generation_twh,renewable_share_pct
+2025,Actual historical,2092.8869999999997,514.049,24.561717856721362
+2026,V3 rolling-validation baseline,2174.031963540282,515.1454447524029,23.6953942440441

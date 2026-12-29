@@ -1,0 +1,628 @@
+area,electricity_source,first_year,last_year,observations,available_share_values
+Afghanistan,Clean,2000,2024,25,25
+Afghanistan,Fossil,2000,2024,25,25
+Afghanistan,Renewables,2000,2024,25,25
+Albania,Clean,2000,2025,26,26
+Albania,Fossil,2000,2025,26,26
+Albania,Renewables,2000,2025,26,26
+Algeria,Clean,2000,2024,25,25
+Algeria,Fossil,2000,2024,25,25
+Algeria,Renewables,2000,2024,25,25
+American Samoa,Clean,2000,2024,25,25
+American Samoa,Fossil,2000,2024,25,25
+American Samoa,Renewables,2000,2024,25,25
+Angola,Clean,2000,2024,25,25
+Angola,Fossil,2000,2024,25,25
+Angola,Renewables,2000,2024,25,25
+Antigua and Barbuda,Clean,2000,2024,25,25
+Antigua and Barbuda,Fossil,2000,2024,25,25
+Antigua and Barbuda,Renewables,2000,2024,25,25
+Argentina,Clean,1985,2025,41,41
+Argentina,Fossil,1985,2025,41,41
+Argentina,Renewables,1985,2025,41,41
+Armenia,Clean,2000,2025,26,26
+Armenia,Fossil,2000,2025,26,26
+Armenia,Renewables,2000,2025,26,26
+Aruba,Clean,2000,2024,25,25
+Aruba,Fossil,2000,2024,25,25
+Aruba,Renewables,2000,2024,25,25
+Australia,Clean,1985,2025,41,41
+Australia,Fossil,1985,2025,41,41
+Australia,Renewables,1985,2025,41,41
+Austria,Clean,1990,2025,36,36
+Austria,Fossil,1990,2025,36,36
+Austria,Renewables,1990,2025,36,36
+Azerbaijan,Clean,2000,2025,26,26
+Azerbaijan,Fossil,2000,2025,26,26
+Azerbaijan,Renewables,2000,2025,26,26
+Bahamas,Clean,2000,2024,25,25
+Bahamas,Fossil,2000,2024,25,25
+Bahamas,Renewables,2000,2024,25,25
+Bahrain,Clean,2000,2024,25,25
+Bahrain,Fossil,2000,2024,25,25
+Bahrain,Renewables,2000,2024,25,25
+Bangladesh,Clean,2000,2025,26,26
+Bangladesh,Fossil,2000,2025,26,26
+Bangladesh,Renewables,2000,2025,26,26
+Barbados,Clean,2000,2024,25,25
+Barbados,Fossil,2000,2024,25,25
+Barbados,Renewables,2000,2024,25,25
+Belarus,Clean,2000,2025,26,26
+Belarus,Fossil,2000,2025,26,26
+Belarus,Renewables,2000,2025,26,26
+Belgium,Clean,1990,2025,36,36
+Belgium,Fossil,1990,2025,36,36
+Belgium,Renewables,1990,2025,36,36
+Belize,Clean,2000,2024,25,25
+Belize,Fossil,2000,2024,25,25
+Belize,Renewables,2000,2024,25,25
+Benin,Clean,2000,2024,25,25
+Benin,Fossil,2000,2024,25,25
+Benin,Renewables,2000,2024,25,25
+Bhutan,Clean,2000,2024,25,25
+Bhutan,Fossil,2000,2024,25,25
+Bhutan,Renewables,2000,2024,25,25
+Bolivia,Clean,2000,2025,26,26
+Bolivia,Fossil,2000,2025,26,26
+Bolivia,Renewables,2000,2025,26,26
+Bosnia Herzegovina,Clean,2000,2025,26,26
+Bosnia Herzegovina,Fossil,2000,2025,26,26
+Bosnia Herzegovina,Renewables,2000,2025,26,26
+Botswana,Clean,2000,2024,25,25
+Botswana,Fossil,2000,2024,25,25
+Botswana,Renewables,2000,2024,25,25
+Brazil,Clean,1985,2025,41,41
+Brazil,Fossil,1985,2025,41,41
+Brazil,Renewables,1985,2025,41,41
+Brunei Darussalam,Clean,2000,2024,25,25
+Brunei Darussalam,Fossil,2000,2024,25,25
+Brunei Darussalam,Renewables,2000,2024,25,25
+Bulgaria,Clean,1990,2025,36,36
+Bulgaria,Fossil,1990,2025,36,36
+Bulgaria,Renewables,1990,2025,36,36
+Burkina Faso,Clean,2000,2024,25,25
+Burkina Faso,Fossil,2000,2024,25,25
+Burkina Faso,Renewables,2000,2024,25,25
+Burundi,Clean,2000,2024,25,25
+Burundi,Fossil,2000,2024,25,25
+Burundi,Renewables,2000,2024,25,25
+Cabo Verde,Clean,2000,2024,25,25
+Cabo Verde,Fossil,2000,2024,25,25
+Cabo Verde,Renewables,2000,2024,25,25
+Cambodia,Clean,2000,2025,26,26
+Cambodia,Fossil,2000,2025,26,26
+Cambodia,Renewables,2000,2025,26,26
+Cameroon,Clean,2000,2024,25,25
+Cameroon,Fossil,2000,2024,25,25
+Cameroon,Renewables,2000,2024,25,25
+Canada,Clean,1985,2025,41,41
+Canada,Fossil,1985,2025,41,41
+Canada,Renewables,1985,2025,41,41
+Cayman Islands,Clean,2000,2024,25,25
+Cayman Islands,Fossil,2000,2024,25,25
+Cayman Islands,Renewables,2000,2024,25,25
+Central African Republic,Clean,2000,2023,24,24
+Central African Republic,Fossil,2000,2023,24,24
+Central African Republic,Renewables,2000,2023,24,24
+Chad,Clean,2000,2024,25,25
+Chad,Fossil,2000,2024,25,25
+Chad,Renewables,2000,2024,25,25
+Chile,Clean,2000,2025,26,26
+Chile,Fossil,2000,2025,26,26
+Chile,Renewables,2000,2025,26,26
+China,Clean,1985,2025,41,41
+China,Fossil,1985,2025,41,41
+China,Renewables,1985,2025,41,41
+Colombia,Clean,2000,2025,26,26
+Colombia,Fossil,2000,2025,26,26
+Colombia,Renewables,2000,2025,26,26
+Comoros,Clean,2000,2023,24,24
+Comoros,Fossil,2000,2023,24,24
+Comoros,Renewables,2000,2023,24,24
+Congo,Clean,2000,2024,25,25
+Congo,Fossil,2000,2024,25,25
+Congo,Renewables,2000,2024,25,25
+Congo (DRC),Clean,2000,2024,25,25
+Congo (DRC),Fossil,2000,2024,25,25
+Congo (DRC),Renewables,2000,2024,25,25
+Cook Islands (the),Clean,2000,2024,25,25
+Cook Islands (the),Fossil,2000,2024,25,25
+Cook Islands (the),Renewables,2000,2024,25,25
+Costa Rica,Clean,2000,2025,26,26
+Costa Rica,Fossil,2000,2025,26,26
+Costa Rica,Renewables,2000,2025,26,26
+Cote d'Ivoire,Clean,2000,2024,25,25
+Cote d'Ivoire,Fossil,2000,2024,25,25
+Cote d'Ivoire,Renewables,2000,2024,25,25
+Croatia,Clean,1990,2025,36,36
+Croatia,Fossil,1990,2025,36,36
+Croatia,Renewables,1990,2025,36,36
+Cuba,Clean,2000,2024,25,25
+Cuba,Fossil,2000,2024,25,25
+Cuba,Renewables,2000,2024,25,25
+Cyprus,Clean,1990,2025,36,36
+Cyprus,Fossil,1990,2025,36,36
+Cyprus,Renewables,1990,2025,36,36
+Czechia,Clean,1990,2025,36,36
+Czechia,Fossil,1990,2025,36,36
+Czechia,Renewables,1990,2025,36,36
+Denmark,Clean,1990,2025,36,36
+Denmark,Fossil,1990,2025,36,36
+Denmark,Renewables,1990,2025,36,36
+Djibouti,Clean,2000,2024,25,25
+Djibouti,Fossil,2000,2024,25,25
+Djibouti,Renewables,2000,2024,25,25
+Dominica,Clean,2000,2023,24,24
+Dominica,Fossil,2000,2023,24,24
+Dominica,Renewables,2000,2023,24,24
+Dominican Republic,Clean,2000,2025,26,26
+Dominican Republic,Fossil,2000,2025,26,26
+Dominican Republic,Renewables,2000,2025,26,26
+Ecuador,Clean,2000,2025,26,26
+Ecuador,Fossil,2000,2025,26,26
+Ecuador,Renewables,2000,2025,26,26
+Egypt,Clean,1985,2025,41,41
+Egypt,Fossil,1985,2025,41,41
+Egypt,Renewables,1985,2025,41,41
+El Salvador,Clean,2000,2025,26,26
+El Salvador,Fossil,2000,2025,26,26
+El Salvador,Renewables,2000,2025,26,26
+Equatorial Guinea,Clean,2000,2024,25,25
+Equatorial Guinea,Fossil,2000,2024,25,25
+Equatorial Guinea,Renewables,2000,2024,25,25
+Eritrea,Clean,2000,2024,25,25
+Eritrea,Fossil,2000,2024,25,25
+Eritrea,Renewables,2000,2024,25,25
+Estonia,Clean,1990,2025,36,36
+Estonia,Fossil,1990,2025,36,36
+Estonia,Renewables,1990,2025,36,36
+Eswatini,Clean,2000,2024,25,25
+Eswatini,Fossil,2000,2024,25,25
+Eswatini,Renewables,2000,2024,25,25
+Ethiopia,Clean,2000,2025,26,26
+Ethiopia,Fossil,2000,2025,26,26
+Ethiopia,Renewables,2000,2025,26,26
+Falkland Islands (Malvinas),Clean,2000,2023,24,24
+Falkland Islands (Malvinas),Fossil,2000,2023,24,24
+Falkland Islands (Malvinas),Renewables,2000,2023,24,24
+Faroe Islands,Clean,2000,2023,24,24
+Faroe Islands,Fossil,2000,2023,24,24
+Faroe Islands,Renewables,2000,2023,24,24
+Fiji,Clean,2000,2024,25,25
+Fiji,Fossil,2000,2024,25,25
+Fiji,Renewables,2000,2024,25,25
+Finland,Clean,1990,2025,36,36
+Finland,Fossil,1990,2025,36,36
+Finland,Renewables,1990,2025,36,36
+France,Clean,1990,2025,36,36
+France,Fossil,1990,2025,36,36
+France,Renewables,1990,2025,36,36
+French Guiana,Clean,2000,2023,24,24
+French Guiana,Fossil,2000,2023,24,24
+French Guiana,Renewables,2000,2023,24,24
+French Polynesia,Clean,2000,2024,25,25
+French Polynesia,Fossil,2000,2024,25,25
+French Polynesia,Renewables,2000,2024,25,25
+Gabon,Clean,2000,2024,25,25
+Gabon,Fossil,2000,2024,25,25
+Gabon,Renewables,2000,2024,25,25
+Gambia,Clean,2000,2024,25,25
+Gambia,Fossil,2000,2024,25,25
+Gambia,Renewables,2000,2024,25,25
+Georgia,Clean,2000,2025,26,26
+Georgia,Fossil,2000,2025,26,26
+Georgia,Renewables,2000,2025,26,26
+Germany,Clean,1990,2025,36,36
+Germany,Fossil,1985,2025,41,41
+Germany,Renewables,1990,2025,36,36
+Ghana,Clean,2000,2024,25,25
+Ghana,Fossil,2000,2024,25,25
+Ghana,Renewables,2000,2024,25,25
+Greece,Clean,1990,2025,36,36
+Greece,Fossil,1990,2025,36,36
+Greece,Renewables,1990,2025,36,36
+Greenland,Clean,2000,2024,25,25
+Greenland,Fossil,2000,2024,25,25
+Greenland,Renewables,2000,2024,25,25
+Grenada,Clean,2000,2024,25,25
+Grenada,Fossil,2000,2024,25,25
+Grenada,Renewables,2000,2024,25,25
+Guadeloupe,Clean,2000,2023,24,24
+Guadeloupe,Fossil,2000,2023,24,24
+Guadeloupe,Renewables,2000,2023,24,24
+Guam,Clean,2000,2024,25,25
+Guam,Fossil,2000,2024,25,25
+Guam,Renewables,2000,2024,25,25
+Guatemala,Clean,2000,2024,25,25
+Guatemala,Fossil,2000,2024,25,25
+Guatemala,Renewables,2000,2024,25,25
+Guinea,Clean,2000,2024,25,25
+Guinea,Fossil,2000,2024,25,25
+Guinea,Renewables,2000,2024,25,25
+Guinea-Bissau,Clean,2000,2024,25,25
+Guinea-Bissau,Fossil,2000,2024,25,25
+Guinea-Bissau,Renewables,2000,2024,25,25
+Guyana,Clean,2000,2024,25,25
+Guyana,Fossil,2000,2024,25,25
+Guyana,Renewables,2000,2024,25,25
+Haiti,Clean,2000,2024,25,25
+Haiti,Fossil,2000,2024,25,25
+Haiti,Renewables,2000,2024,25,25
+Honduras,Clean,2000,2024,25,25
+Honduras,Fossil,2000,2024,25,25
+Honduras,Renewables,2000,2024,25,25
+Hong Kong (SAR of China),Clean,2000,2024,25,25
+Hong Kong (SAR of China),Fossil,2000,2024,25,25
+Hong Kong (SAR of China),Renewables,2000,2024,25,25
+Hungary,Clean,1990,2025,36,36
+Hungary,Fossil,1990,2025,36,36
+Hungary,Renewables,1990,2025,36,36
+Iceland,Clean,2000,2025,26,26
+Iceland,Fossil,2000,2025,26,26
+Iceland,Renewables,2000,2025,26,26
+India,Clean,1985,2025,41,41
+India,Fossil,1985,2025,41,41
+India,Renewables,1985,2025,41,41
+Indonesia,Clean,2000,2025,26,26
+Indonesia,Fossil,2000,2025,26,26
+Indonesia,Renewables,2000,2025,26,26
+Iran,Clean,1985,2025,41,41
+Iran,Fossil,1985,2025,41,41
+Iran,Renewables,1985,2025,41,41
+Iraq,Clean,2000,2024,25,25
+Iraq,Fossil,2000,2024,25,25
+Iraq,Renewables,2000,2024,25,25
+Ireland,Clean,1990,2025,36,36
+Ireland,Fossil,1990,2025,36,36
+Ireland,Renewables,1990,2025,36,36
+Israel,Clean,2000,2025,26,26
+Israel,Fossil,2000,2025,26,26
+Israel,Renewables,2000,2025,26,26
+Italy,Clean,1990,2025,36,36
+Italy,Fossil,1990,2025,36,36
+Italy,Renewables,1990,2025,36,36
+Jamaica,Clean,2000,2024,25,25
+Jamaica,Fossil,2000,2024,25,25
+Jamaica,Renewables,2000,2024,25,25
+Japan,Clean,1985,2025,41,41
+Japan,Fossil,1985,2025,41,41
+Japan,Renewables,1985,2025,41,41
+Jordan,Clean,2000,2024,25,25
+Jordan,Fossil,2000,2024,25,25
+Jordan,Renewables,2000,2024,25,25
+Kazakhstan,Clean,1985,2025,41,41
+Kazakhstan,Fossil,1985,2025,41,41
+Kazakhstan,Renewables,1985,2025,41,41
+Kenya,Clean,2000,2025,26,26
+Kenya,Fossil,2000,2025,26,26
+Kenya,Renewables,2000,2025,26,26
+Kiribati,Clean,2000,2024,25,25
+Kiribati,Fossil,2000,2024,25,25
+Kiribati,Renewables,2000,2024,25,25
+Kosovo,Clean,2000,2025,26,26
+Kosovo,Fossil,2000,2025,26,26
+Kosovo,Renewables,2000,2025,26,26
+Kuwait,Clean,2000,2025,26,26
+Kuwait,Fossil,2000,2025,26,26
+Kuwait,Renewables,2000,2025,26,26
+Kyrgyzstan,Clean,2000,2025,26,26
+Kyrgyzstan,Fossil,2000,2025,26,26
+Kyrgyzstan,Renewables,2000,2025,26,26
+Lao PDR,Clean,2000,2024,25,25
+Lao PDR,Fossil,2000,2024,25,25
+Lao PDR,Renewables,2000,2024,25,25
+Latvia,Clean,1990,2025,36,36
+Latvia,Fossil,1990,2025,36,36
+Latvia,Renewables,1990,2025,36,36
+Lebanon,Clean,2000,2024,25,25
+Lebanon,Fossil,2000,2024,25,25
+Lebanon,Renewables,2000,2024,25,25
+Lesotho,Clean,2000,2024,25,25
+Lesotho,Fossil,2000,2024,25,25
+Lesotho,Renewables,2000,2024,25,25
+Liberia,Clean,2000,2024,25,25
+Liberia,Fossil,2000,2024,25,25
+Liberia,Renewables,2000,2024,25,25
+Libya,Clean,2000,2024,25,25
+Libya,Fossil,2000,2024,25,25
+Libya,Renewables,2000,2024,25,25
+Lithuania,Clean,1990,2025,36,36
+Lithuania,Fossil,1990,2025,36,36
+Lithuania,Renewables,1990,2025,36,36
+Luxembourg,Clean,1990,2025,36,36
+Luxembourg,Fossil,1990,2025,36,36
+Luxembourg,Renewables,1990,2025,36,36
+Macao (SAR of China),Clean,2000,2024,25,25
+Macao (SAR of China),Fossil,2000,2024,25,25
+Macao (SAR of China),Renewables,2000,2024,25,25
+Madagascar,Clean,2000,2024,25,25
+Madagascar,Fossil,2000,2024,25,25
+Madagascar,Renewables,2000,2024,25,25
+Malawi,Clean,2000,2024,25,25
+Malawi,Fossil,2000,2024,25,25
+Malawi,Renewables,2000,2024,25,25
+Malaysia,Clean,1985,2025,41,41
+Malaysia,Fossil,1985,2025,41,41
+Malaysia,Renewables,1985,2025,41,41
+Maldives,Clean,2000,2024,25,25
+Maldives,Fossil,2000,2024,25,25
+Maldives,Renewables,2000,2024,25,25
+Mali,Clean,2000,2024,25,25
+Mali,Fossil,2000,2024,25,25
+Mali,Renewables,2000,2024,25,25
+Malta,Clean,1990,2025,36,36
+Malta,Fossil,1990,2025,36,36
+Malta,Renewables,1990,2025,36,36
+Martinique,Clean,2002,2023,22,22
+Martinique,Fossil,2000,2023,24,24
+Martinique,Renewables,2002,2023,22,22
+Mauritania,Clean,2000,2024,25,25
+Mauritania,Fossil,2000,2024,25,25
+Mauritania,Renewables,2000,2024,25,25
+Mauritius,Clean,2000,2024,25,25
+Mauritius,Fossil,2000,2024,25,25
+Mauritius,Renewables,2000,2024,25,25
+Mexico,Clean,1985,2025,41,41
+Mexico,Fossil,1985,2025,41,41
+Mexico,Renewables,1985,2025,41,41
+Moldova,Clean,2000,2025,26,26
+Moldova,Fossil,2000,2025,26,26
+Moldova,Renewables,2000,2025,26,26
+Mongolia,Clean,2000,2025,26,26
+Mongolia,Fossil,2000,2025,26,26
+Mongolia,Renewables,2000,2025,26,26
+Montenegro,Clean,2005,2025,21,21
+Montenegro,Fossil,2005,2025,21,21
+Montenegro,Renewables,2005,2025,21,21
+Montserrat,Clean,2000,2024,25,25
+Montserrat,Fossil,2000,2024,25,25
+Montserrat,Renewables,2000,2024,25,25
+Morocco,Clean,2000,2025,26,26
+Morocco,Fossil,2000,2025,26,26
+Morocco,Renewables,2000,2025,26,26
+Mozambique,Clean,2000,2024,25,25
+Mozambique,Fossil,2000,2024,25,25
+Mozambique,Renewables,2000,2024,25,25
+Myanmar,Clean,2000,2024,25,25
+Myanmar,Fossil,2000,2024,25,25
+Myanmar,Renewables,2000,2024,25,25
+Namibia,Clean,2000,2024,25,25
+Namibia,Fossil,2000,2024,25,25
+Namibia,Renewables,2000,2024,25,25
+Nauru,Clean,2000,2024,25,25
+Nauru,Fossil,2000,2024,25,25
+Nauru,Renewables,2000,2024,25,25
+Nepal,Clean,2000,2024,25,25
+Nepal,Fossil,2000,2024,25,25
+Nepal,Renewables,2000,2024,25,25
+Netherlands,Clean,1990,2025,36,36
+Netherlands,Fossil,1990,2025,36,36
+Netherlands,Renewables,1990,2025,36,36
+New Caledonia,Clean,2000,2024,25,25
+New Caledonia,Fossil,2000,2024,25,25
+New Caledonia,Renewables,2000,2024,25,25
+New Zealand,Clean,2000,2025,26,26
+New Zealand,Fossil,2000,2025,26,26
+New Zealand,Renewables,2000,2025,26,26
+Nicaragua,Clean,2000,2024,25,25
+Nicaragua,Fossil,2000,2024,25,25
+Nicaragua,Renewables,2000,2024,25,25
+Niger,Clean,2000,2024,25,25
+Niger,Fossil,2000,2024,25,25
+Niger,Renewables,2000,2024,25,25
+Nigeria,Clean,2000,2025,26,26
+Nigeria,Fossil,2000,2025,26,26
+Nigeria,Renewables,2000,2025,26,26
+North Korea,Clean,2000,2024,25,25
+North Korea,Fossil,2000,2024,25,25
+North Korea,Renewables,2000,2024,25,25
+North Macedonia,Clean,1990,2025,36,36
+North Macedonia,Fossil,1990,2025,36,36
+North Macedonia,Renewables,1990,2025,36,36
+Norway,Clean,1990,2025,36,36
+Norway,Fossil,1990,2025,36,36
+Norway,Renewables,1990,2025,36,36
+Oman,Clean,2000,2025,26,26
+Oman,Fossil,2000,2025,26,26
+Oman,Renewables,2000,2025,26,26
+Pakistan,Clean,2000,2025,26,26
+Pakistan,Fossil,2000,2025,26,26
+Pakistan,Renewables,2000,2025,26,26
+Palestine (State of),Clean,2000,2024,25,25
+Palestine (State of),Fossil,2000,2024,25,25
+Palestine (State of),Renewables,2000,2024,25,25
+Panama,Clean,2000,2024,25,25
+Panama,Fossil,2000,2024,25,25
+Panama,Renewables,2000,2024,25,25
+Papua New Guinea,Clean,2000,2024,25,25
+Papua New Guinea,Fossil,2000,2024,25,25
+Papua New Guinea,Renewables,2000,2024,25,25
+Paraguay,Clean,2000,2025,26,26
+Paraguay,Fossil,2000,2025,26,26
+Paraguay,Renewables,2000,2025,26,26
+Peru,Clean,2000,2025,26,26
+Peru,Fossil,2000,2025,26,26
+Peru,Renewables,2000,2025,26,26
+Poland,Clean,1990,2025,36,36
+Poland,Fossil,1990,2025,36,36
+Poland,Renewables,1990,2025,36,36
+Portugal,Clean,1990,2025,36,36
+Portugal,Fossil,1990,2025,36,36
+Portugal,Renewables,1990,2025,36,36
+Puerto Rico,Clean,2000,2025,26,26
+Puerto Rico,Fossil,2000,2025,26,26
+Puerto Rico,Renewables,2000,2025,26,26
+Qatar,Clean,2000,2024,25,25
+Qatar,Fossil,2000,2024,25,25
+Qatar,Renewables,2000,2024,25,25
+Reunion,Clean,2000,2023,24,24
+Reunion,Fossil,2000,2023,24,24
+Reunion,Renewables,2000,2023,24,24
+Romania,Clean,1990,2025,36,36
+Romania,Fossil,1990,2025,36,36
+Romania,Renewables,1990,2025,36,36
+Russia,Clean,1985,2025,41,41
+Russia,Fossil,1985,2025,41,41
+Russia,Renewables,1985,2025,41,41
+Rwanda,Clean,2000,2024,25,25
+Rwanda,Fossil,2000,2024,25,25
+Rwanda,Renewables,2000,2024,25,25
+Saint Kitts and Nevis,Clean,2000,2024,25,25
+Saint Kitts and Nevis,Fossil,2000,2024,25,25
+Saint Kitts and Nevis,Renewables,2000,2024,25,25
+Saint Lucia,Clean,2000,2024,25,25
+Saint Lucia,Fossil,2000,2024,25,25
+Saint Lucia,Renewables,2000,2024,25,25
+Saint Pierre and Miquelon,Clean,2000,2023,24,24
+Saint Pierre and Miquelon,Fossil,2000,2023,24,24
+Saint Pierre and Miquelon,Renewables,2000,2023,24,24
+Saint Vincent and the Grenadines,Clean,2000,2024,25,25
+Saint Vincent and the Grenadines,Fossil,2000,2024,25,25
+Saint Vincent and the Grenadines,Renewables,2000,2024,25,25
+Samoa,Clean,2000,2024,25,25
+Samoa,Fossil,2000,2024,25,25
+Samoa,Renewables,2000,2024,25,25
+Sao Tome and Principe,Clean,2000,2023,24,24
+Sao Tome and Principe,Fossil,2000,2023,24,24
+Sao Tome and Principe,Renewables,2000,2023,24,24
+Saudi Arabia,Clean,1985,2025,41,41
+Saudi Arabia,Fossil,1985,2025,41,41
+Saudi Arabia,Renewables,1985,2025,41,41
+Senegal,Clean,2000,2024,25,25
+Senegal,Fossil,2000,2024,25,25
+Senegal,Renewables,2000,2024,25,25
+Serbia,Clean,1990,2025,36,36
+Serbia,Fossil,1990,2025,36,36
+Serbia,Renewables,1990,2025,36,36
+Seychelles,Clean,2000,2024,25,25
+Seychelles,Fossil,2000,2024,25,25
+Seychelles,Renewables,2000,2024,25,25
+Sierra Leone,Clean,2000,2024,25,25
+Sierra Leone,Fossil,2000,2024,25,25
+Sierra Leone,Renewables,2000,2024,25,25
+Singapore,Clean,2000,2025,26,26
+Singapore,Fossil,2000,2025,26,26
+Singapore,Renewables,2000,2025,26,26
+Slovakia,Clean,1990,2025,36,36
+Slovakia,Fossil,1990,2025,36,36
+Slovakia,Renewables,1990,2025,36,36
+Slovenia,Clean,1990,2025,36,36
+Slovenia,Fossil,1990,2025,36,36
+Slovenia,Renewables,1990,2025,36,36
+Solomon Islands,Clean,2000,2024,25,25
+Solomon Islands,Fossil,2000,2024,25,25
+Solomon Islands,Renewables,2000,2024,25,25
+Somalia,Clean,2000,2024,25,25
+Somalia,Fossil,2000,2024,25,25
+Somalia,Renewables,2000,2024,25,25
+South Africa,Clean,2000,2025,26,26
+South Africa,Fossil,2000,2025,26,26
+South Africa,Renewables,2000,2025,26,26
+South Korea,Clean,1985,2025,41,41
+South Korea,Fossil,1985,2025,41,41
+South Korea,Renewables,1985,2025,41,41
+South Sudan,Clean,2012,2024,13,13
+South Sudan,Fossil,2012,2024,13,13
+South Sudan,Renewables,2012,2024,13,13
+Spain,Clean,1990,2025,36,36
+Spain,Fossil,1990,2025,36,36
+Spain,Renewables,1990,2025,36,36
+Sri Lanka,Clean,2000,2025,26,26
+Sri Lanka,Fossil,2000,2025,26,26
+Sri Lanka,Renewables,2000,2025,26,26
+Sudan,Clean,2000,2024,25,25
+Sudan,Fossil,2000,2024,25,25
+Sudan,Renewables,2000,2024,25,25
+Suriname,Clean,2000,2024,25,25
+Suriname,Fossil,2000,2024,25,25
+Suriname,Renewables,2000,2024,25,25
+Sweden,Clean,1990,2025,36,36
+Sweden,Fossil,1990,2025,36,36
+Sweden,Renewables,1990,2025,36,36
+Switzerland,Clean,2000,2025,26,26
+Switzerland,Fossil,2000,2025,26,26
+Switzerland,Renewables,2000,2025,26,26
+Syria,Clean,2000,2024,25,25
+Syria,Fossil,2000,2024,25,25
+Syria,Renewables,2000,2024,25,25
+Taiwan (China),Clean,1985,2025,41,41
+Taiwan (China),Fossil,1985,2025,41,41
+Taiwan (China),Renewables,1985,2025,41,41
+Tajikistan,Clean,2000,2025,26,26
+Tajikistan,Fossil,2000,2025,26,26
+Tajikistan,Renewables,2000,2025,26,26
+Tanzania (the United Republic of),Clean,2000,2024,25,25
+Tanzania (the United Republic of),Fossil,2000,2024,25,25
+Tanzania (the United Republic of),Renewables,2000,2024,25,25
+Thailand,Clean,1985,2025,41,41
+Thailand,Fossil,1985,2025,41,41
+Thailand,Renewables,1985,2025,41,41
+The Philippines,Clean,2000,2025,26,26
+The Philippines,Fossil,2000,2025,26,26
+The Philippines,Renewables,2000,2025,26,26
+Togo,Clean,2000,2024,25,25
+Togo,Fossil,2000,2024,25,25
+Togo,Renewables,2000,2024,25,25
+Tonga,Clean,2000,2024,25,25
+Tonga,Fossil,2000,2024,25,25
+Tonga,Renewables,2000,2024,25,25
+Trinidad and Tobago,Clean,2000,2024,25,25
+Trinidad and Tobago,Fossil,2000,2024,25,25
+Trinidad and Tobago,Renewables,2000,2024,25,25
+Tunisia,Clean,2000,2025,26,26
+Tunisia,Fossil,2000,2025,26,26
+Tunisia,Renewables,2000,2025,26,26
+Turkmenistan,Clean,2000,2024,25,25
+Turkmenistan,Fossil,2000,2024,25,25
+Turkmenistan,Renewables,2000,2024,25,25
+Turks and Caicos Islands,Clean,2000,2024,25,25
+Turks and Caicos Islands,Fossil,2000,2024,25,25
+Turks and Caicos Islands,Renewables,2000,2024,25,25
+Türkiye,Clean,1990,2025,36,36
+Türkiye,Fossil,1990,2025,36,36
+Türkiye,Renewables,1990,2025,36,36
+Uganda,Clean,2000,2024,25,25
+Uganda,Fossil,2000,2024,25,25
+Uganda,Renewables,2000,2024,25,25
+Ukraine,Clean,1985,2022,38,38
+Ukraine,Fossil,1985,2022,38,38
+Ukraine,Renewables,1985,2022,38,38
+United Arab Emirates,Clean,1985,2025,41,41
+United Arab Emirates,Fossil,1985,2025,41,41
+United Arab Emirates,Renewables,1985,2025,41,41
+United Kingdom,Clean,1985,2025,41,41
+United Kingdom,Fossil,1985,2025,41,41
+United Kingdom,Renewables,1985,2025,41,41
+United States,Clean,2000,2025,26,26
+United States,Fossil,2000,2025,26,26
+United States,Renewables,2000,2025,26,26
+Uruguay,Clean,2000,2025,26,26
+Uruguay,Fossil,2000,2025,26,26
+Uruguay,Renewables,2000,2025,26,26
+Uzbekistan,Clean,2000,2025,26,26
+Uzbekistan,Fossil,2000,2025,26,26
+Uzbekistan,Renewables,2000,2025,26,26
+Vanuatu,Clean,2000,2023,24,24
+Vanuatu,Fossil,2000,2023,24,24
+Vanuatu,Renewables,2000,2023,24,24
+Venezuela,Clean,2000,2024,25,25
+Venezuela,Fossil,2000,2024,25,25
+Venezuela,Renewables,2000,2024,25,25
+Viet Nam,Clean,1985,2025,41,41
+Viet Nam,Fossil,1985,2025,41,41
+Viet Nam,Renewables,1985,2025,41,41
+Virgin Islands (British),Clean,2000,2023,24,24
+Virgin Islands (British),Fossil,2000,2023,24,24
+Virgin Islands (British),Renewables,2000,2023,24,24
+Virgin Islands (U.S.),Clean,2000,2023,24,24
+Virgin Islands (U.S.),Fossil,2000,2023,24,24
+Virgin Islands (U.S.),Renewables,2000,2023,24,24
+Yemen,Clean,2000,2024,25,25
+Yemen,Fossil,2000,2024,25,25
+Yemen,Renewables,2000,2024,25,25
+Zambia,Clean,2000,2024,25,25
+Zambia,Fossil,2000,2024,25,25
+Zambia,Renewables,2000,2024,25,25
+Zimbabwe,Clean,2000,2024,25,25
+Zimbabwe,Fossil,2000,2024,25,25
+Zimbabwe,Renewables,2000,2024,25,25

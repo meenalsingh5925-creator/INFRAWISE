@@ -1,0 +1,33 @@
+{
+    "source_file": "india_station_wise_power_generation.csv",
+    "rows": 458,
+    "columns": 14,
+    "reporting_months": [
+        "2015-10"
+    ],
+    "missing_values": {
+        "region_name": 0,
+        "reporting_month": 0,
+        "region": 0,
+        "state": 0,
+        "sector": 0,
+        "category": 0,
+        "fuel": 0,
+        "utility": 0,
+        "station": 0,
+        "installed_capacity": 1,
+        "program_generation": 13,
+        "actual_generation": 0,
+        "generation_variance": 13,
+        "generation_achievement_pct": 74
+    },
+    "fuel_categories": [
+        "DIESEL",
+        "HYDRO",
+        "NUCLEAR",
+        "COAL",
+        "NATURAL GAS"
+    ],
+    "data_scope": "India",
+    "historical_coverage": "Single reporting month"
+}

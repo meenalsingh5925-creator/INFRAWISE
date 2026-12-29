@@ -1,0 +1,62 @@
+{
+    "module": "India Metric Contract Validator",
+    "total_checks": 10,
+    "passed": 10,
+    "failed": 0,
+    "metric_count": 9,
+    "restriction_count": 3,
+    "numeric_cross_source_integrations_approved": 0,
+    "status": "PASS",
+    "checks": [
+        {
+            "check": "Required registry files exist",
+            "status": "PASS",
+            "details": "CSV registry, restriction CSV and JSON registry checked."
+        },
+        {
+            "check": "Required metric metadata",
+            "status": "PASS",
+            "details": "Missing columns: []"
+        },
+        {
+            "check": "Metric IDs are present and unique",
+            "status": "PASS",
+            "details": "9 unique IDs across 9 records."
+        },
+        {
+            "check": "Required metadata values are populated",
+            "status": "PASS",
+            "details": "Missing values: {}"
+        },
+        {
+            "check": "Unknown units are marked unverified",
+            "status": "PASS",
+            "details": "Unknown unit records: 9"
+        },
+        {
+            "check": "No unverified metric is approved",
+            "status": "PASS",
+            "details": "Invalid approvals: 0"
+        },
+        {
+            "check": "All expected comparison restrictions exist",
+            "status": "PASS",
+            "details": "Expected: 3, found: 3"
+        },
+        {
+            "check": "All cross-source comparisons remain blocked",
+            "status": "PASS",
+            "details": "Blocked: 3/3"
+        },
+        {
+            "check": "JSON and CSV registry consistency",
+            "status": "PASS",
+            "details": "CSV metrics: 9, JSON metrics: 9"
+        },
+        {
+            "check": "JSON restriction count consistency",
+            "status": "PASS",
+            "details": "CSV: 3, JSON: 3"
+        }
+    ]
+}

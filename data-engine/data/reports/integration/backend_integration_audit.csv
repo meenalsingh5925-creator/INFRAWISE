@@ -1,0 +1,74 @@
+category,name,status,details
+DIRECTORY,data/raw/india,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/india
+DIRECTORY,data/raw/global,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/global
+DIRECTORY,data/processed,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/processed
+DIRECTORY,data/external,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/external
+DIRECTORY,ingestion,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/ingestion
+DIRECTORY,processing,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/processing
+DIRECTORY,schemas,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/schemas
+DIRECTORY,validation,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/validation
+DIRECTORY,config,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/config
+DIRECTORY,api,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/api
+PYTHON_MODULE,ingestion.india_sources,PASS,
+PYTHON_MODULE,ingestion.global_sources,PASS,
+PYTHON_MODULE,ingestion.india_data_catalog,PASS,
+PYTHON_MODULE,ingestion.data_ingestor,PASS,
+PYTHON_MODULE,ingestion.source_registry_manager,PASS,
+PYTHON_MODULE,ingestion.source_downloader,PASS,
+PYTHON_MODULE,ingestion.provenance_tracker,PASS,
+PYTHON_MODULE,ingestion.acquisition_manager,PASS,
+PYTHON_MODULE,schemas.electricity_schema,PASS,
+PYTHON_MODULE,validation.electricity_validator,PASS,
+PYTHON_MODULE,validation.data_inventory,PASS,
+PYTHON_MODULE,validation.quality_rules,PASS,
+PYTHON_MODULE,validation.pipeline_validator,PASS,
+PYTHON_MODULE,validation.india_metric_contract_validator,PASS,
+PYTHON_MODULE,validation.india_supply_anomaly_audit,PASS,
+PYTHON_MODULE,validation.downstream_integration_audit,PASS,
+PYTHON_MODULE,validation.downstream_schema_compatibility_audit,PASS,
+PYTHON_MODULE,validation.integration_audit,PASS,
+PYTHON_MODULE,processing.data_cleaner,PASS,
+PYTHON_MODULE,processing.dataset_classifier,PASS,
+PYTHON_MODULE,processing.dataset_merger,PASS,
+PYTHON_MODULE,processing.demand_analyzer,PASS,
+PYTHON_MODULE,processing.ember_global_processor,PASS,
+PYTHON_MODULE,processing.global_carbon_intensity_analyzer,PASS,
+PYTHON_MODULE,processing.global_electricity_analytics,PASS,
+PYTHON_MODULE,processing.global_energy_transition_analyzer,PASS,
+PYTHON_MODULE,processing.india_anomaly_detection,PASS,
+PYTHON_MODULE,processing.india_dataset_integration,PASS,
+PYTHON_MODULE,processing.india_demand_analytics,PASS,
+PYTHON_MODULE,processing.india_demand_supply,PASS,
+PYTHON_MODULE,processing.india_demand_supply_processor,PASS,
+PYTHON_MODULE,processing.india_demand_supply_risk_engine,PASS,
+PYTHON_MODULE,processing.india_forecast_final_audit,PASS,
+PYTHON_MODULE,processing.india_generation_demand_integration,PASS,
+PYTHON_MODULE,processing.india_generation_forecasting,PASS,
+PYTHON_MODULE,processing.india_generation_insights,PASS,
+PYTHON_MODULE,processing.india_generation_processor,PASS,
+PYTHON_MODULE,processing.india_generation_state_analyzer,PASS,
+PYTHON_MODULE,processing.india_metric_contract_registry,PASS,
+PYTHON_MODULE,processing.india_reliability_analytics,PASS,
+PYTHON_MODULE,processing.india_renewable_analytics,PASS,
+PYTHON_MODULE,processing.india_supply_forecasting,PASS,
+PYTHON_MODULE,processing.india_supply_seasonality_analyzer,PASS,
+PYTHON_MODULE,processing.india_supply_trend_analyzer,PASS,
+PYTHON_MODULE,processing.global_energy_transition_analyzer,PASS,
+PYTHON_MODULE,config.settings,PASS,
+DEPENDENCY,pandas,PASS,Import name: pandas
+DEPENDENCY,numpy,PASS,Import name: numpy
+DEPENDENCY,pyarrow,PASS,Import name: pyarrow
+DEPENDENCY,requests,PASS,Import name: requests
+DEPENDENCY,openpyxl,PASS,Import name: openpyxl
+DEPENDENCY,pydantic,PASS,Import name: pydantic
+DEPENDENCY,python-dotenv,PASS,Import name: dotenv
+DEPENDENCY,scikit-learn,PASS,Import name: sklearn
+DEPENDENCY,fastapi,PASS,Import name: fastapi
+DEPENDENCY,uvicorn,PASS,Import name: uvicorn
+REGISTRY,data/source_registry_india.json,PASS,Valid JSON list or object.
+REGISTRY,data/source_registry_global.json,PASS,Valid JSON list or object.
+REGISTRY,data/master_source_registry.json,PASS,Valid JSON list or object.
+DATA_AVAILABILITY,india_raw_files,PASS,2 files detected.
+DATA_AVAILABILITY,global_raw_files,PASS,1 files detected.
+DATA_AVAILABILITY,processed_files,PASS,148 files detected.
+DATA_AVAILABILITY,external_files,PENDING,0 files detected.

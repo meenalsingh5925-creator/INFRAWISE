@@ -1,0 +1,154 @@
+{
+    "module": "INFRAWISE Security and RBAC Validation",
+    "timestamp_utc": "2026-12-29T17:14:31.728830+00:00",
+    "authentication_enabled_during_tests": true,
+    "test_api_keys_are_temporary": true,
+    "expected_test_count": 17,
+    "total_tests": 17,
+    "passed": 17,
+    "failed": 0,
+    "role_coverage": [
+        "viewer",
+        "analyst",
+        "admin"
+    ],
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Missing API key rejected",
+            "path": "/api/monitoring/",
+            "expected_status": 401,
+            "actual_status": 401,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Invalid API key rejected",
+            "path": "/api/monitoring/",
+            "expected_status": 401,
+            "actual_status": 401,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Viewer can access source registry",
+            "path": "/api/sources/registry",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Viewer can access quality catalog",
+            "path": "/api/data-quality/catalog",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Viewer cannot access source provenance",
+            "path": "/api/sources/provenance",
+            "expected_status": 403,
+            "actual_status": 403,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Viewer cannot access data inventory",
+            "path": "/api/data-quality/inventory",
+            "expected_status": 403,
+            "actual_status": 403,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Viewer cannot access monitoring",
+            "path": "/api/monitoring/",
+            "expected_status": 403,
+            "actual_status": 403,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Analyst can access source provenance",
+            "path": "/api/sources/provenance",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Analyst can access data inventory",
+            "path": "/api/data-quality/inventory",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Analyst cannot access monitoring",
+            "path": "/api/monitoring/",
+            "expected_status": 403,
+            "actual_status": 403,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access source integrity",
+            "path": "/api/sources/integrity",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access data inventory",
+            "path": "/api/data-quality/inventory",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access monitoring overview",
+            "path": "/api/monitoring/",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access detailed health",
+            "path": "/api/monitoring/health",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access storage monitoring",
+            "path": "/api/monitoring/storage",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access pipeline monitoring",
+            "path": "/api/monitoring/pipeline",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        },
+        {
+            "test": "Admin can access environment monitoring",
+            "path": "/api/monitoring/environment",
+            "expected_status": 200,
+            "actual_status": 200,
+            "status": "PASS",
+            "error": ""
+        }
+    ]
+}

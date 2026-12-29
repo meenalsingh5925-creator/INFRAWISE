@@ -1,0 +1,30 @@
+{
+    "total_datasets": 121,
+    "unique_dataset_ids": 121,
+    "duplicate_dataset_ids": 0,
+    "classification_method": "PATH_RULE_BASED_PROVISIONAL",
+    "classification_counts": {
+        "DERIVED_ANALYTICS": 75,
+        "FORECASTS_AND_SCENARIOS": 14,
+        "RISK_ANOMALY_AND_ALERTS": 13,
+        "OTHER_PROCESSED_DATA": 7,
+        "CLEANED_DATA": 6,
+        "EXPORTS_AND_DEMOS": 2,
+        "RAW_SOURCE_DATA": 2,
+        "METRIC_CONTRACTS": 2
+    },
+    "domain_counts": {
+        "india": 76,
+        "global": 43,
+        "exports": 2
+    },
+    "format_counts": {
+        "csv": 117,
+        "parquet": 4
+    },
+    "limitations": [
+        "Classification is based on file paths, not semantic inspection.",
+        "A dataset's classification does not establish its authority or quality.",
+        "Manual review is required before production use."
+    ]
+}

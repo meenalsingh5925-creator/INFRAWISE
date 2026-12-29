@@ -1,0 +1,49 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Renewable Generation Analytics",
+    "source_file": "india_generation_cleaned.csv",
+    "coverage": {
+        "reporting_months": [
+            "2015-10-01"
+        ],
+        "fuel_categories": [
+            "COAL",
+            "DIESEL",
+            "HYDRO",
+            "NATURAL GAS",
+            "NUCLEAR"
+        ],
+        "states": 31,
+        "station_records": 458
+    },
+    "total_generation_records": 458,
+    "total_reported_generation": 98067.84,
+    "renewable_generation": 9025.41,
+    "renewable_share_pct": 9.203231151007303,
+    "renewable_fuels_used": [
+        "HYDRO",
+        "WIND",
+        "SOLAR",
+        "BIOMASS",
+        "SMALL HYDRO",
+        "RENEWABLE",
+        "OTHER RENEWABLE"
+    ],
+    "units_verified": false,
+    "time_coverage_warning": "The source dataset contains October 2015 only. This is a historical cross-section, not a current or annual renewable energy assessment.",
+    "classification_warning": "Fuel classification is based on source labels. Hydro is included as renewable for this analysis.",
+    "limitations": [
+        "No long-term renewable growth trend can be inferred.",
+        "Generation units have not been independently verified.",
+        "Installed capacity and generation are not assumed to have compatible time bases.",
+        "This dataset does not provide a complete modern solar and wind generation inventory."
+    ],
+    "outputs": [
+        "india_fuel_generation_summary.csv",
+        "india_renewable_vs_nonrenewable.csv",
+        "india_state_renewable_summary.csv",
+        "india_state_renewable_fuel_breakdown.csv",
+        "india_regional_renewable_summary.csv",
+        "india_capacity_generation_summary.csv"
+    ]
+}

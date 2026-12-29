@@ -1,0 +1,210 @@
+area,iso_3_code,year,electricity_source,is_aggregated_source,generation_twh,share_of_generation_pct,clean_share_rank
+Congo (DRC),COD,2024,Clean,True,13.571,100.002,1
+Iceland,ISL,2025,Clean,True,18.266,100.002,1
+Ethiopia,ETH,2025,Clean,True,33.472,100.001,3
+Paraguay,PRY,2025,Clean,True,45.399,100.0,4
+Bhutan,BTN,2024,Clean,True,11.006,99.998,5
+Albania,ALB,2025,Clean,True,9.059,99.998,5
+Nepal,NPL,2024,Clean,True,11.333,99.996,7
+Costa Rica,CRI,2025,Clean,True,12.931,99.987,8
+Central African Republic,CAF,2023,Clean,True,0.192,99.894,9
+Lesotho,LSO,2024,Clean,True,0.056,99.659,10
+Norway,NOR,2025,Clean,True,159.432,98.997,11
+Sweden,SWE,2025,Clean,True,168.155,98.741,12
+Namibia,NAM,2024,Clean,True,1.938,97.976,13
+Uruguay,URY,2025,Clean,True,11.745,97.849,14
+Switzerland,CHE,2025,Clean,True,63.522,97.694,15
+Uganda,UGA,2024,Clean,True,5.863,97.187,16
+Eswatini,SWZ,2024,Clean,True,0.603,96.804,17
+Sierra Leone,SLE,2024,Clean,True,0.283,96.589,18
+Finland,FIN,2025,Clean,True,79.346,96.197,19
+Malawi,MWI,2024,Clean,True,1.977,96.109,20
+France,FRA,2025,Clean,True,545.039,94.893,21
+Tajikistan,TJK,2025,Clean,True,22.698,94.391,22
+El Salvador,SLV,2025,Clean,True,6.515,93.631,23
+Kyrgyzstan,KGZ,2025,Clean,True,12.089,93.511,24
+Luxembourg,LUX,2025,Clean,True,1.627,92.279,25
+Afghanistan,AFG,2024,Clean,True,1.537,92.213,26
+Denmark,DNK,2025,Clean,True,30.439,91.735,27
+Venezuela,VEN,2024,Clean,True,73.032,91.139,28
+Kenya,KEN,2025,Clean,True,13.905,90.862,29
+Brazil,BRA,2025,Clean,True,679.142,88.931,30
+New Zealand,NZL,2025,Clean,True,39.088,88.248,31
+Belize,BLZ,2024,Clean,True,0.427,87.624,32
+Zambia,ZMB,2024,Clean,True,17.373,87.552,33
+Slovakia,SVK,2025,Clean,True,24.751,85.103,34
+Mozambique,MOZ,2024,Clean,True,16.854,83.708,35
+Austria,AUT,2025,Clean,True,61.264,83.649,36
+Greenland,GRL,2024,Clean,True,0.501,83.417,37
+Portugal,PRT,2025,Clean,True,41.346,80.882,38
+Georgia,GEO,2025,Clean,True,11.471,80.579,39
+Sudan,SDN,2024,Clean,True,12.033,80.042,40
+Ecuador,ECU,2025,Clean,True,29.216,79.522,41
+Slovenia,SVN,2025,Clean,True,11.715,78.876,42
+Lithuania,LTU,2025,Clean,True,6.874,77.704,43
+Colombia,COL,2025,Clean,True,70.375,77.149,44
+Burundi,BDI,2024,Clean,True,0.398,76.904,45
+Lao PDR,LAO,2024,Clean,True,40.128,76.716,46
+Canada,CAN,2025,Clean,True,504.878,76.476,47
+Croatia,HRV,2025,Clean,True,11.238,76.323,48
+Guinea,GIN,2024,Clean,True,3.102,75.615,49
+Hungary,HUN,2025,Clean,True,30.24,75.365,50
+Spain,ESP,2025,Clean,True,215.116,74.612,51
+Montenegro,MNE,2025,Clean,True,1.812,74.571,52
+Angola,AGO,2024,Clean,True,11.734,74.107,53
+Cameroon,CMR,2024,Clean,True,5.573,74.076,54
+Latvia,LVA,2025,Clean,True,4.577,73.499,55
+Ukraine,UKR,2022,Clean,True,80.48,72.173,56
+Belgium,BEL,2025,Clean,True,51.949,72.071,57
+Bulgaria,BGR,2025,Clean,True,27.367,71.882,58
+Djibouti,DJI,2024,Clean,True,0.329,71.713,59
+Panama,PAN,2024,Clean,True,9.434,68.691,60
+Guatemala,GTM,2024,Clean,True,10.9,68.555,61
+Romania,ROU,2025,Clean,True,33.703,67.557,62
+French Guiana,GUF,2023,Clean,True,0.674,66.461,63
+Chile,CHL,2025,Clean,True,58.74,66.373,64
+United Kingdom,GBR,2025,Clean,True,188.564,64.212,65
+Fiji,FJI,2024,Clean,True,0.753,64.187,66
+Peru,PER,2025,Clean,True,39.335,64.147,67
+North Korea,PRK,2024,Clean,True,17.171,63.359,68
+Nicaragua,NIC,2024,Clean,True,2.917,63.182,69
+Pakistan,PAK,2025,Clean,True,103.957,60.916,70
+Armenia,ARM,2025,Clean,True,5.216,60.697,71
+Estonia,EST,2025,Clean,True,3.671,59.813,72
+Czechia,CZE,2025,Clean,True,44.727,59.221,73
+Zimbabwe,ZWE,2024,Clean,True,6.267,58.751,74
+Germany,DEU,2025,Clean,True,290.57,58.461,75
+Sri Lanka,LKA,2025,Clean,True,10.836,58.351,76
+Reunion,REU,2023,Clean,True,1.826,57.85,77
+Liberia,LBR,2024,Clean,True,0.33,55.951,78
+Honduras,HND,2024,Clean,True,6.912,55.422,79
+Netherlands,NLD,2025,Clean,True,73.139,54.158,80
+Suriname,SUR,2024,Clean,True,0.931,53.184,81
+Myanmar,MMR,2024,Clean,True,11.52,50.437,82
+Rwanda,RWA,2024,Clean,True,0.56,49.558,83
+Italy,ITA,2025,Clean,True,129.118,48.687,84
+Madagascar,MDG,2024,Clean,True,1.31,48.342,85
+Ireland,IRL,2025,Clean,True,14.916,47.838,86
+Greece,GRC,2025,Clean,True,27.635,47.745,87
+Faroe Islands,FRO,2023,Clean,True,0.23,46.917,88
+Viet Nam,VNM,2025,Clean,True,151.512,46.046,89
+North Macedonia,MKD,2025,Clean,True,2.911,45.389,90
+Bosnia Herzegovina,BIH,2025,Clean,True,6.397,43.646,91
+Samoa,WSM,2024,Clean,True,0.07,43.618,92
+Lebanon,LBN,2024,Clean,True,2.294,43.334,93
+Türkiye,TUR,2025,Clean,True,153.07,43.257,94
+United States,USA,2025,Clean,True,1943.58,43.002,95
+Palestine (State of),PSE,2024,Clean,True,0.452,42.971,96
+Togo,TGO,2024,Clean,True,0.372,42.685,97
+China,CHN,2025,Clean,True,4315.19,41.075,98
+Argentina,ARG,2025,Clean,True,63.022,40.996,99
+Cambodia,KHM,2025,Clean,True,7.26,40.878,100
+Belarus,BLR,2025,Clean,True,18.358,40.299,101
+French Polynesia,PYF,2024,Clean,True,0.312,39.885,102
+South Korea,KOR,2025,Clean,True,250.327,39.871,103
+Australia,AUS,2025,Clean,True,113.69,39.763,104
+Somalia,SOM,2024,Clean,True,0.223,39.612,105
+Moldova,MDA,2025,Clean,True,1.248,37.42,106
+Ghana,GHA,2024,Clean,True,9.243,37.386,107
+Guadeloupe,GLP,2023,Clean,True,0.635,37.032,108
+Tanzania (the United Republic of),TZA,2024,Clean,True,3.467,36.894,109
+Nigeria,NGA,2025,Clean,True,16.639,36.521,110
+Haiti,HTI,2024,Clean,True,0.402,36.486,111
+Bolivia,BOL,2025,Clean,True,4.918,36.108,112
+Russia,RUS,2025,Clean,True,426.287,35.687,113
+Gabon,GAB,2024,Clean,True,0.928,35.582,114
+Japan,JPN,2025,Clean,True,339.527,33.049,115
+United Arab Emirates,ARE,2025,Clean,True,58.232,31.577,116
+Macao (SAR of China),MAC,2024,Clean,True,0.249,31.542,117
+Poland,POL,2025,Clean,True,53.936,31.222,118
+Cote d'Ivoire,CIV,2024,Clean,True,3.342,30.35,119
+Jordan,JOR,2024,Clean,True,7.827,30.341,120
+Cook Islands (the),COK,2024,Clean,True,0.008,28.691,121
+Burkina Faso,BFA,2024,Clean,True,0.563,28.68,122
+Serbia,SRB,2025,Clean,True,10.375,28.535,123
+Dominican Republic,DOM,2025,Clean,True,7.653,28.423,124
+Kiribati,KIR,2024,Clean,True,0.012,28.333,125
+New Caledonia,NCL,2024,Clean,True,0.884,27.94,126
+Martinique,MTQ,2023,Clean,True,0.431,27.787,127
+India,IND,2025,Clean,True,567.863,27.133,128
+Equatorial Guinea,GNQ,2024,Clean,True,0.405,27.097,129
+The Philippines,PHL,2025,Clean,True,34.91,26.987,130
+Tonga,TON,2024,Clean,True,0.022,26.888,131
+Morocco,MAR,2025,Clean,True,12.419,26.811,132
+Cabo Verde,CPV,2024,Clean,True,0.125,25.752,133
+Mauritania,MRT,2024,Clean,True,0.551,25.618,134
+Senegal,SEN,2024,Clean,True,2.061,25.194,135
+Cyprus,CYP,2025,Clean,True,1.447,25.059,136
+Nauru,NRU,2024,Clean,True,0.013,24.347,137
+Papua New Guinea,PNG,2024,Clean,True,1.157,24.27,138
+Mexico,MEX,2025,Clean,True,94.226,24.177,139
+Vanuatu,VUT,2023,Clean,True,0.019,23.91,140
+Thailand,THA,2025,Clean,True,43.451,21.672,141
+Malaysia,MYS,2025,Clean,True,44.551,21.016,142
+Congo,COG,2024,Clean,True,1.14,20.877,143
+Mali,MLI,2024,Clean,True,1.208,20.107,144
+Saint Vincent and the Grenadines,VCT,2024,Clean,True,0.032,19.772,145
+Uzbekistan,UZB,2025,Clean,True,17.114,19.668,146
+Mauritius,MUS,2024,Clean,True,0.682,19.586,147
+Chad,TCD,2024,Clean,True,0.085,19.561,148
+Benin,BEN,2024,Clean,True,0.231,19.23,149
+Dominica,DMA,2023,Clean,True,0.03,18.791,150
+Aruba,ABW,2024,Clean,True,0.184,18.15,151
+South Africa,ZAF,2025,Clean,True,43.348,17.851,152
+Yemen,YEM,2024,Clean,True,1.009,17.799,153
+Barbados,BRB,2024,Clean,True,0.218,17.757,154
+Montserrat,MSR,2024,Clean,True,0.002,17.352,155
+Israel,ISR,2025,Clean,True,13.9,16.931,156
+Malta,MLT,2025,Clean,True,0.367,16.474,157
+Eritrea,ERI,2024,Clean,True,0.076,15.951,158
+Indonesia,IDN,2025,Clean,True,83.494,15.807,159
+Jamaica,JAM,2024,Clean,True,0.748,14.818,160
+Kazakhstan,KAZ,2025,Clean,True,17.806,14.294,161
+Sao Tome and Principe,STP,2023,Clean,True,0.013,14.012,162
+Egypt,EGY,2025,Clean,True,33.295,13.78,163
+Niger,NER,2024,Clean,True,0.145,13.612,164
+Taiwan (China),TWN,2025,Clean,True,39.13,13.543,165
+Solomon Islands,SLB,2024,Clean,True,0.015,13.098,166
+Azerbaijan,AZE,2025,Clean,True,3.476,12.337,167
+Oman,OMN,2025,Clean,True,6.608,11.923,168
+Maldives,MDV,2024,Clean,True,0.1,11.241,169
+Kosovo,XKX,2025,Clean,True,0.632,10.752,170
+Syria,SYR,2024,Clean,True,2.887,10.738,171
+Gambia,GMB,2024,Clean,True,0.061,10.679,172
+Mongolia,MNG,2025,Clean,True,1.062,10.319,173
+Guam,GUM,2024,Clean,True,0.177,9.432,174
+American Samoa,ASM,2024,Clean,True,0.015,8.108,175
+Puerto Rico,PRI,2025,Clean,True,1.619,8.088,176
+South Sudan,SSD,2024,Clean,True,0.045,7.567,177
+Antigua and Barbuda,ATG,2024,Clean,True,0.027,7.363,178
+Saint Kitts and Nevis,KNA,2024,Clean,True,0.016,7.092,179
+Tunisia,TUN,2025,Clean,True,1.604,6.966,180
+Guinea-Bissau,GNB,2024,Clean,True,0.006,6.955,181
+Seychelles,SYC,2024,Clean,True,0.038,6.69,182
+Comoros,COM,2023,Clean,True,0.01,6.683,183
+Cuba,CUB,2024,Clean,True,1.117,5.651,184
+Singapore,SGP,2025,Clean,True,3.317,5.516,185
+Iran,IRN,2025,Clean,True,21.071,5.281,186
+Guyana,GUY,2024,Clean,True,0.073,5.168,187
+Saudi Arabia,SAU,2025,Clean,True,22.968,4.839,188
+Qatar,QAT,2024,Clean,True,2.28,4.023,189
+Grenada,GRD,2024,Clean,True,0.01,3.998,190
+Cayman Islands,CYM,2024,Clean,True,0.023,3.274,191
+Bangladesh,BGD,2025,Clean,True,3.142,3.012,192
+Libya,LBY,2024,Clean,True,0.944,2.657,193
+Virgin Islands (U.S.),VIR,2023,Clean,True,0.018,2.655,194
+Kuwait,KWT,2025,Clean,True,2.111,2.356,195
+Turks and Caicos Islands,TCA,2024,Clean,True,0.006,2.254,196
+Bahamas,BHS,2024,Clean,True,0.047,2.064,197
+Saint Lucia,LCA,2024,Clean,True,0.008,2.011,198
+Botswana,BWA,2024,Clean,True,0.067,1.921,199
+Iraq,IRQ,2024,Clean,True,2.61,1.741,200
+Virgin Islands (British),VGB,2023,Clean,True,0.003,1.733,201
+Hong Kong (SAR of China),HKG,2024,Clean,True,0.551,1.465,202
+Algeria,DZA,2024,Clean,True,0.97,1.007,203
+Trinidad and Tobago,TTO,2024,Clean,True,0.04,0.418,204
+Bahrain,BHR,2024,Clean,True,0.1,0.264,205
+Brunei Darussalam,BRN,2024,Clean,True,0.009,0.162,206
+Turkmenistan,TKM,2024,Clean,True,0.024,0.073,207
+Falkland Islands (Malvinas),FLK,2023,Clean,True,0.0,0.0,208
+Saint Pierre and Miquelon,SPM,2023,Clean,True,0.0,0.0,208

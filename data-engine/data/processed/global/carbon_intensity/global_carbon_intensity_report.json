@@ -1,0 +1,30 @@
+{
+    "module": "INFRAWISE Global Electricity Carbon Intensity Analyzer",
+    "status": "SUCCESS",
+    "source": "Ember global yearly electricity dataset",
+    "source_filter": {
+        "area_type": "Country or economy",
+        "electricity_source": "Total generation"
+    },
+    "records_processed": 5917,
+    "countries_or_economies": 209,
+    "duplicate_country_year_keys": 0,
+    "india": {
+        "records": 41,
+        "first_year": 1985,
+        "last_year": 2025
+    },
+    "methodology": [
+        "Uses Ember's Total generation records only.",
+        "Does not sum emissions across individual fuel categories.",
+        "Total emissions are measured in MtCO2e.",
+        "Emissions intensity is measured in gCO2e/kWh.",
+        "Country/economy records are kept separate from regional aggregates.",
+        "Latest observations may refer to different years across countries.",
+        "Annual global statistics are unweighted descriptive country averages.",
+        "Missing values are not replaced with zero.",
+        "Year-on-year percentage changes are not calculated when the prior value is zero or missing.",
+        "Emissions and intensity rankings are descriptive, not causal assessments."
+    ],
+    "output_directory": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed/global/carbon_intensity"
+}

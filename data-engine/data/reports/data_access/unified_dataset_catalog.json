@@ -1,0 +1,970 @@
+[
+    {
+        "dataset_id": "exports/demand_analysis_demo_20261228_211310.csv",
+        "dataset_name": "demand_analysis_demo_20261228_211310",
+        "domain": "exports",
+        "format": "csv",
+        "relative_path": "exports/demand_analysis_demo_20261228_211310.csv",
+        "file_size_bytes": 132
+    },
+    {
+        "dataset_id": "exports/demand_analysis_demo_20261228_211310.parquet",
+        "dataset_name": "demand_analysis_demo_20261228_211310",
+        "domain": "exports",
+        "format": "parquet",
+        "relative_path": "exports/demand_analysis_demo_20261228_211310.parquet",
+        "file_size_bytes": 3341
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_aggregated_records.csv",
+        "dataset_name": "ember_aggregated_records",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_aggregated_records.csv",
+        "file_size_bytes": 7244839
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_annual_data_coverage.csv",
+        "dataset_name": "ember_annual_data_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_annual_data_coverage.csv",
+        "file_size_bytes": 2069
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_area_coverage.csv",
+        "dataset_name": "ember_area_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_area_coverage.csv",
+        "file_size_bytes": 10215
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_country_key_electricity_metrics.csv",
+        "dataset_name": "ember_country_key_electricity_metrics",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_country_key_electricity_metrics.csv",
+        "file_size_bytes": 5613697
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_country_total_generation.csv",
+        "dataset_name": "ember_country_total_generation",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_country_total_generation.csv",
+        "file_size_bytes": 1060139
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_disaggregated_records.csv",
+        "dataset_name": "ember_disaggregated_records",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_disaggregated_records.csv",
+        "file_size_bytes": 9009183
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_electricity_source_coverage.csv",
+        "dataset_name": "ember_electricity_source_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_electricity_source_coverage.csv",
+        "file_size_bytes": 692
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_global_cleaned.csv",
+        "dataset_name": "ember_global_cleaned",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_global_cleaned.csv",
+        "file_size_bytes": 16253587
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_global_cleaned.parquet",
+        "dataset_name": "ember_global_cleaned",
+        "domain": "global",
+        "format": "parquet",
+        "relative_path": "global/ember_analytics/ember_global_cleaned.parquet",
+        "file_size_bytes": 2646500
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_invalid_records.csv",
+        "dataset_name": "ember_invalid_records",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_invalid_records.csv",
+        "file_size_bytes": 435
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_missing_values_report.csv",
+        "dataset_name": "ember_missing_values_report",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_missing_values_report.csv",
+        "file_size_bytes": 687
+    },
+    {
+        "dataset_id": "global/ember_analytics/ember_regional_total_generation.csv",
+        "dataset_name": "ember_regional_total_generation",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/ember_analytics/ember_regional_total_generation.csv",
+        "file_size_bytes": 60426
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_annual_carbon_statistics.csv",
+        "dataset_name": "global_annual_carbon_statistics",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_annual_carbon_statistics.csv",
+        "file_size_bytes": 2996
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_carbon_data_coverage.csv",
+        "dataset_name": "global_carbon_data_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_carbon_data_coverage.csv",
+        "file_size_bytes": 6203
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_carbon_intensity_ranking.csv",
+        "dataset_name": "global_carbon_intensity_ranking",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_carbon_intensity_ranking.csv",
+        "file_size_bytes": 7780
+    },
+    {
+        "dataset_id": "global/energy_transition/global_clean_share_ranking.csv",
+        "dataset_name": "global_clean_share_ranking",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_clean_share_ranking.csv",
+        "file_size_bytes": 9913
+    },
+    {
+        "dataset_id": "global/energy_transition/global_clean_transition_trends.csv",
+        "dataset_name": "global_clean_transition_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_clean_transition_trends.csv",
+        "file_size_bytes": 422969
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_country_carbon_history.csv",
+        "dataset_name": "global_country_carbon_history",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_country_carbon_history.csv",
+        "file_size_bytes": 196417
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_country_carbon_trends.csv",
+        "dataset_name": "global_country_carbon_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_country_carbon_trends.csv",
+        "file_size_bytes": 603542
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_country_data_coverage.csv",
+        "dataset_name": "global_country_data_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_country_data_coverage.csv",
+        "file_size_bytes": 5758
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_country_detailed_fuel_mix.csv",
+        "dataset_name": "global_country_detailed_fuel_mix",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_country_detailed_fuel_mix.csv",
+        "file_size_bytes": 7705287
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_country_electricity_indicators.csv",
+        "dataset_name": "global_country_electricity_indicators",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_country_electricity_indicators.csv",
+        "file_size_bytes": 5613697
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_country_emissions_trends.csv",
+        "dataset_name": "global_country_emissions_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_country_emissions_trends.csv",
+        "file_size_bytes": 268068
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_country_generation_trends.csv",
+        "dataset_name": "global_country_generation_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_country_generation_trends.csv",
+        "file_size_bytes": 1060139
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_electricity_emissions_ranking.csv",
+        "dataset_name": "global_electricity_emissions_ranking",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_electricity_emissions_ranking.csv",
+        "file_size_bytes": 7780
+    },
+    {
+        "dataset_id": "global/energy_transition/global_energy_transition_history.csv",
+        "dataset_name": "global_energy_transition_history",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_energy_transition_history.csv",
+        "file_size_bytes": 779877
+    },
+    {
+        "dataset_id": "global/energy_transition/global_fossil_share_ranking.csv",
+        "dataset_name": "global_fossil_share_ranking",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_fossil_share_ranking.csv",
+        "file_size_bytes": 9978
+    },
+    {
+        "dataset_id": "global/energy_transition/global_fossil_transition_trends.csv",
+        "dataset_name": "global_fossil_transition_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_fossil_transition_trends.csv",
+        "file_size_bytes": 441213
+    },
+    {
+        "dataset_id": "global/carbon_intensity/global_latest_country_carbon_metrics.csv",
+        "dataset_name": "global_latest_country_carbon_metrics",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/global_latest_country_carbon_metrics.csv",
+        "file_size_bytes": 7037
+    },
+    {
+        "dataset_id": "global/electricity_analytics/global_latest_country_generation.csv",
+        "dataset_name": "global_latest_country_generation",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/global_latest_country_generation.csv",
+        "file_size_bytes": 38941
+    },
+    {
+        "dataset_id": "global/energy_transition/global_latest_transition_indicators.csv",
+        "dataset_name": "global_latest_transition_indicators",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_latest_transition_indicators.csv",
+        "file_size_bytes": 28401
+    },
+    {
+        "dataset_id": "global/energy_transition/global_renewable_share_ranking.csv",
+        "dataset_name": "global_renewable_share_ranking",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_renewable_share_ranking.csv",
+        "file_size_bytes": 10950
+    },
+    {
+        "dataset_id": "global/energy_transition/global_renewables_transition_trends.csv",
+        "dataset_name": "global_renewables_transition_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_renewables_transition_trends.csv",
+        "file_size_bytes": 450261
+    },
+    {
+        "dataset_id": "global/energy_transition/global_transition_data_coverage.csv",
+        "dataset_name": "global_transition_data_coverage",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/global_transition_data_coverage.csv",
+        "file_size_bytes": 21588
+    },
+    {
+        "dataset_id": "global/carbon_intensity/india_electricity_carbon_history.csv",
+        "dataset_name": "india_electricity_carbon_history",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/india_electricity_carbon_history.csv",
+        "file_size_bytes": 1337
+    },
+    {
+        "dataset_id": "global/carbon_intensity/india_electricity_carbon_trends.csv",
+        "dataset_name": "india_electricity_carbon_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/carbon_intensity/india_electricity_carbon_trends.csv",
+        "file_size_bytes": 4360
+    },
+    {
+        "dataset_id": "global/electricity_analytics/india_ember_detailed_fuel_mix.csv",
+        "dataset_name": "india_ember_detailed_fuel_mix",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/india_ember_detailed_fuel_mix.csv",
+        "file_size_bytes": 50535
+    },
+    {
+        "dataset_id": "global/electricity_analytics/india_ember_electricity_indicators.csv",
+        "dataset_name": "india_ember_electricity_indicators",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/india_ember_electricity_indicators.csv",
+        "file_size_bytes": 35915
+    },
+    {
+        "dataset_id": "global/electricity_analytics/india_ember_generation_trends.csv",
+        "dataset_name": "india_ember_generation_trends",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/electricity_analytics/india_ember_generation_trends.csv",
+        "file_size_bytes": 7422
+    },
+    {
+        "dataset_id": "global/energy_transition/india_energy_transition_history.csv",
+        "dataset_name": "india_energy_transition_history",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/india_energy_transition_history.csv",
+        "file_size_bytes": 5341
+    },
+    {
+        "dataset_id": "global/energy_transition/india_energy_transition_summary.csv",
+        "dataset_name": "india_energy_transition_summary",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/india_energy_transition_summary.csv",
+        "file_size_bytes": 1082
+    },
+    {
+        "dataset_id": "global/energy_transition/india_fossil_clean_transition.csv",
+        "dataset_name": "india_fossil_clean_transition",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/india_fossil_clean_transition.csv",
+        "file_size_bytes": 3481
+    },
+    {
+        "dataset_id": "global/energy_transition/india_renewable_transition_trend.csv",
+        "dataset_name": "india_renewable_transition_trend",
+        "domain": "global",
+        "format": "csv",
+        "relative_path": "global/energy_transition/india_renewable_transition_trend.csv",
+        "file_size_bytes": 3455
+    },
+    {
+        "dataset_id": "india/insights/fuel_insights.csv",
+        "dataset_name": "fuel_insights",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/insights/fuel_insights.csv",
+        "file_size_bytes": 460
+    },
+    {
+        "dataset_id": "india/fuel_summary.csv",
+        "dataset_name": "fuel_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/fuel_summary.csv",
+        "file_size_bytes": 246
+    },
+    {
+        "dataset_id": "india/demand_analytics/india_annual_demand_analytics.csv",
+        "dataset_name": "india_annual_demand_analytics",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_analytics/india_annual_demand_analytics.csv",
+        "file_size_bytes": 1315
+    },
+    {
+        "dataset_id": "india/supply_analytics/india_annual_national_supply_summary.csv",
+        "dataset_name": "india_annual_national_supply_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/supply_analytics/india_annual_national_supply_summary.csv",
+        "file_size_bytes": 1299
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_annual_reliability_summary.csv",
+        "dataset_name": "india_annual_reliability_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_annual_reliability_summary.csv",
+        "file_size_bytes": 1528
+    },
+    {
+        "dataset_id": "india/risk_engine/india_annual_risk_summary.csv",
+        "dataset_name": "india_annual_risk_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_annual_risk_summary.csv",
+        "file_size_bytes": 1279
+    },
+    {
+        "dataset_id": "india/anomaly_detection/india_anomaly_detection_summary.csv",
+        "dataset_name": "india_anomaly_detection_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/anomaly_detection/india_anomaly_detection_summary.csv",
+        "file_size_bytes": 300
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_capacity_generation_summary.csv",
+        "dataset_name": "india_capacity_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_capacity_generation_summary.csv",
+        "file_size_bytes": 114
+    },
+    {
+        "dataset_id": "india/anomaly_detection/india_data_quality_anomalies.csv",
+        "dataset_name": "india_data_quality_anomalies",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/anomaly_detection/india_data_quality_anomalies.csv",
+        "file_size_bytes": 607
+    },
+    {
+        "dataset_id": "india/demand_supply/india_demand_supply_cleaned.csv",
+        "dataset_name": "india_demand_supply_cleaned",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_supply/india_demand_supply_cleaned.csv",
+        "file_size_bytes": 756958
+    },
+    {
+        "dataset_id": "india/demand_supply/india_demand_supply_cleaned.parquet",
+        "dataset_name": "india_demand_supply_cleaned",
+        "domain": "india",
+        "format": "parquet",
+        "relative_path": "india/demand_supply/india_demand_supply_cleaned.parquet",
+        "file_size_bytes": 219825
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_fuel_generation_summary.csv",
+        "dataset_name": "india_fuel_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_fuel_generation_summary.csv",
+        "file_size_bytes": 390
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_actual_vs_forecast.csv",
+        "dataset_name": "india_generation_actual_vs_forecast",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_actual_vs_forecast.csv",
+        "file_size_bytes": 234
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_baseline_forecast.csv",
+        "dataset_name": "india_generation_baseline_forecast",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_baseline_forecast.csv",
+        "file_size_bytes": 8994
+    },
+    {
+        "dataset_id": "india/india_generation_cleaned.csv",
+        "dataset_name": "india_generation_cleaned",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/india_generation_cleaned.csv",
+        "file_size_bytes": 55166
+    },
+    {
+        "dataset_id": "india/india_generation_cleaned.parquet",
+        "dataset_name": "india_generation_cleaned",
+        "domain": "india",
+        "format": "parquet",
+        "relative_path": "india/india_generation_cleaned.parquet",
+        "file_size_bytes": 29190
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_model_evaluation.csv",
+        "dataset_name": "india_generation_model_evaluation",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_model_evaluation.csv",
+        "file_size_bytes": 593154
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_model_performance.csv",
+        "dataset_name": "india_generation_model_performance",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_model_performance.csv",
+        "file_size_bytes": 5858
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_rolling_model_performance.csv",
+        "dataset_name": "india_generation_rolling_model_performance",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_rolling_model_performance.csv",
+        "file_size_bytes": 5858
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_rolling_validation.csv",
+        "dataset_name": "india_generation_rolling_validation",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_rolling_validation.csv",
+        "file_size_bytes": 593154
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_scenario_fuel_detail.csv",
+        "dataset_name": "india_generation_scenario_fuel_detail",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_scenario_fuel_detail.csv",
+        "file_size_bytes": 13194
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_scenario_fuel_shares.csv",
+        "dataset_name": "india_generation_scenario_fuel_shares",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_scenario_fuel_shares.csv",
+        "file_size_bytes": 18759
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_scenario_summary.csv",
+        "dataset_name": "india_generation_scenario_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_scenario_summary.csv",
+        "file_size_bytes": 2392
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_generation_selected_models.csv",
+        "dataset_name": "india_generation_selected_models",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_generation_selected_models.csv",
+        "file_size_bytes": 1306
+    },
+    {
+        "dataset_id": "india/generation_forecasting/india_historical_generation_summary.csv",
+        "dataset_name": "india_historical_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_forecasting/india_historical_generation_summary.csv",
+        "file_size_bytes": 9030
+    },
+    {
+        "dataset_id": "india/generation_demand_integration/india_metric_compatibility_audit.csv",
+        "dataset_name": "india_metric_compatibility_audit",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_demand_integration/india_metric_compatibility_audit.csv",
+        "file_size_bytes": 568
+    },
+    {
+        "dataset_id": "india/metric_contracts/india_metric_contract_registry.csv",
+        "dataset_name": "india_metric_contract_registry",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/metric_contracts/india_metric_contract_registry.csv",
+        "file_size_bytes": 5155
+    },
+    {
+        "dataset_id": "india/metric_contracts/india_metric_integration_restrictions.csv",
+        "dataset_name": "india_metric_integration_restrictions",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/metric_contracts/india_metric_integration_restrictions.csv",
+        "file_size_bytes": 543
+    },
+    {
+        "dataset_id": "india/generation_demand_integration/india_month_coverage_comparison.csv",
+        "dataset_name": "india_month_coverage_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_demand_integration/india_month_coverage_comparison.csv",
+        "file_size_bytes": 4207
+    },
+    {
+        "dataset_id": "india/integration/india_month_coverage_comparison.csv",
+        "dataset_name": "india_month_coverage_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/integration/india_month_coverage_comparison.csv",
+        "file_size_bytes": 4210
+    },
+    {
+        "dataset_id": "india/demand_analytics/india_monthly_demand_analytics.csv",
+        "dataset_name": "india_monthly_demand_analytics",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_analytics/india_monthly_demand_analytics.csv",
+        "file_size_bytes": 22095
+    },
+    {
+        "dataset_id": "india/supply_analytics/india_monthly_national_supply_trends.csv",
+        "dataset_name": "india_monthly_national_supply_trends",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/supply_analytics/india_monthly_national_supply_trends.csv",
+        "file_size_bytes": 20393
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_monthly_reliability_trends.csv",
+        "dataset_name": "india_monthly_reliability_trends",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_monthly_reliability_trends.csv",
+        "file_size_bytes": 23626
+    },
+    {
+        "dataset_id": "india/risk_engine/india_monthly_risk_priority.csv",
+        "dataset_name": "india_monthly_risk_priority",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_monthly_risk_priority.csv",
+        "file_size_bytes": 21138
+    },
+    {
+        "dataset_id": "india/seasonality_analytics/india_monthly_seasonality.csv",
+        "dataset_name": "india_monthly_seasonality",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/seasonality_analytics/india_monthly_seasonality.csv",
+        "file_size_bytes": 2003
+    },
+    {
+        "dataset_id": "india/generation_analytics/india_national_fuel_generation_summary.csv",
+        "dataset_name": "india_national_fuel_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_analytics/india_national_fuel_generation_summary.csv",
+        "file_size_bytes": 264
+    },
+    {
+        "dataset_id": "india/risk_engine/india_national_monthly_risk.csv",
+        "dataset_name": "india_national_monthly_risk",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_national_monthly_risk.csv",
+        "file_size_bytes": 41575
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_national_reliability_monthly.csv",
+        "dataset_name": "india_national_reliability_monthly",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_national_reliability_monthly.csv",
+        "file_size_bytes": 29392
+    },
+    {
+        "dataset_id": "india/anomaly_detection/india_national_time_series_anomalies.csv",
+        "dataset_name": "india_national_time_series_anomalies",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/anomaly_detection/india_national_time_series_anomalies.csv",
+        "file_size_bytes": 53862
+    },
+    {
+        "dataset_id": "india/demand_analytics/india_peak_demand_analysis.csv",
+        "dataset_name": "india_peak_demand_analysis",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_analytics/india_peak_demand_analysis.csv",
+        "file_size_bytes": 10801
+    },
+    {
+        "dataset_id": "india/anomaly_detection/india_peak_demand_anomalies.csv",
+        "dataset_name": "india_peak_demand_anomalies",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/anomaly_detection/india_peak_demand_anomalies.csv",
+        "file_size_bytes": 13211
+    },
+    {
+        "dataset_id": "india/demand_analytics/india_regional_demand_summary.csv",
+        "dataset_name": "india_regional_demand_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_analytics/india_regional_demand_summary.csv",
+        "file_size_bytes": 341
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_regional_reliability_summary.csv",
+        "dataset_name": "india_regional_reliability_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_regional_reliability_summary.csv",
+        "file_size_bytes": 549
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_regional_renewable_summary.csv",
+        "dataset_name": "india_regional_renewable_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_regional_renewable_summary.csv",
+        "file_size_bytes": 156
+    },
+    {
+        "dataset_id": "india/risk_engine/india_regional_risk_ranking.csv",
+        "dataset_name": "india_regional_risk_ranking",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_regional_risk_ranking.csv",
+        "file_size_bytes": 1022
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_reliability_anomaly_register.csv",
+        "dataset_name": "india_reliability_anomaly_register",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_reliability_anomaly_register.csv",
+        "file_size_bytes": 304
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_renewable_vs_nonrenewable.csv",
+        "dataset_name": "india_renewable_vs_nonrenewable",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_renewable_vs_nonrenewable.csv",
+        "file_size_bytes": 155
+    },
+    {
+        "dataset_id": "india/risk_engine/india_risk_data_quality_register.csv",
+        "dataset_name": "india_risk_data_quality_register",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_risk_data_quality_register.csv",
+        "file_size_bytes": 150856
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_seasonal_reliability_summary.csv",
+        "dataset_name": "india_seasonal_reliability_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_seasonal_reliability_summary.csv",
+        "file_size_bytes": 380
+    },
+    {
+        "dataset_id": "india/seasonality_analytics/india_seasonal_supply_summary.csv",
+        "dataset_name": "india_seasonal_supply_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/seasonality_analytics/india_seasonal_supply_summary.csv",
+        "file_size_bytes": 738
+    },
+    {
+        "dataset_id": "india/generation_demand_integration/india_source_coverage_comparison.csv",
+        "dataset_name": "india_source_coverage_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_demand_integration/india_source_coverage_comparison.csv",
+        "file_size_bytes": 137
+    },
+    {
+        "dataset_id": "india/generation_demand_integration/india_state_coverage_comparison.csv",
+        "dataset_name": "india_state_coverage_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_demand_integration/india_state_coverage_comparison.csv",
+        "file_size_bytes": 1116
+    },
+    {
+        "dataset_id": "india/integration/india_state_coverage_comparison.csv",
+        "dataset_name": "india_state_coverage_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/integration/india_state_coverage_comparison.csv",
+        "file_size_bytes": 1115
+    },
+    {
+        "dataset_id": "india/demand_analytics/india_state_demand_summary.csv",
+        "dataset_name": "india_state_demand_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_analytics/india_state_demand_summary.csv",
+        "file_size_bytes": 3291
+    },
+    {
+        "dataset_id": "india/generation_analytics/india_state_fuel_generation_summary.csv",
+        "dataset_name": "india_state_fuel_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_analytics/india_state_fuel_generation_summary.csv",
+        "file_size_bytes": 3784
+    },
+    {
+        "dataset_id": "india/generation_analytics/india_state_generation_ranking.csv",
+        "dataset_name": "india_state_generation_ranking",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_analytics/india_state_generation_ranking.csv",
+        "file_size_bytes": 2173
+    },
+    {
+        "dataset_id": "india/generation_analytics/india_state_generation_summary.csv",
+        "dataset_name": "india_state_generation_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/generation_analytics/india_state_generation_summary.csv",
+        "file_size_bytes": 2073
+    },
+    {
+        "dataset_id": "india/reliability_analytics/india_state_reliability_summary.csv",
+        "dataset_name": "india_state_reliability_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/reliability_analytics/india_state_reliability_summary.csv",
+        "file_size_bytes": 3647
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_state_renewable_fuel_breakdown.csv",
+        "dataset_name": "india_state_renewable_fuel_breakdown",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_state_renewable_fuel_breakdown.csv",
+        "file_size_bytes": 638
+    },
+    {
+        "dataset_id": "india/renewable_analytics/india_state_renewable_summary.csv",
+        "dataset_name": "india_state_renewable_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/renewable_analytics/india_state_renewable_summary.csv",
+        "file_size_bytes": 753
+    },
+    {
+        "dataset_id": "india/risk_engine/india_state_risk_ranking.csv",
+        "dataset_name": "india_state_risk_ranking",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/risk_engine/india_state_risk_ranking.csv",
+        "file_size_bytes": 6494
+    },
+    {
+        "dataset_id": "india/anomaly_detection/india_state_statistical_anomalies.csv",
+        "dataset_name": "india_state_statistical_anomalies",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/anomaly_detection/india_state_statistical_anomalies.csv",
+        "file_size_bytes": 130906
+    },
+    {
+        "dataset_id": "india/forecast_analytics/india_supply_12_month_forecast.csv",
+        "dataset_name": "india_supply_12_month_forecast",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/forecast_analytics/india_supply_12_month_forecast.csv",
+        "file_size_bytes": 519
+    },
+    {
+        "dataset_id": "india/demand_supply/india_supply_anomaly_register.csv",
+        "dataset_name": "india_supply_anomaly_register",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_supply/india_supply_anomaly_register.csv",
+        "file_size_bytes": 481
+    },
+    {
+        "dataset_id": "india/forecast_analytics/india_supply_forecast_model_comparison.csv",
+        "dataset_name": "india_supply_forecast_model_comparison",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/forecast_analytics/india_supply_forecast_model_comparison.csv",
+        "file_size_bytes": 222
+    },
+    {
+        "dataset_id": "india/forecast_analytics/india_supply_forecast_validation.csv",
+        "dataset_name": "india_supply_forecast_validation",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/forecast_analytics/india_supply_forecast_validation.csv",
+        "file_size_bytes": 1452
+    },
+    {
+        "dataset_id": "india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv",
+        "dataset_name": "india_yearly_monthly_supply_patterns",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv",
+        "file_size_bytes": 18397
+    },
+    {
+        "dataset_id": "india/demand_supply/monthly_region_demand_supply.csv",
+        "dataset_name": "monthly_region_demand_supply",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_supply/monthly_region_demand_supply.csv",
+        "file_size_bytes": 219147
+    },
+    {
+        "dataset_id": "india/demand_supply/monthly_reporting_level_summary.csv",
+        "dataset_name": "monthly_reporting_level_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_supply/monthly_reporting_level_summary.csv",
+        "file_size_bytes": 69621
+    },
+    {
+        "dataset_id": "india/demand_supply/monthly_state_demand_supply.csv",
+        "dataset_name": "monthly_state_demand_supply",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/demand_supply/monthly_state_demand_supply.csv",
+        "file_size_bytes": 751026
+    },
+    {
+        "dataset_id": "india/insights/region_insights.csv",
+        "dataset_name": "region_insights",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/insights/region_insights.csv",
+        "file_size_bytes": 358
+    },
+    {
+        "dataset_id": "india/region_summary.csv",
+        "dataset_name": "region_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/region_summary.csv",
+        "file_size_bytes": 252
+    },
+    {
+        "dataset_id": "india/sector_summary.csv",
+        "dataset_name": "sector_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/sector_summary.csv",
+        "file_size_bytes": 186
+    },
+    {
+        "dataset_id": "india/insights/state_insights.csv",
+        "dataset_name": "state_insights",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/insights/state_insights.csv",
+        "file_size_bytes": 1724
+    },
+    {
+        "dataset_id": "india/state_summary.csv",
+        "dataset_name": "state_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/state_summary.csv",
+        "file_size_bytes": 1170
+    },
+    {
+        "dataset_id": "india/station_summary.csv",
+        "dataset_name": "station_summary",
+        "domain": "india",
+        "format": "csv",
+        "relative_path": "india/station_summary.csv",
+        "file_size_bytes": 15595
+    }
+]

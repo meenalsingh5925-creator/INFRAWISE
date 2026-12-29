@@ -1,0 +1,92 @@
+{
+    "module": "INFRAWISE Source Management API",
+    "validation_timestamp_utc": "2026-12-29T17:14:12.035519+00:00",
+    "base_url": "http://127.0.0.1:8000",
+    "expected_tests": 16,
+    "total_tests": 16,
+    "passed": 16,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Source API overview",
+            "status": "PASS",
+            "details": "HTTP 200"
+        },
+        {
+            "test": "Master registry",
+            "status": "PASS",
+            "details": "HTTP 200; sources=6"
+        },
+        {
+            "test": "India registry",
+            "status": "PASS",
+            "details": "HTTP 200; sources=3"
+        },
+        {
+            "test": "Global registry",
+            "status": "PASS",
+            "details": "HTTP 200; sources=3"
+        },
+        {
+            "test": "Registry consistency",
+            "status": "PASS",
+            "details": "master=6; India=3; Global=3"
+        },
+        {
+            "test": "CEA source lookup",
+            "status": "PASS",
+            "details": "HTTP 200; status=NOT_YET_ACQUIRED"
+        },
+        {
+            "test": "Ember source lookup",
+            "status": "PASS",
+            "details": "HTTP 200; status=ACQUIRED"
+        },
+        {
+            "test": "Invalid source handling",
+            "status": "PASS",
+            "details": "HTTP 404"
+        },
+        {
+            "test": "Provenance listing",
+            "status": "PASS",
+            "details": "HTTP 200; records=1"
+        },
+        {
+            "test": "Provenance metadata completeness",
+            "status": "PASS",
+            "details": "Required fields checked=9"
+        },
+        {
+            "test": "Individual provenance lookup",
+            "status": "PASS",
+            "details": "HTTP 200"
+        },
+        {
+            "test": "Integrity endpoint",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=1"
+        },
+        {
+            "test": "SHA-256 checksum verification",
+            "status": "PASS",
+            "details": "status=VERIFIED"
+        },
+        {
+            "test": "Provenance pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=1"
+        },
+        {
+            "test": "Invalid provenance file handling",
+            "status": "PASS",
+            "details": "HTTP 404"
+        },
+        {
+            "test": "Invalid registry scope handling",
+            "status": "PASS",
+            "details": "HTTP 422"
+        }
+    ]
+}

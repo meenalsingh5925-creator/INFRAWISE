@@ -1,0 +1,156 @@
+{
+    "module": "INFRAWISE India Generation Forecasting Engine V3",
+    "status": "SUCCESS",
+    "historical_period": {
+        "first_year": 1985,
+        "last_year": 2025,
+        "records": 328
+    },
+    "forecast_period": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+    ],
+    "fuel_categories": [
+        "Bioenergy",
+        "Hydro",
+        "Solar",
+        "Wind",
+        "Coal",
+        "Gas",
+        "Other fossil",
+        "Nuclear"
+    ],
+    "duplicate_keys": 0,
+    "selected_models": {
+        "Bioenergy": "Damped linear trend recent ten years",
+        "Hydro": "Linear trend all history",
+        "Solar": "Damped linear trend recent ten years",
+        "Wind": "Linear trend recent ten years",
+        "Coal": "Linear trend recent ten years",
+        "Gas": "Damped linear trend recent ten years",
+        "Other fossil": "Last observation",
+        "Nuclear": "Damped linear trend recent ten years"
+    },
+    "validation_method": {
+        "type": "Rolling-origin chronological validation",
+        "minimum_training_observations": 15,
+        "maximum_forecast_horizon": 5,
+        "origins_per_fuel": {
+            "Bioenergy": 26,
+            "Hydro": 26,
+            "Solar": 26,
+            "Wind": 26,
+            "Coal": 26,
+            "Gas": 26,
+            "Other fossil": 26,
+            "Nuclear": 26
+        },
+        "model_selection_metric": "Pooled WAPE across rolling origins and horizons"
+    },
+    "model_performance": {
+        "Bioenergy": {
+            "selected_model": "Damped linear trend recent ten years",
+            "wape_pct": 19.277700405984515,
+            "mae_twh": 2.8284900690424353,
+            "rmse_twh": 3.597800456565059,
+            "confidence": "MODERATE"
+        },
+        "Hydro": {
+            "selected_model": "Linear trend all history",
+            "wape_pct": 10.419863773069935,
+            "mae_twh": 13.488435505260732,
+            "rmse_twh": 16.163512330132157,
+            "confidence": "MODERATE"
+        },
+        "Solar": {
+            "selected_model": "Damped linear trend recent ten years",
+            "wape_pct": 45.47537242546151,
+            "mae_twh": 16.46402510057389,
+            "rmse_twh": 30.463030030176615,
+            "confidence": "LOW"
+        },
+        "Wind": {
+            "selected_model": "Linear trend recent ten years",
+            "wape_pct": 16.188899120904082,
+            "mae_twh": 6.208062373737374,
+            "rmse_twh": 7.664029512672402,
+            "confidence": "MODERATE"
+        },
+        "Coal": {
+            "selected_model": "Linear trend recent ten years",
+            "wape_pct": 7.860495821293272,
+            "mae_twh": 71.09206727272473,
+            "rmse_twh": 97.0502607530086,
+            "confidence": "HIGH"
+        },
+        "Gas": {
+            "selected_model": "Damped linear trend recent ten years",
+            "wape_pct": 19.32534935622018,
+            "mae_twh": 14.422194187620086,
+            "rmse_twh": 21.802755060262964,
+            "confidence": "MODERATE"
+        },
+        "Other fossil": {
+            "selected_model": "Last observation",
+            "wape_pct": 35.57358143543489,
+            "mae_twh": 4.567858333333334,
+            "rmse_twh": 6.113199521663485,
+            "confidence": "LOW"
+        },
+        "Nuclear": {
+            "selected_model": "Damped linear trend recent ten years",
+            "wape_pct": 13.340730672798323,
+            "mae_twh": 4.386052034391914,
+            "rmse_twh": 6.20884793499446,
+            "confidence": "MODERATE"
+        }
+    },
+    "damped_trend": {
+        "damping_factor": 0.8,
+        "training_window_years": 10,
+        "description": "Recent linear slope is progressively damped at each future horizon."
+    },
+    "scenario_assumptions": {
+        "conservative": {
+            "renewables": -0.025,
+            "fossil": 0.015,
+            "nuclear": 0.0
+        },
+        "baseline": {
+            "renewables": 0.0,
+            "fossil": 0.0,
+            "nuclear": 0.0
+        },
+        "accelerated_transition": {
+            "renewables": 0.025,
+            "fossil": -0.015,
+            "nuclear": 0.0
+        }
+    },
+    "uncertainty": "Heuristic range based on pooled rolling-validation RMSE and square-root horizon scaling. It is not a calibrated statistical prediction interval.",
+    "methodology": [
+        "All eight fuel categories are modelled separately.",
+        "Rolling-origin validation uses only observations available before each origin.",
+        "Forecast errors are pooled across validation origins and forecast horizons.",
+        "Model selection minimises pooled rolling-validation WAPE.",
+        "The selected model is refitted using all available historical observations.",
+        "A damped linear trend is included as a candidate forecasting method.",
+        "Confidence labels are descriptive thresholds based on validation WAPE.",
+        "Scenario adjustments are applied after baseline forecasting.",
+        "Scenario generation shares are recalculated from scenario generation values."
+    ],
+    "limitations": [
+        "Rolling validation observations overlap across origins and are not independent.",
+        "Pooled WAPE weights observations according to their representation across validation horizons.",
+        "Confidence labels are heuristic and do not represent formal statistical confidence.",
+        "The uncertainty range is not a calibrated prediction interval.",
+        "Capacity additions, demand, fuel prices, weather, policy and grid constraints are not modelled.",
+        "Historical relationships may not continue.",
+        "Scenario assumptions are illustrative sensitivity parameters, not official targets or policy projections.",
+        "Solar and Other fossil forecasts require particular caution if rolling validation errors remain high."
+    ],
+    "output_directory": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed/india/generation_forecasting"
+}

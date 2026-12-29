@@ -1,0 +1,9 @@
+check,status,details
+Catalog dataset count preserved,PASS,"Catalog=121, Classified=121"
+Dataset IDs unique,PASS,Unique IDs=121
+No missing classifications,PASS,Missing=0
+No missing dataset paths,PASS,Missing=0
+Catalog and classification IDs match,PASS,"Missing=0, Extra=0"
+Both metric contract datasets classified,PASS,"Found=['india/metric_contracts/india_metric_contract_registry.csv', 'india/metric_contracts/india_metric_integration_restrictions.csv']"
+Classification method documented,PASS,All records should identify the provisional classification method.
+At least one classification category,PASS,Categories=8

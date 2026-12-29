@@ -1,0 +1,11 @@
+check,status,details
+Required registry files exist,PASS,"CSV registry, restriction CSV and JSON registry checked."
+Required metric metadata,PASS,Missing columns: []
+Metric IDs are present and unique,PASS,9 unique IDs across 9 records.
+Required metadata values are populated,PASS,Missing values: {}
+Unknown units are marked unverified,PASS,Unknown unit records: 9
+No unverified metric is approved,PASS,Invalid approvals: 0
+All expected comparison restrictions exist,PASS,"Expected: 3, found: 3"
+All cross-source comparisons remain blocked,PASS,Blocked: 3/3
+JSON and CSV registry consistency,PASS,"CSV metrics: 9, JSON metrics: 9"
+JSON restriction count consistency,PASS,"CSV: 3, JSON: 3"

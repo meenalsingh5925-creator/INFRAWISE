@@ -1,0 +1,87 @@
+{
+    "application": "INFRAWISE",
+    "module": "Geospatial API",
+    "base_url": "http://127.0.0.1:8000/api/geospatial",
+    "generated_at_utc": "2026-12-29T16:58:25.367547+00:00",
+    "total_tests": 15,
+    "passed": 15,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Regional overview",
+            "status": "PASS",
+            "details": "HTTP 200; available=8/8"
+        },
+        {
+            "test": "Complete dataset catalog",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=8"
+        },
+        {
+            "test": "India domain filter",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=7"
+        },
+        {
+            "test": "Global domain filter",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=1"
+        },
+        {
+            "test": "Dataset endpoint: india_region_summary",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_demand_summary",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_monthly_demand_supply",
+            "status": "PASS",
+            "details": "HTTP 200; rows=2012; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_region_insights",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_reliability_summary",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_renewable_summary",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: india_risk_ranking",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; returned=5"
+        },
+        {
+            "test": "Dataset endpoint: global_regional_generation",
+            "status": "PASS",
+            "details": "HTTP 200; rows=390; returned=5"
+        },
+        {
+            "test": "Dataset metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; columns=17; validated_columns=17"
+        },
+        {
+            "test": "Pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=5; offset=10"
+        },
+        {
+            "test": "Invalid dataset handling",
+            "status": "PASS",
+            "details": "HTTP 404; response={'detail': 'Unknown regional dataset: invalid_regional_dataset'}"
+        }
+    ]
+}

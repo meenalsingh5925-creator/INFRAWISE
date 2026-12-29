@@ -1,0 +1,13 @@
+date,forecast_energy_requirement,model
+2026-11-01,123095.0,Seasonal Naive (12)
+2026-12-01,137090.0,Seasonal Naive (12)
+2027-01-01,141522.0,Seasonal Naive (12)
+2027-02-01,131911.0,Seasonal Naive (12)
+2027-03-01,148147.0,Seasonal Naive (12)
+2027-04-01,152956.0,Seasonal Naive (12)
+2027-05-01,163861.0,Seasonal Naive (12)
+2027-06-01,165307.0,Seasonal Naive (12)
+2027-07-01,168971.0,Seasonal Naive (12)
+2027-08-01,167975.0,Seasonal Naive (12)
+2027-09-01,162220.0,Seasonal Naive (12)
+2027-10-01,160532.0,Seasonal Naive (12)

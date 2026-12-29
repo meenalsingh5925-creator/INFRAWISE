@@ -1,0 +1,11 @@
+test,status,details
+Risk API overview,PASS,HTTP 200; datasets=6; available=6
+Risk dataset catalog,PASS,HTTP 200; registered=6
+Regional risk ranking,PASS,HTTP 200; rows=5; columns=17
+State risk ranking,PASS,HTTP 200; total=36; returned=5
+Annual risk summary,PASS,HTTP 200; rows=14
+Monthly risk priority,PASS,HTTP 200; total=166; returned=10
+National monthly risk,PASS,HTTP 200; rows=5
+Data quality metadata,PASS,HTTP 200; rows=778; columns=27
+Risk pagination,PASS,HTTP 200; returned=3; limit=3; offset=2
+Invalid dataset handling,PASS,HTTP 404; expected HTTP 404

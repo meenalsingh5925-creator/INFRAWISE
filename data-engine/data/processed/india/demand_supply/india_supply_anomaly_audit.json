@@ -1,0 +1,85 @@
+{
+    "project": "INFRAWISE",
+    "module": "INDIA_SUPPLY_ANOMALY_AUDIT",
+    "module_version": "2.0.0",
+    "dataset": "India Power Supply Position",
+    "generated_at_utc": "2026-12-29T17:25:59.472922+00:00",
+    "input_file": "data/processed/india/demand_supply/india_demand_supply_cleaned.csv",
+    "records_scanned": 6979,
+    "anomaly_records": 96,
+    "records_without_flagged_issues": 6883,
+    "anomaly_flag_counts": {
+        "peak_not_met_negative_flag": 1,
+        "peak_met_exceeds_demand_flag": 1,
+        "energy_not_supplied_negative_flag": 0,
+        "energy_supplied_exceeds_requirement_flag": 0,
+        "peak_demand_negative_flag": 0,
+        "energy_requirement_negative_flag": 0,
+        "energy_balance_outside_tolerance_flag": 0,
+        "peak_balance_outside_tolerance_flag": 0,
+        "missing_required_metric_flag": 95
+    },
+    "reconciliation": {
+        "tolerance": 1.0,
+        "energy_records_evaluable": 6975,
+        "peak_records_evaluable": 6888,
+        "energy_balance_outside_tolerance": 0,
+        "peak_balance_outside_tolerance": 0
+    },
+    "numeric_conversion_audit": {
+        "energy_requirement": {
+            "invalid_numeric_values": 0,
+            "missing_values": 4,
+            "infinite_values": 0
+        },
+        "energy_supplied": {
+            "invalid_numeric_values": 0,
+            "missing_values": 4,
+            "infinite_values": 0
+        },
+        "energy_not_supplied": {
+            "invalid_numeric_values": 0,
+            "missing_values": 4,
+            "infinite_values": 0
+        },
+        "peak_demand": {
+            "invalid_numeric_values": 0,
+            "missing_values": 91,
+            "infinite_values": 0
+        },
+        "peak_met": {
+            "invalid_numeric_values": 0,
+            "missing_values": 91,
+            "infinite_values": 0
+        },
+        "peak_not_met": {
+            "invalid_numeric_values": 0,
+            "missing_values": 91,
+            "infinite_values": 0
+        }
+    },
+    "data_quality": {
+        "records_with_missing_required_metrics": 95,
+        "original_rows_preserved": true,
+        "original_values_modified": false
+    },
+    "methodology": {
+        "energy_balance": "Energy requirement minus energy supplied minus energy not supplied.",
+        "peak_balance": "Peak demand minus peak met minus peak not met.",
+        "tolerance": 1.0,
+        "automatic_corrections": false,
+        "negative_values_are_retained": true
+    },
+    "limitations": [
+        "An anomaly flag indicates a value requiring investigation, not confirmed error.",
+        "Reconciliation tolerance is a provisional absolute threshold.",
+        "Source units and aggregation conventions must be verified.",
+        "Missing values are not automatically imputed.",
+        "No original observations are automatically corrected or deleted."
+    ],
+    "outputs": [
+        "india_supply_anomaly_register.csv",
+        "india_supply_anomaly_audit.json"
+    ],
+    "status": "INVESTIGATION_REGISTER_CREATED"
+}

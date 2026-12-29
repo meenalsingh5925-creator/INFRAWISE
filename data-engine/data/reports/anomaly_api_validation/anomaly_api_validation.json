@@ -1,0 +1,77 @@
+{
+    "application": "INFRAWISE",
+    "module": "INFRAWISE Anomaly Detection and Alerts API",
+    "base_url": "http://127.0.0.1:8000/api/anomalies",
+    "validation_timestamp_utc": "2026-12-29T17:13:15.720957+00:00",
+    "total_tests": 13,
+    "passed": 13,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Anomaly API overview",
+            "status": "PASS",
+            "details": "HTTP 200; registered=7; available=7"
+        },
+        {
+            "test": "Complete anomaly catalog",
+            "status": "PASS",
+            "details": "HTTP 200; registered=7; catalog_entries=7; missing=[]"
+        },
+        {
+            "test": "Dataset access: detection_summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=10; returned=5"
+        },
+        {
+            "test": "Dataset access: data_quality_anomalies",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=1; returned=1"
+        },
+        {
+            "test": "Dataset access: national_time_series",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=166; returned=5"
+        },
+        {
+            "test": "Dataset access: peak_demand",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=166; returned=5"
+        },
+        {
+            "test": "Dataset access: state_statistical",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=620; returned=5"
+        },
+        {
+            "test": "Dataset access: supply_anomaly_register",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=1; returned=1"
+        },
+        {
+            "test": "Dataset access: reliability_anomaly_register",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=1; returned=1"
+        },
+        {
+            "test": "Anomaly dataset metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=10; columns=2"
+        },
+        {
+            "test": "Pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3; offset=2"
+        },
+        {
+            "test": "Invalid dataset handling",
+            "status": "PASS",
+            "details": "HTTP 404; expected HTTP 404"
+        },
+        {
+            "test": "Invalid pagination handling",
+            "status": "PASS",
+            "details": "HTTP 422; expected HTTP 400 or 422"
+        }
+    ]
+}

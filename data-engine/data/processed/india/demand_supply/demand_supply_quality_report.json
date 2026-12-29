@@ -1,0 +1,46 @@
+{
+    "dataset": "India Power Supply Position",
+    "source_file": "india_power_supply_position.csv",
+    "records_after_exact_deduplication": 6979,
+    "exact_duplicate_rows_removed": 0,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "reporting_levels": {
+        "State": 5793,
+        "Region": 830,
+        "Other": 190,
+        "All India": 166
+    },
+    "missing_values": {
+        "id": 0,
+        "date": 0,
+        "region": 166,
+        "state_name": 0,
+        "state_code": 1020,
+        "level": 0,
+        "energy_requirement": 4,
+        "energy_supplied": 4,
+        "energy_not_supplied": 4,
+        "energy_not_supplied_pct": 4,
+        "peak_demand": 91,
+        "peak_met": 91,
+        "peak_not_met": 91,
+        "peak_not_met_pct": 91,
+        "year": 0,
+        "month": 0,
+        "year_month": 0
+    },
+    "invalid_dates": 0,
+    "negative_measurement_counts": {
+        "energy_requirement": 0,
+        "energy_supplied": 0,
+        "energy_not_supplied": 0,
+        "peak_demand": 0,
+        "peak_met": 0,
+        "peak_not_met": 1
+    },
+    "energy_and_peak_metrics_kept_separate": true,
+    "missing_values_filled": false,
+    "reporting_levels_aggregated_separately": true,
+    "unit_conversion_performed": false
+}

@@ -1,0 +1,67 @@
+{
+    "application": "INFRAWISE",
+    "module": "Renewable Energy API",
+    "base_url": "http://127.0.0.1:8000/api/renewable",
+    "generated_at_utc": "2026-12-29T17:08:48.935985+00:00",
+    "total_tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Renewable API overview",
+            "status": "PASS",
+            "details": "HTTP 200; registered=19; available=19; status=operational"
+        },
+        {
+            "test": "Complete dataset catalog",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=19"
+        },
+        {
+            "test": "India dataset filter",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=6"
+        },
+        {
+            "test": "Global transition dataset filter",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=13"
+        },
+        {
+            "test": "India state renewable summary",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=24; returned=5"
+        },
+        {
+            "test": "India capacity and generation",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=2; returned=2"
+        },
+        {
+            "test": "Global renewable share ranking",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=209; returned=5"
+        },
+        {
+            "test": "Global renewable transition trends",
+            "status": "PASS",
+            "details": "HTTP 200; total_rows=5910; returned=5"
+        },
+        {
+            "test": "Dataset metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=24; columns=4; validated_columns=4"
+        },
+        {
+            "test": "Pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3; limit=3; offset=2"
+        },
+        {
+            "test": "Invalid dataset handling",
+            "status": "PASS",
+            "details": "HTTP 404; expected HTTP 404"
+        }
+    ]
+}

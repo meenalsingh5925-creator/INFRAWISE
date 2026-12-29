@@ -1,0 +1,19 @@
+test,status,details
+API overview,PASS,HTTP 200; JSON=7; CSV=3
+Report catalog,PASS,HTTP 200; registered=10
+Provenance records,PASS,HTTP 200; records=1; hashes checked
+Inventory response,PASS,HTTP 200; status=EMPTY; records=0
+JSON report: global_carbon_quality,PASS,HTTP 200; fields=3
+JSON report: global_ember_quality,PASS,HTTP 200; fields=3
+JSON report: india_demand_supply_quality,PASS,HTTP 200; fields=3
+JSON report: india_demand_supply_audit,PASS,HTTP 200; fields=3
+JSON report: india_supply_anomaly_audit,PASS,HTTP 200; fields=3
+JSON report: india_generation_quality,PASS,HTTP 200; fields=3
+JSON report: india_integration_audit,PASS,HTTP 200; fields=3
+CSV table: india_data_quality_anomalies,PASS,HTTP 200; returned=1; columns=27
+CSV table: india_risk_data_quality,PASS,HTTP 200; returned=5; columns=27
+CSV table: india_metric_compatibility,PASS,HTTP 200; returned=3; columns=7
+CSV metadata,PASS,HTTP 200; columns=7
+CSV pagination,PASS,HTTP 200; returned=2
+Invalid report handling,PASS,HTTP 404
+Invalid table handling,PASS,HTTP 404

@@ -1,0 +1,25 @@
+{
+    "module": "INFRAWISE Global Electricity Analytics",
+    "status": "SUCCESS",
+    "input_records": 104169,
+    "country_records": 97903,
+    "regional_records_excluded": 6266,
+    "unique_countries_or_economies": 209,
+    "year_start": 1985,
+    "year_end": 2025,
+    "india_generation_records": 41,
+    "india_indicator_records": 231,
+    "india_fuel_mix_records": 328,
+    "duplicate_country_year_source_keys": 0,
+    "methodology": [
+        "Country/economy records are analysed separately from regional records.",
+        "Generation trends use the exact Total generation category.",
+        "Fuel mix uses detailed non-aggregated source categories.",
+        "Demand and net imports are not treated as domestic generation.",
+        "Overlapping aggregate source categories are not added together.",
+        "Latest country values use each area's latest available year.",
+        "No missing values are replaced with zero.",
+        "No country values are summed to construct a global total."
+    ],
+    "output_directory": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed/global/electricity_analytics"
+}

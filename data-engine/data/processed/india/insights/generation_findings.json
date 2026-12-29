@@ -1,0 +1,21 @@
+{
+    "dataset": "India electricity generation",
+    "coverage": "October 2015",
+    "data_scope": "India",
+    "record_count": 458,
+    "fuel_categories": 5,
+    "total_actual_generation": 98067.84,
+    "total_planned_generation": 96586.0,
+    "total_installed_capacity": 245155.021,
+    "overall_achievement_pct": 101.53421820967843,
+    "leading_fuel": "COAL",
+    "leading_fuel_share_pct": 83.59476460376817,
+    "leading_state": "MAHARASHTRA",
+    "leading_region": "REG2",
+    "limitations": [
+        "Single reporting month only",
+        "Not suitable for historical forecasting",
+        "Source measurement units require verification",
+        "Findings describe this dataset, not current national conditions"
+    ]
+}

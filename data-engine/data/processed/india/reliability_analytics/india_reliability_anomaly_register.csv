@@ -1,0 +1,2 @@
+id,date,region,state_name,state_code,level,energy_requirement,energy_supplied,energy_not_supplied,energy_not_supplied_pct,peak_demand,peak_met,peak_not_met,peak_not_met_pct,year,month,year_month
+95,2013-03-01,Western,Madhya Pradesh,23.0,State,4370.0,4296.0,74.0,1.7,8164.0,8167.0,-3.0,0.0,2013,3,2013-03

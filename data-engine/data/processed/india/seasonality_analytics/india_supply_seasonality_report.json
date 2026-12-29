@@ -1,0 +1,35 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Supply Seasonality Analyzer",
+    "records_analyzed": 166,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "months_covered": 12,
+    "season_definitions": {
+        "1": "WINTER",
+        "2": "WINTER",
+        "3": "SUMMER",
+        "4": "SUMMER",
+        "5": "SUMMER",
+        "6": "MONSOON",
+        "7": "MONSOON",
+        "8": "MONSOON",
+        "9": "MONSOON",
+        "10": "POST_MONSOON",
+        "11": "POST_MONSOON",
+        "12": "WINTER"
+    },
+    "highest_average_requirement_month": "August",
+    "lowest_average_requirement_month": "November",
+    "highest_average_shortage_month": "January",
+    "units_verified": false,
+    "seasonality_method": "Descriptive averages across available monthly observations; not a causal or statistically validated seasonal model.",
+    "partial_year_warning": "2026 contains observations only through October.",
+    "missing_values_preserved": true,
+    "negative_source_values_modified": false,
+    "outputs": [
+        "india_monthly_seasonality.csv",
+        "india_seasonal_supply_summary.csv",
+        "india_yearly_monthly_supply_patterns.csv"
+    ]
+}

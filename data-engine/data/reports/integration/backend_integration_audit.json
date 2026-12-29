@@ -1,0 +1,485 @@
+{
+    "project": "INFRAWISE",
+    "module": "BACKEND_INTEGRATION_AUDIT",
+    "module_version": "2.0.0",
+    "generated_at_utc": "2026-12-29T16:49:59.154178+00:00",
+    "overall_status": "STRUCTURAL_AUDIT_WITH_PENDING_ITEMS",
+    "summary": {
+        "checks_passed": 72,
+        "checks_failed": 0,
+        "checks_pending": 1,
+        "total_checks": 73
+    },
+    "category_summary": {
+        "directories": {
+            "passed": 10,
+            "total": 10
+        },
+        "modules": {
+            "passed": 46,
+            "total": 46
+        },
+        "dependencies": {
+            "passed": 10,
+            "total": 10
+        },
+        "registries": {
+            "passed": 3,
+            "total": 3
+        }
+    },
+    "data_availability": {
+        "india_raw_files": 2,
+        "global_raw_files": 1,
+        "processed_files": 148,
+        "external_files": 0
+    },
+    "checks": [
+        {
+            "category": "DIRECTORY",
+            "name": "data/raw/india",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/india"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "data/raw/global",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/global"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "data/processed",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "data/external",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/external"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "ingestion",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/ingestion"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "processing",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/processing"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "schemas",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/schemas"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "validation",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/validation"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "config",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/config"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "api",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/api"
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.india_sources",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.global_sources",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.india_data_catalog",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.data_ingestor",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.source_registry_manager",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.source_downloader",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.provenance_tracker",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "ingestion.acquisition_manager",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "schemas.electricity_schema",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.electricity_validator",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.data_inventory",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.quality_rules",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.pipeline_validator",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.india_metric_contract_validator",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.india_supply_anomaly_audit",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.downstream_integration_audit",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.downstream_schema_compatibility_audit",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "validation.integration_audit",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.data_cleaner",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.dataset_classifier",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.dataset_merger",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.demand_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.ember_global_processor",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.global_carbon_intensity_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.global_electricity_analytics",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.global_energy_transition_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_anomaly_detection",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_dataset_integration",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_demand_analytics",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_demand_supply",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_demand_supply_processor",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_demand_supply_risk_engine",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_forecast_final_audit",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_generation_demand_integration",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_generation_forecasting",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_generation_insights",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_generation_processor",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_generation_state_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_metric_contract_registry",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_reliability_analytics",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_renewable_analytics",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_supply_forecasting",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_supply_seasonality_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.india_supply_trend_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "processing.global_energy_transition_analyzer",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "PYTHON_MODULE",
+            "name": "config.settings",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "pandas",
+            "status": "PASS",
+            "details": "Import name: pandas"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "numpy",
+            "status": "PASS",
+            "details": "Import name: numpy"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "pyarrow",
+            "status": "PASS",
+            "details": "Import name: pyarrow"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "requests",
+            "status": "PASS",
+            "details": "Import name: requests"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "openpyxl",
+            "status": "PASS",
+            "details": "Import name: openpyxl"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "pydantic",
+            "status": "PASS",
+            "details": "Import name: pydantic"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "python-dotenv",
+            "status": "PASS",
+            "details": "Import name: dotenv"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "scikit-learn",
+            "status": "PASS",
+            "details": "Import name: sklearn"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "fastapi",
+            "status": "PASS",
+            "details": "Import name: fastapi"
+        },
+        {
+            "category": "DEPENDENCY",
+            "name": "uvicorn",
+            "status": "PASS",
+            "details": "Import name: uvicorn"
+        },
+        {
+            "category": "REGISTRY",
+            "name": "data/source_registry_india.json",
+            "status": "PASS",
+            "details": "Valid JSON list or object."
+        },
+        {
+            "category": "REGISTRY",
+            "name": "data/source_registry_global.json",
+            "status": "PASS",
+            "details": "Valid JSON list or object."
+        },
+        {
+            "category": "REGISTRY",
+            "name": "data/master_source_registry.json",
+            "status": "PASS",
+            "details": "Valid JSON list or object."
+        },
+        {
+            "category": "DATA_AVAILABILITY",
+            "name": "india_raw_files",
+            "status": "PASS",
+            "details": "2 files detected."
+        },
+        {
+            "category": "DATA_AVAILABILITY",
+            "name": "global_raw_files",
+            "status": "PASS",
+            "details": "1 files detected."
+        },
+        {
+            "category": "DATA_AVAILABILITY",
+            "name": "processed_files",
+            "status": "PASS",
+            "details": "148 files detected."
+        },
+        {
+            "category": "DATA_AVAILABILITY",
+            "name": "external_files",
+            "status": "PENDING",
+            "details": "0 files detected."
+        }
+    ],
+    "limitations": [
+        "Successful imports do not establish analytical validity.",
+        "Dependency availability does not establish version compatibility.",
+        "Registry JSON validity does not establish source accuracy.",
+        "File presence does not establish dataset quality.",
+        "No model accuracy or forecast performance is evaluated.",
+        "This audit does not modify source or processed datasets."
+    ]
+}

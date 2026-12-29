@@ -1,0 +1,38 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Reliability Analytics",
+    "national_observations": 166,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "states_analyzed": 36,
+    "regions_analyzed": 5,
+    "best_observed_month": {
+        "date": "2025-11-01",
+        "shortage_pct": 0.015435232950160445
+    },
+    "worst_observed_month": {
+        "date": "2013-01-01",
+        "shortage_pct": 9.913782921932206
+    },
+    "highest_shortage_state": "Jammu And Kashmir",
+    "lowest_shortage_state": "Lakshadweep",
+    "anomaly_records": 1,
+    "units_verified": false,
+    "classification_note": "Thresholds are provisional analytical bands, not official regulatory reliability standards.",
+    "limitations": [
+        "Monthly aggregate data cannot establish customer-level interruption reliability.",
+        "SAIDI and SAIFI cannot be calculated from this dataset alone.",
+        "2026 contains only ten reported months.",
+        "One historical negative peak_not_met value is preserved as an anomaly.",
+        "State and regional records are analyzed separately from national records."
+    ],
+    "outputs": [
+        "india_national_reliability_monthly.csv",
+        "india_annual_reliability_summary.csv",
+        "india_state_reliability_summary.csv",
+        "india_regional_reliability_summary.csv",
+        "india_monthly_reliability_trends.csv",
+        "india_seasonal_reliability_summary.csv",
+        "india_reliability_anomaly_register.csv"
+    ]
+}

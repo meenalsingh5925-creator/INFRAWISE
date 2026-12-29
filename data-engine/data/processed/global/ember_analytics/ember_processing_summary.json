@@ -1,0 +1,40 @@
+{
+    "dataset": "INFRAWISE Global Ember Analytics",
+    "status": "SUCCESS",
+    "records_processed": 104169,
+    "years": {
+        "start": 1985,
+        "end": 2025
+    },
+    "geography": {
+        "country_or_economy_records": 97903,
+        "regional_records": 6266,
+        "unique_areas": 224
+    },
+    "source_categories": [
+        "Bioenergy",
+        "Clean",
+        "Coal",
+        "Demand",
+        "Fossil",
+        "Gas",
+        "Hydro",
+        "Hydro, bioenergy and other renewables",
+        "Net imports",
+        "Nuclear",
+        "Other fossil",
+        "Other renewables",
+        "Renewables",
+        "Solar",
+        "Total generation",
+        "Wind",
+        "Wind and solar"
+    ],
+    "outputs_directory": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed/global/ember_analytics",
+    "analytical_policy": [
+        "No double counting of aggregated and disaggregated sources.",
+        "No summation of overlapping electricity source categories.",
+        "No mixing of regional and country/economy records.",
+        "No conversion of missing values to zero."
+    ]
+}

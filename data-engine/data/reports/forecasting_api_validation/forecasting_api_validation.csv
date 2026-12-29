@@ -1,0 +1,11 @@
+test,status,detail
+Forecasting API overview,PASS,HTTP 200; status=available; datasets=14
+Forecasting dataset catalog,PASS,HTTP 200; registered=14; available=14
+India supply forecast,PASS,HTTP 200; rows=12; returned=12; columns=3
+Supply model comparison,PASS,HTTP 200; rows=3; columns=4
+Supply forecast validation,PASS,HTTP 200; rows=24; columns=5
+Generation baseline forecast,PASS,HTTP 200; rows=40; columns=11
+Generation scenario analytics,PASS,HTTP 200; rows=15; columns=9
+Forecast metadata,PASS,HTTP 200; metadata fields=11
+Forecast pagination,PASS,HTTP 200; returned=5; limit=5; offset=0
+Invalid forecast type handling,PASS,HTTP 404; response={'detail': 'Unknown forecast type: unknown'}

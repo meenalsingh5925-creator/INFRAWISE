@@ -1,0 +1,4 @@
+sector,station_records,installed_capacity,program_generation,actual_generation
+CENTRAL,98,77825.45,33730.0,33925.06
+PVT,135,74978.101,27201.0,32603.2
+STATE,225,92351.47,35655.0,31539.58

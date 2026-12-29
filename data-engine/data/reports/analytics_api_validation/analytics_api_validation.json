@@ -1,0 +1,52 @@
+{
+    "application": "INFRAWISE",
+    "module": "Analytics API",
+    "timestamp_utc": "2026-12-29T16:52:35.935579+00:00",
+    "base_url": "http://127.0.0.1:8000",
+    "total_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Analytics API overview",
+            "status": "PASS",
+            "details": "HTTP 200; registered=49"
+        },
+        {
+            "test": "Analytics catalog",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=49; domains=['global', 'india']"
+        },
+        {
+            "test": "India annual demand analytics",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; columns=8"
+        },
+        {
+            "test": "India regional risk analytics",
+            "status": "PASS",
+            "details": "HTTP 200; regions=5"
+        },
+        {
+            "test": "Global electricity indicators",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5"
+        },
+        {
+            "test": "Analytics metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=14; columns=8"
+        },
+        {
+            "test": "Analytics pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3"
+        },
+        {
+            "test": "Invalid analytics domain handling",
+            "status": "PASS",
+            "details": "HTTP 404"
+        }
+    ]
+}

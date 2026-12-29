@@ -1,0 +1,52 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Demand-Supply Risk Engine",
+    "source_records": 6979,
+    "national_monthly_records": 166,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "states_analyzed": 36,
+    "regions_analyzed": 5,
+    "highest_relative_state_priority": "JAMMU AND KASHMIR",
+    "highest_relative_region_priority": "NORTH EASTERN",
+    "highest_national_shortage_month": {
+        "date": "2013-01-01",
+        "energy_shortage_pct": 9.913782921932206
+    },
+    "risk_model": {
+        "method": "Relative percentile composite",
+        "energy_shortage_weight": 0.6,
+        "peak_shortage_weight": 0.4,
+        "score_range": "0 to 100",
+        "calibrated_probability": false,
+        "official_regulatory_model": false,
+        "classification_basis": "Provisional energy shortage thresholds"
+    },
+    "data_quality": {
+        "flagged_records": 778,
+        "negative_energy_shortage_records": 0,
+        "negative_peak_shortage_records": 1,
+        "energy_balance_flags": 605,
+        "peak_balance_flags": 213,
+        "original_source_values_modified": false
+    },
+    "limitations": [
+        "Risk scores are relative to the observed state or regional sample.",
+        "Scores are not blackout probabilities.",
+        "Weights are provisional and not empirically calibrated.",
+        "Units have not been independently verified.",
+        "Monthly data cannot establish real-time grid risk.",
+        "Customer-level interruption data is unavailable.",
+        "2026 coverage ends in October.",
+        "Negative peak-not-met records are excluded from peak risk calculations but preserved in the source."
+    ],
+    "outputs": [
+        "india_national_monthly_risk.csv",
+        "india_state_risk_ranking.csv",
+        "india_regional_risk_ranking.csv",
+        "india_annual_risk_summary.csv",
+        "india_monthly_risk_priority.csv",
+        "india_risk_data_quality_register.csv",
+        "india_demand_supply_risk_report.json"
+    ]
+}

@@ -1,0 +1,17 @@
+test,status,details
+Source API overview,PASS,HTTP 200
+Master registry,PASS,HTTP 200; sources=6
+India registry,PASS,HTTP 200; sources=3
+Global registry,PASS,HTTP 200; sources=3
+Registry consistency,PASS,master=6; India=3; Global=3
+CEA source lookup,PASS,HTTP 200; status=NOT_YET_ACQUIRED
+Ember source lookup,PASS,HTTP 200; status=ACQUIRED
+Invalid source handling,PASS,HTTP 404
+Provenance listing,PASS,HTTP 200; records=1
+Provenance metadata completeness,PASS,Required fields checked=9
+Individual provenance lookup,PASS,HTTP 200
+Integrity endpoint,PASS,HTTP 200; datasets=1
+SHA-256 checksum verification,PASS,status=VERIFIED
+Provenance pagination,PASS,HTTP 200; returned=1
+Invalid provenance file handling,PASS,HTTP 404
+Invalid registry scope handling,PASS,HTTP 422

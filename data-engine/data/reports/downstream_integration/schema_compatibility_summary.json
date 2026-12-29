@@ -1,0 +1,30 @@
+{
+    "project": "INFRAWISE",
+    "audit": "DOWNSTREAM_SCHEMA_COMPATIBILITY_AUDIT",
+    "module_version": "2.0.0",
+    "generated_at_utc": "2026-12-29T17:25:31.358631+00:00",
+    "files_discovered": 121,
+    "files_inspected": 121,
+    "files_failed": 0,
+    "datasets_requiring_column_review": 0,
+    "csv_parquet_pairs_compared": 4,
+    "csv_parquet_schema_mismatches": 0,
+    "overall_status": "INSPECTION_COMPLETE",
+    "schema_rules": {
+        "column_normalization": "Lowercase, trim whitespace and replace non-alphanumeric characters with underscores.",
+        "semantic_classification": "Keyword-based candidate classification.",
+        "empty_column_policy": "Reported without automatic deletion.",
+        "data_modification": false
+    },
+    "limitations": [
+        "Semantic candidates are not confirmed meanings.",
+        "Matching column names do not prove matching units.",
+        "Matching schemas do not prove compatible time periods.",
+        "Matching schemas do not prove compatible geography.",
+        "Matching data types do not prove equivalent definitions.",
+        "Missing values are reported but not automatically treated as errors.",
+        "CSV and Parquet schema comparison is limited to files sharing a relative stem."
+    ],
+    "read_failures": [],
+    "reports_directory": "data/reports/downstream_integration"
+}

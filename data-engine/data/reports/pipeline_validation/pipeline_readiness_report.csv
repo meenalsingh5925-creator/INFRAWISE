@@ -1,0 +1,100 @@
+category,name,status,details
+DIRECTORY,India raw-data directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/india
+DIRECTORY,Global raw-data directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/global
+DIRECTORY,Processed-data directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/data/processed
+DIRECTORY,Ingestion directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/ingestion
+DIRECTORY,Processing directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/processing
+DIRECTORY,Validation directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/validation
+DIRECTORY,Schemas directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/schemas
+DIRECTORY,Configuration directory,PASS,/Users/meenalsingh49/INFRAWISE/data-engine/config
+MODULE_FILE,ingestion.india_sources,PASS,Module file exists.
+MODULE_FILE,ingestion.global_sources,PASS,Module file exists.
+MODULE_FILE,ingestion.india_data_catalog,PASS,Module file exists.
+MODULE_FILE,ingestion.data_ingestor,PASS,Module file exists.
+MODULE_FILE,ingestion.source_registry_manager,PASS,Module file exists.
+MODULE_FILE,ingestion.source_downloader,PASS,Module file exists.
+MODULE_FILE,ingestion.provenance_tracker,PASS,Module file exists.
+MODULE_FILE,ingestion.acquisition_manager,PASS,Module file exists.
+MODULE_FILE,schemas.electricity_schema,PASS,Module file exists.
+MODULE_FILE,validation.electricity_validator,PASS,Module file exists.
+MODULE_FILE,validation.data_inventory,PASS,Module file exists.
+MODULE_FILE,validation.quality_rules,PASS,Module file exists.
+MODULE_FILE,validation.pipeline_validator,PASS,Module file exists.
+MODULE_FILE,validation.india_metric_contract_validator,PASS,Module file exists.
+MODULE_FILE,validation.india_supply_anomaly_audit,PASS,Module file exists.
+MODULE_FILE,processing.data_cleaner,PASS,Module file exists.
+MODULE_FILE,processing.dataset_classifier,PASS,Module file exists.
+MODULE_FILE,processing.dataset_merger,PASS,Module file exists.
+MODULE_FILE,processing.demand_analyzer,PASS,Module file exists.
+MODULE_FILE,processing.ember_global_processor,PASS,Module file exists.
+MODULE_FILE,processing.global_carbon_intensity_analyzer,PASS,Module file exists.
+MODULE_FILE,processing.global_electricity_analytics,PASS,Module file exists.
+MODULE_FILE,processing.global_energy_transition_analyzer,PASS,Module file exists.
+MODULE_FILE,processing.india_anomaly_detection,PASS,Module file exists.
+MODULE_FILE,processing.india_dataset_integration,PASS,Module file exists.
+MODULE_FILE,processing.india_demand_analytics,PASS,Module file exists.
+MODULE_FILE,processing.india_demand_supply,PASS,Module file exists.
+MODULE_FILE,processing.india_demand_supply_processor,PASS,Module file exists.
+MODULE_FILE,processing.india_demand_supply_risk_engine,PASS,Module file exists.
+MODULE_FILE,processing.india_forecast_final_audit,PASS,Module file exists.
+MODULE_FILE,processing.india_generation_demand_integration,PASS,Module file exists.
+MODULE_FILE,processing.india_generation_forecasting,PASS,Module file exists.
+MODULE_FILE,processing.india_generation_insights,PASS,Module file exists.
+MODULE_FILE,processing.india_generation_processor,PASS,Module file exists.
+MODULE_FILE,processing.india_generation_state_analyzer,PASS,Module file exists.
+MODULE_FILE,processing.india_metric_contract_registry,PASS,Module file exists.
+MODULE_FILE,processing.india_reliability_analytics,PASS,Module file exists.
+MODULE_FILE,processing.india_renewable_analytics,PASS,Module file exists.
+MODULE_FILE,processing.india_supply_forecasting,PASS,Module file exists.
+MODULE_FILE,processing.india_supply_seasonality_analyzer,PASS,Module file exists.
+MODULE_FILE,processing.india_supply_trend_analyzer,PASS,Module file exists.
+MODULE_FILE,config.settings,PASS,Module file exists.
+MODULE_IMPORT,ingestion.india_sources,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.global_sources,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.india_data_catalog,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.data_ingestor,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.source_registry_manager,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.source_downloader,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.provenance_tracker,PASS,Module imported successfully.
+MODULE_IMPORT,ingestion.acquisition_manager,PASS,Module imported successfully.
+MODULE_IMPORT,schemas.electricity_schema,PASS,Module imported successfully.
+MODULE_IMPORT,validation.electricity_validator,PASS,Module imported successfully.
+MODULE_IMPORT,validation.data_inventory,PASS,Module imported successfully.
+MODULE_IMPORT,validation.quality_rules,PASS,Module imported successfully.
+MODULE_IMPORT,validation.pipeline_validator,PASS,Module imported successfully.
+MODULE_IMPORT,validation.india_metric_contract_validator,PASS,Module imported successfully.
+MODULE_IMPORT,validation.india_supply_anomaly_audit,PASS,Module imported successfully.
+MODULE_IMPORT,processing.data_cleaner,PASS,Module imported successfully.
+MODULE_IMPORT,processing.dataset_classifier,PASS,Module imported successfully.
+MODULE_IMPORT,processing.dataset_merger,PASS,Module imported successfully.
+MODULE_IMPORT,processing.demand_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,processing.ember_global_processor,PASS,Module imported successfully.
+MODULE_IMPORT,processing.global_carbon_intensity_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,processing.global_electricity_analytics,PASS,Module imported successfully.
+MODULE_IMPORT,processing.global_energy_transition_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_anomaly_detection,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_dataset_integration,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_demand_analytics,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_demand_supply,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_demand_supply_processor,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_demand_supply_risk_engine,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_forecast_final_audit,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_generation_demand_integration,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_generation_forecasting,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_generation_insights,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_generation_processor,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_generation_state_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_metric_contract_registry,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_reliability_analytics,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_renewable_analytics,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_supply_forecasting,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_supply_seasonality_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,processing.india_supply_trend_analyzer,PASS,Module imported successfully.
+MODULE_IMPORT,config.settings,PASS,Module imported successfully.
+SOURCE_REGISTRY,India source registry,PASS,Valid JSON registry.
+SOURCE_REGISTRY,Global source registry,PASS,Valid JSON registry.
+SUPPORTED_FORMAT,.csv,PASS,Registered in central configuration.
+SUPPORTED_FORMAT,.json,PASS,Registered in central configuration.
+SUPPORTED_FORMAT,.parquet,PASS,Registered in central configuration.
+SUPPORTED_FORMAT,.xls,PASS,Registered in central configuration.
+SUPPORTED_FORMAT,.xlsx,PASS,Registered in central configuration.

@@ -1,0 +1,18 @@
+electricity_source,is_aggregated_source,record_count,first_year,last_year,area_count
+Bioenergy,False,6235,1985,2025,224
+Clean,True,6300,1985,2025,224
+Coal,False,6191,1985,2025,220
+Demand,True,6307,1985,2025,224
+Fossil,True,6307,1985,2025,224
+Gas,False,6124,1985,2025,217
+Hydro,False,6206,1985,2025,223
+"Hydro, bioenergy and other renewables",True,6300,1985,2025,224
+Net imports,False,5582,1990,2025,210
+Nuclear,False,5843,1985,2025,215
+Other fossil,False,6301,1985,2025,224
+Other renewables,False,5317,1990,2025,199
+Renewables,True,6300,1985,2025,224
+Solar,False,6239,1985,2025,224
+Total generation,True,6307,1985,2025,224
+Wind,False,6049,1985,2025,221
+Wind and solar,True,6261,1985,2025,224

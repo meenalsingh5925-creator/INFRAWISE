@@ -1,0 +1,62 @@
+{
+    "platform": "INFRAWISE",
+    "module": "Forecasting API",
+    "base_url": "http://127.0.0.1:8000",
+    "validation_timestamp_utc": "2026-12-29T16:52:56.032880+00:00",
+    "total_tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Forecasting API overview",
+            "status": "PASS",
+            "detail": "HTTP 200; status=available; datasets=14"
+        },
+        {
+            "test": "Forecasting dataset catalog",
+            "status": "PASS",
+            "detail": "HTTP 200; registered=14; available=14"
+        },
+        {
+            "test": "India supply forecast",
+            "status": "PASS",
+            "detail": "HTTP 200; rows=12; returned=12; columns=3"
+        },
+        {
+            "test": "Supply model comparison",
+            "status": "PASS",
+            "detail": "HTTP 200; rows=3; columns=4"
+        },
+        {
+            "test": "Supply forecast validation",
+            "status": "PASS",
+            "detail": "HTTP 200; rows=24; columns=5"
+        },
+        {
+            "test": "Generation baseline forecast",
+            "status": "PASS",
+            "detail": "HTTP 200; rows=40; columns=11"
+        },
+        {
+            "test": "Generation scenario analytics",
+            "status": "PASS",
+            "detail": "HTTP 200; rows=15; columns=9"
+        },
+        {
+            "test": "Forecast metadata",
+            "status": "PASS",
+            "detail": "HTTP 200; metadata fields=11"
+        },
+        {
+            "test": "Forecast pagination",
+            "status": "PASS",
+            "detail": "HTTP 200; returned=5; limit=5; offset=0"
+        },
+        {
+            "test": "Invalid forecast type handling",
+            "status": "PASS",
+            "detail": "HTTP 404; response={'detail': 'Unknown forecast type: unknown'}"
+        }
+    ]
+}

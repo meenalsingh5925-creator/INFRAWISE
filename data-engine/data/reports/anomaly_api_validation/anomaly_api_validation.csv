@@ -1,0 +1,14 @@
+test,status,details
+Anomaly API overview,PASS,HTTP 200; registered=7; available=7
+Complete anomaly catalog,PASS,HTTP 200; registered=7; catalog_entries=7; missing=[]
+Dataset access: detection_summary,PASS,HTTP 200; total_rows=10; returned=5
+Dataset access: data_quality_anomalies,PASS,HTTP 200; total_rows=1; returned=1
+Dataset access: national_time_series,PASS,HTTP 200; total_rows=166; returned=5
+Dataset access: peak_demand,PASS,HTTP 200; total_rows=166; returned=5
+Dataset access: state_statistical,PASS,HTTP 200; total_rows=620; returned=5
+Dataset access: supply_anomaly_register,PASS,HTTP 200; total_rows=1; returned=1
+Dataset access: reliability_anomaly_register,PASS,HTTP 200; total_rows=1; returned=1
+Anomaly dataset metadata,PASS,HTTP 200; rows=10; columns=2
+Pagination,PASS,HTTP 200; returned=3; offset=2
+Invalid dataset handling,PASS,HTTP 404; expected HTTP 404
+Invalid pagination handling,PASS,HTTP 422; expected HTTP 400 or 422

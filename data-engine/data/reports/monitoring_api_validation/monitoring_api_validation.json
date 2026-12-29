@@ -1,0 +1,85 @@
+{
+    "module": "INFRAWISE Monitoring API",
+    "validation_timestamp": "2026-12-29T02:07:12.439562+00:00",
+    "total_tests": 15,
+    "passed": 15,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Monitoring overview",
+            "status": "PASS",
+            "details": "HTTP 200"
+        },
+        {
+            "test": "Overall monitoring status",
+            "status": "PASS",
+            "details": "status=operational"
+        },
+        {
+            "test": "Required directory availability",
+            "status": "PASS",
+            "details": "checks=4"
+        },
+        {
+            "test": "Detailed health endpoint",
+            "status": "PASS",
+            "details": "HTTP 200; checks=5"
+        },
+        {
+            "test": "Directory existence and readability",
+            "status": "PASS",
+            "details": "directories=5"
+        },
+        {
+            "test": "Storage monitoring endpoint",
+            "status": "PASS",
+            "details": "HTTP 200; directories=3"
+        },
+        {
+            "test": "Storage file count consistency",
+            "status": "PASS",
+            "details": "files=177"
+        },
+        {
+            "test": "Storage size consistency",
+            "status": "PASS",
+            "details": "bytes=80989125"
+        },
+        {
+            "test": "Storage MB calculation",
+            "status": "PASS",
+            "details": "size_mb=77.237"
+        },
+        {
+            "test": "Pipeline monitoring endpoint",
+            "status": "PASS",
+            "details": "HTTP 200"
+        },
+        {
+            "test": "Pipeline execution tracking disclosure",
+            "status": "PASS",
+            "details": "status=NOT_TRACKED"
+        },
+        {
+            "test": "Environment monitoring endpoint",
+            "status": "PASS",
+            "details": "HTTP 200; platform=darwin"
+        },
+        {
+            "test": "Disk capacity consistency",
+            "status": "PASS",
+            "details": "used_percent=50.32"
+        },
+        {
+            "test": "Disk usage percentage",
+            "status": "PASS",
+            "details": "percentage=50.32"
+        },
+        {
+            "test": "Existing base health endpoint preserved",
+            "status": "PASS",
+            "details": "HTTP 200"
+        }
+    ]
+}

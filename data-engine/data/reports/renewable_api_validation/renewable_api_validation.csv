@@ -1,0 +1,12 @@
+test,status,details
+Renewable API overview,PASS,HTTP 200; registered=19; available=19; status=operational
+Complete dataset catalog,PASS,HTTP 200; datasets=19
+India dataset filter,PASS,HTTP 200; datasets=6
+Global transition dataset filter,PASS,HTTP 200; datasets=13
+India state renewable summary,PASS,HTTP 200; total_rows=24; returned=5
+India capacity and generation,PASS,HTTP 200; total_rows=2; returned=2
+Global renewable share ranking,PASS,HTTP 200; total_rows=209; returned=5
+Global renewable transition trends,PASS,HTTP 200; total_rows=5910; returned=5
+Dataset metadata,PASS,HTTP 200; rows=24; columns=4; validated_columns=4
+Pagination,PASS,HTTP 200; returned=3; limit=3; offset=2
+Invalid dataset handling,PASS,HTTP 404; expected HTTP 404

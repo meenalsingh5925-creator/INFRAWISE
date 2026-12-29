@@ -1,0 +1,657 @@
+{
+    "project": "INFRAWISE",
+    "module": "PIPELINE_READINESS_VALIDATOR",
+    "module_version": "2.0.0",
+    "generated_at_utc": "2026-12-29T17:15:20.768528+00:00",
+    "overall_status": "STRUCTURAL_VALIDATION_PASSED",
+    "summary": {
+        "total_checks": 99,
+        "passed": 99,
+        "failed": 0,
+        "pending": 0,
+        "informational": 0
+    },
+    "category_summary": {
+        "DIRECTORY": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0,
+            "pending": 0
+        },
+        "MODULE_FILE": {
+            "total": 42,
+            "passed": 42,
+            "failed": 0,
+            "pending": 0
+        },
+        "MODULE_IMPORT": {
+            "total": 42,
+            "passed": 42,
+            "failed": 0,
+            "pending": 0
+        },
+        "SOURCE_REGISTRY": {
+            "total": 2,
+            "passed": 2,
+            "failed": 0,
+            "pending": 0
+        },
+        "SUPPORTED_FORMAT": {
+            "total": 5,
+            "passed": 5,
+            "failed": 0,
+            "pending": 0
+        }
+    },
+    "supported_file_formats": [
+        ".csv",
+        ".json",
+        ".parquet",
+        ".xls",
+        ".xlsx"
+    ],
+    "checks": [
+        {
+            "category": "DIRECTORY",
+            "name": "India raw-data directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/india"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Global raw-data directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/global"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Processed-data directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/data/processed"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Ingestion directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/ingestion"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Processing directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/processing"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Validation directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/validation"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Schemas directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/schemas"
+        },
+        {
+            "category": "DIRECTORY",
+            "name": "Configuration directory",
+            "status": "PASS",
+            "details": "/Users/meenalsingh49/INFRAWISE/data-engine/config"
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.india_sources",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.global_sources",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.india_data_catalog",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.data_ingestor",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.source_registry_manager",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.source_downloader",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.provenance_tracker",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "ingestion.acquisition_manager",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "schemas.electricity_schema",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.electricity_validator",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.data_inventory",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.quality_rules",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.pipeline_validator",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.india_metric_contract_validator",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "validation.india_supply_anomaly_audit",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.data_cleaner",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.dataset_classifier",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.dataset_merger",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.demand_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.ember_global_processor",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.global_carbon_intensity_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.global_electricity_analytics",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.global_energy_transition_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_anomaly_detection",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_dataset_integration",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_demand_analytics",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_demand_supply",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_demand_supply_processor",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_demand_supply_risk_engine",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_forecast_final_audit",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_generation_demand_integration",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_generation_forecasting",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_generation_insights",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_generation_processor",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_generation_state_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_metric_contract_registry",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_reliability_analytics",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_renewable_analytics",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_supply_forecasting",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_supply_seasonality_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "processing.india_supply_trend_analyzer",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_FILE",
+            "name": "config.settings",
+            "status": "PASS",
+            "details": "Module file exists."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.india_sources",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.global_sources",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.india_data_catalog",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.data_ingestor",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.source_registry_manager",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.source_downloader",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.provenance_tracker",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "ingestion.acquisition_manager",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "schemas.electricity_schema",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.electricity_validator",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.data_inventory",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.quality_rules",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.pipeline_validator",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.india_metric_contract_validator",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "validation.india_supply_anomaly_audit",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.data_cleaner",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.dataset_classifier",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.dataset_merger",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.demand_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.ember_global_processor",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.global_carbon_intensity_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.global_electricity_analytics",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.global_energy_transition_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_anomaly_detection",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_dataset_integration",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_demand_analytics",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_demand_supply",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_demand_supply_processor",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_demand_supply_risk_engine",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_forecast_final_audit",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_generation_demand_integration",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_generation_forecasting",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_generation_insights",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_generation_processor",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_generation_state_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_metric_contract_registry",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_reliability_analytics",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_renewable_analytics",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_supply_forecasting",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_supply_seasonality_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "processing.india_supply_trend_analyzer",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "MODULE_IMPORT",
+            "name": "config.settings",
+            "status": "PASS",
+            "details": "Module imported successfully."
+        },
+        {
+            "category": "SOURCE_REGISTRY",
+            "name": "India source registry",
+            "status": "PASS",
+            "details": "Valid JSON registry."
+        },
+        {
+            "category": "SOURCE_REGISTRY",
+            "name": "Global source registry",
+            "status": "PASS",
+            "details": "Valid JSON registry."
+        },
+        {
+            "category": "SUPPORTED_FORMAT",
+            "name": ".csv",
+            "status": "PASS",
+            "details": "Registered in central configuration."
+        },
+        {
+            "category": "SUPPORTED_FORMAT",
+            "name": ".json",
+            "status": "PASS",
+            "details": "Registered in central configuration."
+        },
+        {
+            "category": "SUPPORTED_FORMAT",
+            "name": ".parquet",
+            "status": "PASS",
+            "details": "Registered in central configuration."
+        },
+        {
+            "category": "SUPPORTED_FORMAT",
+            "name": ".xls",
+            "status": "PASS",
+            "details": "Registered in central configuration."
+        },
+        {
+            "category": "SUPPORTED_FORMAT",
+            "name": ".xlsx",
+            "status": "PASS",
+            "details": "Registered in central configuration."
+        }
+    ],
+    "limitations": [
+        "Directory availability does not establish data availability.",
+        "Successful imports do not establish analytical correctness.",
+        "Registry JSON validity does not establish source accuracy.",
+        "Supported formats do not establish successful file parsing.",
+        "No model training or performance evaluation is performed.",
+        "This validator does not modify datasets or application configuration."
+    ]
+}

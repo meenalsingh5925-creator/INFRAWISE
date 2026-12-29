@@ -1,0 +1,64 @@
+{
+    "module": "Unified Data Access Validator",
+    "total_checks": 11,
+    "passed": 11,
+    "failed": 0,
+    "status": "PASS",
+    "checks": [
+        {
+            "check": "Dataset catalog discovery",
+            "status": "PASS",
+            "details": "121 datasets discovered"
+        },
+        {
+            "check": "India domain filtering",
+            "status": "PASS",
+            "details": "76 India datasets"
+        },
+        {
+            "check": "Global domain filtering",
+            "status": "PASS",
+            "details": "43 global datasets"
+        },
+        {
+            "check": "India CSV loading",
+            "status": "PASS",
+            "details": "458 rows, 14 columns"
+        },
+        {
+            "check": "Global CSV loading",
+            "status": "PASS",
+            "details": "5917 rows, 25 columns"
+        },
+        {
+            "check": "Parquet loading",
+            "status": "PASS",
+            "details": "104169 rows, 25 columns"
+        },
+        {
+            "check": "Dataset keyword search",
+            "status": "PASS",
+            "details": "28 matching datasets"
+        },
+        {
+            "check": "Ambiguous filename rejection",
+            "status": "PASS",
+            "details": "Ambiguous filename correctly rejected"
+        },
+        {
+            "check": "Missing dataset rejection",
+            "status": "PASS",
+            "details": "Missing dataset correctly rejected"
+        },
+        {
+            "check": "Dataset metadata description",
+            "status": "PASS",
+            "details": "458 rows; 14 columns"
+        },
+        {
+            "check": "Catalog refresh",
+            "status": "PASS",
+            "details": "121 datasets after refresh"
+        }
+    ]
+}

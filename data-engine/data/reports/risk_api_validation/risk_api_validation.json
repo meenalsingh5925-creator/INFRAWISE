@@ -1,0 +1,62 @@
+{
+    "application": "INFRAWISE",
+    "module": "Risk API",
+    "base_url": "http://127.0.0.1:8000",
+    "generated_at_utc": "2026-12-29T17:09:12.126826+00:00",
+    "total_tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Risk API overview",
+            "status": "PASS",
+            "details": "HTTP 200; datasets=6; available=6"
+        },
+        {
+            "test": "Risk dataset catalog",
+            "status": "PASS",
+            "details": "HTTP 200; registered=6"
+        },
+        {
+            "test": "Regional risk ranking",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5; columns=17"
+        },
+        {
+            "test": "State risk ranking",
+            "status": "PASS",
+            "details": "HTTP 200; total=36; returned=5"
+        },
+        {
+            "test": "Annual risk summary",
+            "status": "PASS",
+            "details": "HTTP 200; rows=14"
+        },
+        {
+            "test": "Monthly risk priority",
+            "status": "PASS",
+            "details": "HTTP 200; total=166; returned=10"
+        },
+        {
+            "test": "National monthly risk",
+            "status": "PASS",
+            "details": "HTTP 200; rows=5"
+        },
+        {
+            "test": "Data quality metadata",
+            "status": "PASS",
+            "details": "HTTP 200; rows=778; columns=27"
+        },
+        {
+            "test": "Risk pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3; limit=3; offset=2"
+        },
+        {
+            "test": "Invalid dataset handling",
+            "status": "PASS",
+            "details": "HTTP 404; expected HTTP 404"
+        }
+    ]
+}

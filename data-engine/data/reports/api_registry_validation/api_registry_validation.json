@@ -1,0 +1,72 @@
+{
+    "application": "INFRAWISE",
+    "module": "API Integration and Endpoint Registry",
+    "base_url": "http://127.0.0.1:8000",
+    "timestamp_utc": "2026-12-29T16:51:48.007430+00:00",
+    "total_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "Registry overview",
+            "status": "PASS",
+            "details": "HTTP 200; Paths=65; operations=65"
+        },
+        {
+            "test": "Endpoint listing",
+            "status": "PASS",
+            "details": "HTTP 200; Returned=10"
+        },
+        {
+            "test": "Endpoint pagination",
+            "status": "PASS",
+            "details": "Page 1=5; Page 2=5"
+        },
+        {
+            "test": "Analytics domain filter",
+            "status": "PASS",
+            "details": "Returned=6"
+        },
+        {
+            "test": "HTTP method filter",
+            "status": "PASS",
+            "details": "GET endpoints=65"
+        },
+        {
+            "test": "Domain summary",
+            "status": "PASS",
+            "details": "Domains=16"
+        },
+        {
+            "test": "OpenAPI summary",
+            "status": "PASS",
+            "details": "HTTP 200; OpenAPI version=3.1.0"
+        },
+        {
+            "test": "System endpoints registered",
+            "status": "PASS",
+            "details": "Missing=[]"
+        },
+        {
+            "test": "Core API domains registered",
+            "status": "PASS",
+            "details": "Missing=[]"
+        },
+        {
+            "test": "Endpoint metadata structure",
+            "status": "PASS",
+            "details": "Missing fields=[]"
+        },
+        {
+            "test": "Invalid domain filter",
+            "status": "PASS",
+            "details": "Returned=0"
+        },
+        {
+            "test": "OpenAPI path count consistency",
+            "status": "PASS",
+            "details": "Registry=65; OpenAPI=65"
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+[
+    {
+        "source_id": "IND_CEA",
+        "name": "Central Electricity Authority",
+        "organisation": "Government of India",
+        "scope": "National",
+        "categories": [
+            "generation",
+            "installed_capacity",
+            "transmission",
+            "power_supply",
+            "electricity_statistics"
+        ],
+        "source_url": "https://cea.nic.in/",
+        "access_method": "Official reports and publications",
+        "status": "REGISTERED"
+    },
+    {
+        "source_id": "IND_NPP",
+        "name": "National Power Portal",
+        "organisation": "Government of India",
+        "scope": "National",
+        "categories": [
+            "power_generation",
+            "power_stations",
+            "outage_reports",
+            "power_supply"
+        ],
+        "source_url": "https://npp.gov.in/",
+        "access_method": "Portal reports and available downloads",
+        "status": "REGISTERED"
+    },
+    {
+        "source_id": "IND_GRID_INDIA",
+        "name": "Grid India",
+        "organisation": "Grid Controller of India Limited",
+        "scope": "National",
+        "categories": [
+            "grid_operations",
+            "frequency",
+            "demand",
+            "load_dispatch",
+            "grid_reliability"
+        ],
+        "source_url": "https://grid-india.in/",
+        "access_method": "Official reports and publications",
+        "status": "REGISTERED"
+    }
+]

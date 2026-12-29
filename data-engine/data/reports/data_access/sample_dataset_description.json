@@ -1,0 +1,185 @@
+{
+    "dataset_id": "global/ember_analytics/ember_country_total_generation.csv",
+    "domain": "global",
+    "format": "csv",
+    "rows": 5917,
+    "columns": 25,
+    "file_size_bytes": 1060139,
+    "column_metadata": [
+        {
+            "column": "area",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 209
+        },
+        {
+            "column": "iso_3_code",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 209
+        },
+        {
+            "column": "year",
+            "dtype": "int64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 41
+        },
+        {
+            "column": "area_type",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 1
+        },
+        {
+            "column": "electricity_source",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 1
+        },
+        {
+            "column": "is_aggregated_source",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 1
+        },
+        {
+            "column": "generation_twh",
+            "dtype": "float64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 4128
+        },
+        {
+            "column": "generation_yoy_change_twh",
+            "dtype": "float64",
+            "null_count": 209,
+            "non_null_count": 5708,
+            "unique_values": 2320
+        },
+        {
+            "column": "generation_yoy_change_pct",
+            "dtype": "float64",
+            "null_count": 209,
+            "non_null_count": 5708,
+            "unique_values": 4341
+        },
+        {
+            "column": "share_of_generation_pct",
+            "dtype": "float64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 295
+        },
+        {
+            "column": "share_of_generation_yoy_change_pct_points",
+            "dtype": "float64",
+            "null_count": 209,
+            "non_null_count": 5708,
+            "unique_values": 304
+        },
+        {
+            "column": "capacity_gw",
+            "dtype": "float64",
+            "null_count": 649,
+            "non_null_count": 5268,
+            "unique_values": 2317
+        },
+        {
+            "column": "emissions_mtco2e",
+            "dtype": "float64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 4240
+        },
+        {
+            "column": "emissions_yoy_change_mtco2e",
+            "dtype": "float64",
+            "null_count": 209,
+            "non_null_count": 5708,
+            "unique_values": 2820
+        },
+        {
+            "column": "emissions_yoy_change_pct",
+            "dtype": "float64",
+            "null_count": 209,
+            "non_null_count": 5708,
+            "unique_values": 4662
+        },
+        {
+            "column": "share_of_emissions_pct",
+            "dtype": "float64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 721
+        },
+        {
+            "column": "emissions_intensity_gco2e/kwh",
+            "dtype": "float64",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 5129
+        },
+        {
+            "column": "continent",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 6
+        },
+        {
+            "column": "ember_region",
+            "dtype": "str",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 7
+        },
+        {
+            "column": "eu_member",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 2
+        },
+        {
+            "column": "oecd_member",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 2
+        },
+        {
+            "column": "g20_member",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 2
+        },
+        {
+            "column": "g7_member",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 2
+        },
+        {
+            "column": "asean_member",
+            "dtype": "bool",
+            "null_count": 0,
+            "non_null_count": 5917,
+            "unique_values": 2
+        },
+        {
+            "column": "validation_issue",
+            "dtype": "float64",
+            "null_count": 5917,
+            "non_null_count": 0,
+            "unique_values": 0
+        }
+    ]
+}

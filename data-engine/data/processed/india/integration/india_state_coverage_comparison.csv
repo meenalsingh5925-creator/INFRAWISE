@@ -1,0 +1,39 @@
+state,present_in_generation,present_in_supply,present_in_both
+ANDAMAN AND NICOBAR ISLANDS,False,True,False
+ANDAMAN NICOBAR,True,False,False
+ANDHRA PRADESH,True,True,True
+ARUNACHAL PRADESH,True,True,True
+ASSAM,True,True,True
+BIHAR,True,True,True
+CHANDIGARH,False,True,False
+CHHATTISGARH,True,True,True
+DELHI,True,True,True
+GOA,True,True,True
+GUJARAT,True,True,True
+HARYANA,True,True,True
+HIMACHAL PRADESH,True,True,True
+JAMMU AND KASHMIR,True,True,True
+JAMMU AND KASHMIR AND LADAKH,False,True,False
+JHARKHAND,True,True,True
+KARNATAKA,True,True,True
+KERALA,True,True,True
+LAKSHADWEEP,False,True,False
+MADHYA PRADESH,True,True,True
+MAHARASHTRA,True,True,True
+MANIPUR,True,True,True
+MEGHALAYA,True,True,True
+MIZORAM,False,True,False
+NAGALAND,True,True,True
+ODISHA,False,True,False
+ORISSA,True,False,False
+PUDUCHERRY,True,True,True
+PUNJAB,True,True,True
+RAJASTHAN,True,True,True
+SIKKIM,True,True,True
+TAMIL NADU,True,True,True
+TELANGANA,True,True,True
+THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU,False,True,False
+TRIPURA,True,True,True
+UTTAR PRADESH,True,True,True
+UTTARAKHAND,True,True,True
+WEST BENGAL,True,True,True

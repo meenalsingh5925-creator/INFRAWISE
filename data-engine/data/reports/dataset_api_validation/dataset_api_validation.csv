@@ -1,0 +1,9 @@
+test,status,details
+Dataset listing,PASS,HTTP 200; total=121; returned=10
+India domain filtering,PASS,HTTP 200; returned=10
+Keyword search,PASS,HTTP 200; matches=28
+Dataset preview,PASS,HTTP 200; rows=3; columns=5
+Dataset metadata,PASS,HTTP 200; rows=3; columns=5
+Invalid dataset handling,PASS,HTTP 404
+Pagination,PASS,HTTP 200; returned=5
+Response structure,PASS,"Required response fields checked: total, limit, offset, count, datasets"

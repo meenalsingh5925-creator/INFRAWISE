@@ -1,0 +1,16 @@
+{
+    "dataset": "India Power Supply Position",
+    "scope": "All India records only",
+    "monthly_records": 166,
+    "first_month": "2013-01-01",
+    "last_month": "2026-10-01",
+    "annual_periods": 14,
+    "duplicate_months": 0,
+    "energy_shortage_calculated_from_totals": true,
+    "peak_shortage_calculated_from_monthly_values": true,
+    "annual_peak_values_are_monthly_maxima": true,
+    "state_records_mixed_into_national_analysis": false,
+    "negative_peak_not_met_values_preserved": true,
+    "source_units_verified": false,
+    "status": "NATIONAL_TREND_ANALYSIS_COMPLETED"
+}

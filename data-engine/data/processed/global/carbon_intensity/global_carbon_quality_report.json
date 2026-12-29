@@ -1,0 +1,11 @@
+{
+    "total_country_year_records": 5917,
+    "unique_countries": 209,
+    "duplicate_country_year_keys": 0,
+    "missing_emissions_values": 0,
+    "missing_intensity_values": 0,
+    "negative_emissions_values": 0,
+    "negative_intensity_values": 0,
+    "first_year": 1985,
+    "last_year": 2025
+}

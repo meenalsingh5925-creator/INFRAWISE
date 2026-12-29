@@ -1,0 +1,42 @@
+{
+    "dataset": "Ember Global Yearly Electricity Data",
+    "source_file": "ember_global_yearly_electricity.csv",
+    "total_records": 104169,
+    "total_columns": 25,
+    "duplicate_rows": 0,
+    "year_start": 1985,
+    "year_end": 2025,
+    "area_types": {
+        "Country or economy": 97903,
+        "Region": 6266
+    },
+    "unique_areas": 224,
+    "unique_electricity_sources": 17,
+    "aggregated_source_records": 44082,
+    "disaggregated_source_records": 60087,
+    "invalid_records": 0,
+    "missing_values": {
+        "iso_3_code": 6266,
+        "generation_yoy_change_twh": 3745,
+        "generation_yoy_change_pct": 36256,
+        "share_of_generation_yoy_change_pct_points": 3745,
+        "capacity_gw": 28282,
+        "emissions_mtco2e": 6307,
+        "emissions_yoy_change_mtco2e": 9828,
+        "emissions_yoy_change_pct": 48382,
+        "share_of_emissions_pct": 6307,
+        "emissions_intensity_gco2e/kwh": 39749,
+        "continent": 6266,
+        "ember_region": 6266
+    },
+    "limitations": [
+        "Aggregated and disaggregated source records must remain separate.",
+        "Generation, demand and net imports are distinct measures.",
+        "Category totals must not be added to their component categories.",
+        "Missing values are preserved and are not replaced with zero.",
+        "Regional and country/economy records are kept separate.",
+        "No unit conversions or estimated values are introduced.",
+        "The dataset ends in 2025; no 2026 data is included.",
+        "Source definitions should be checked before interpreting metrics."
+    ]
+}

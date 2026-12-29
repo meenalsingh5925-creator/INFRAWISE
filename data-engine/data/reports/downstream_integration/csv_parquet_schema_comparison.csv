@@ -1,0 +1,5 @@
+dataset,reference_format,comparison_format,reference_column_count,comparison_column_count,same_column_count,same_normalised_schema,same_columns_ignoring_order,missing_from_comparison,extra_in_comparison,status
+exports/demand_analysis_demo_20261228_211310,.csv,.parquet,5,5,True,True,True,,,PASS
+global/ember_analytics/ember_global_cleaned,.csv,.parquet,25,25,True,True,True,,,PASS
+india/demand_supply/india_demand_supply_cleaned,.csv,.parquet,17,17,True,True,True,,,PASS
+india/india_generation_cleaned,.csv,.parquet,14,14,True,True,True,,,PASS

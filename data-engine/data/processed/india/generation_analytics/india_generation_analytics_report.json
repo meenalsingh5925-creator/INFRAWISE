@@ -1,0 +1,22 @@
+{
+    "dataset": "India Station-wise Power Generation",
+    "records_analyzed": 458,
+    "reporting_months": [
+        "2015-10-01"
+    ],
+    "unique_states": 31,
+    "unique_stations": 457,
+    "fuel_categories": [
+        "COAL",
+        "DIESEL",
+        "HYDRO",
+        "NATURAL GAS",
+        "NUCLEAR"
+    ],
+    "missing_actual_generation": 0,
+    "generation_unit": "NOT YET VERIFIED",
+    "capacity_unit": "NOT YET VERIFIED",
+    "capacity_and_generation_kept_separate": true,
+    "demand_supply_join_performed": false,
+    "status": "STATE_GENERATION_ANALYSIS_COMPLETED"
+}

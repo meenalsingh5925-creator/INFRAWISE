@@ -1,0 +1,6 @@
+fuel,station_records,installed_capacity,program_generation,actual_generation
+COAL,189,171691.5,78456.0,81979.58
+DIESEL,11,993.571,73.0,29.7
+HYDRO,185,42491.42,11435.0,9025.41
+NATURAL GAS,65,24198.53,3455.0,4156.93
+NUCLEAR,8,5780.0,3167.0,2876.22

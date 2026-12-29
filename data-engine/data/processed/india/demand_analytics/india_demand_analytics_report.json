@@ -1,0 +1,29 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Demand Analytics",
+    "national_observations": 166,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "states_analyzed": 36,
+    "regions_analyzed": 5,
+    "highest_reported_monthly_energy_requirement": {
+        "date": "2026-07-01",
+        "value": 168971.0
+    },
+    "highest_reported_peak_demand": {
+        "date": "2026-05-01",
+        "value": 270832.0
+    },
+    "highest_state_by_aggregated_reported_requirement": "Maharashtra",
+    "units_verified": false,
+    "load_factor_status": "PROVISIONAL: requires confirmation of compatible energy and peak-demand units and interval basis.",
+    "state_aggregation_warning": "State records are analyzed separately. Their totals are not substituted for national totals.",
+    "partial_year_warning": "2026 coverage ends in October.",
+    "outputs": [
+        "india_monthly_demand_analytics.csv",
+        "india_annual_demand_analytics.csv",
+        "india_state_demand_summary.csv",
+        "india_regional_demand_summary.csv",
+        "india_peak_demand_analysis.csv"
+    ]
+}

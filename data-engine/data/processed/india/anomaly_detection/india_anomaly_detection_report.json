@@ -1,0 +1,54 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Anomaly Detection Engine",
+    "source_records": 6979,
+    "national_records": 166,
+    "state_records": 5793,
+    "date_start": "2013-01-01",
+    "date_end": "2026-10-01",
+    "anomaly_counts": {
+        "negative_energy_shortage": 0,
+        "negative_peak_shortage": 1,
+        "peak_met_exceeds_demand": 1,
+        "energy_balance_anomaly": 0,
+        "peak_balance_anomaly": 0,
+        "national_statistical_anomalies": 4,
+        "national_robust_anomalies": 30,
+        "sudden_shortage_changes": 34,
+        "state_statistical_anomalies": 620,
+        "peak_demand_anomalies": 0
+    },
+    "methodology": {
+        "standard_zscore_threshold": 3.0,
+        "robust_zscore_threshold": 3.5,
+        "sudden_change_threshold_pct": 50.0,
+        "energy_balance_tolerance": 1.0,
+        "peak_balance_tolerance": 1.0,
+        "methods": [
+            "Balance consistency checks with tolerance",
+            "Negative value checks",
+            "Standard Z-score",
+            "Median absolute deviation robust Z-score",
+            "Month-to-month percentage change"
+        ]
+    },
+    "limitations": [
+        "Statistical anomalies are investigation signals, not confirmed grid failures.",
+        "A large percentage change can occur when the previous month's shortage is close to zero.",
+        "The historical time series is relatively short for advanced seasonal anomaly modelling.",
+        "State-level robust scores require sufficient nonconstant observations.",
+        "The dataset is monthly and cannot detect real-time operational events.",
+        "Source units have not been independently verified.",
+        "The one-unit balance tolerance is a screening choice and does not establish the source's rounding rule.",
+        "2026 coverage ends in October."
+    ],
+    "source_values_modified": false,
+    "outputs": [
+        "india_national_time_series_anomalies.csv",
+        "india_state_statistical_anomalies.csv",
+        "india_peak_demand_anomalies.csv",
+        "india_data_quality_anomalies.csv",
+        "india_anomaly_detection_summary.csv",
+        "india_anomaly_detection_report.json"
+    ]
+}

@@ -1,0 +1,4 @@
+metric_a,metric_b,purpose,unit_verified,time_basis_compatible,numeric_integration_allowed,reason
+actual_generation,energy_requirement,Generation versus demand,False,False,False,Generation units are unverified and generation covers October 2015 only.
+actual_generation,energy_supplied,Generation versus supplied energy,False,False,False,Source units and reporting definitions have not been reconciled.
+installed_capacity,peak_demand,Capacity adequacy,False,False,False,Capacity and peak demand units and system boundaries require verification.

@@ -1,0 +1,102 @@
+{
+    "application": "INFRAWISE",
+    "module": "INFRAWISE Data Quality API",
+    "base_url": "http://127.0.0.1:8000",
+    "timestamp_utc": "2026-12-29T17:13:38.507078+00:00",
+    "total_tests": 18,
+    "passed": 18,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "API overview",
+            "status": "PASS",
+            "details": "HTTP 200; JSON=7; CSV=3"
+        },
+        {
+            "test": "Report catalog",
+            "status": "PASS",
+            "details": "HTTP 200; registered=10"
+        },
+        {
+            "test": "Provenance records",
+            "status": "PASS",
+            "details": "HTTP 200; records=1; hashes checked"
+        },
+        {
+            "test": "Inventory response",
+            "status": "PASS",
+            "details": "HTTP 200; status=EMPTY; records=0"
+        },
+        {
+            "test": "JSON report: global_carbon_quality",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: global_ember_quality",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: india_demand_supply_quality",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: india_demand_supply_audit",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: india_supply_anomaly_audit",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: india_generation_quality",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "JSON report: india_integration_audit",
+            "status": "PASS",
+            "details": "HTTP 200; fields=3"
+        },
+        {
+            "test": "CSV table: india_data_quality_anomalies",
+            "status": "PASS",
+            "details": "HTTP 200; returned=1; columns=27"
+        },
+        {
+            "test": "CSV table: india_risk_data_quality",
+            "status": "PASS",
+            "details": "HTTP 200; returned=5; columns=27"
+        },
+        {
+            "test": "CSV table: india_metric_compatibility",
+            "status": "PASS",
+            "details": "HTTP 200; returned=3; columns=7"
+        },
+        {
+            "test": "CSV metadata",
+            "status": "PASS",
+            "details": "HTTP 200; columns=7"
+        },
+        {
+            "test": "CSV pagination",
+            "status": "PASS",
+            "details": "HTTP 200; returned=2"
+        },
+        {
+            "test": "Invalid report handling",
+            "status": "PASS",
+            "details": "HTTP 404"
+        },
+        {
+            "test": "Invalid table handling",
+            "status": "PASS",
+            "details": "HTTP 404"
+        }
+    ]
+}

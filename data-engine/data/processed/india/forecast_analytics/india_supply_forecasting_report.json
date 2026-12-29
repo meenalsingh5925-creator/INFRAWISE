@@ -1,0 +1,46 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Supply Forecasting",
+    "target": "energy_requirement",
+    "observations": 166,
+    "training_observations": 142,
+    "validation_observations": 24,
+    "validation_method": "Chronological 24-month holdout",
+    "forecast_horizon_months": 12,
+    "best_model_by_mae": "Seasonal Naive (12)",
+    "model_comparison": [
+        {
+            "model": "Seasonal Naive (12)",
+            "mae": 8895.291666666666,
+            "rmse": 10892.700321392611,
+            "mape_pct": 5.863359248677537
+        },
+        {
+            "model": "Random Forest",
+            "mae": 10210.397010563125,
+            "rmse": 12841.744570271156,
+            "mape_pct": 6.776007701945701
+        },
+        {
+            "model": "Naive",
+            "mae": 13156.375,
+            "rmse": 15461.651015496373,
+            "mape_pct": 8.727883707775861
+        }
+    ],
+    "forecast_model": "Seasonal Naive (12)",
+    "forecast_start": "2026-11-01",
+    "forecast_end": "2027-10-01",
+    "units_verified": false,
+    "uncertainty_intervals_available": false,
+    "forecast_status": "EXPERIMENTAL",
+    "limitations": [
+        "Only 166 historical national monthly observations.",
+        "Single chronological holdout is not robust cross-validation.",
+        "Recursive Random Forest forecasts may accumulate errors.",
+        "No prediction intervals are calculated.",
+        "2026 source coverage ends in October.",
+        "Forecasts are not operational grid predictions.",
+        "The best model is selected using one holdout period."
+    ]
+}

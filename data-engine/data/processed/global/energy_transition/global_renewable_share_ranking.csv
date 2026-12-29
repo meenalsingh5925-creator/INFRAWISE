@@ -1,0 +1,210 @@
+area,iso_3_code,year,electricity_source,is_aggregated_source,generation_twh,share_of_generation_pct,renewable_share_rank
+Congo (DRC),COD,2024,Renewables,True,13.571,100.002,1
+Iceland,ISL,2025,Renewables,True,18.266,100.002,1
+Ethiopia,ETH,2025,Renewables,True,33.472,100.001,3
+Paraguay,PRY,2025,Renewables,True,45.399,100.0,4
+Bhutan,BTN,2024,Renewables,True,11.006,99.998,5
+Albania,ALB,2025,Renewables,True,9.059,99.998,5
+Nepal,NPL,2024,Renewables,True,11.333,99.996,7
+Costa Rica,CRI,2025,Renewables,True,12.931,99.987,8
+Central African Republic,CAF,2023,Renewables,True,0.192,99.894,9
+Lesotho,LSO,2024,Renewables,True,0.056,99.659,10
+Norway,NOR,2025,Renewables,True,159.432,98.997,11
+Namibia,NAM,2024,Renewables,True,1.938,97.976,12
+Uruguay,URY,2025,Renewables,True,11.745,97.849,13
+Uganda,UGA,2024,Renewables,True,5.863,97.187,14
+Eswatini,SWZ,2024,Renewables,True,0.603,96.804,15
+Sierra Leone,SLE,2024,Renewables,True,0.283,96.589,16
+Malawi,MWI,2024,Renewables,True,1.977,96.109,17
+Tajikistan,TJK,2025,Renewables,True,22.698,94.391,18
+El Salvador,SLV,2025,Renewables,True,6.515,93.631,19
+Kyrgyzstan,KGZ,2025,Renewables,True,12.089,93.511,20
+Luxembourg,LUX,2025,Renewables,True,1.627,92.279,21
+Afghanistan,AFG,2024,Renewables,True,1.537,92.213,22
+Denmark,DNK,2025,Renewables,True,30.439,91.735,23
+Venezuela,VEN,2024,Renewables,True,73.032,91.139,24
+Kenya,KEN,2025,Renewables,True,13.905,90.862,25
+New Zealand,NZL,2025,Renewables,True,39.088,88.248,26
+Belize,BLZ,2024,Renewables,True,0.427,87.624,27
+Zambia,ZMB,2024,Renewables,True,17.373,87.552,28
+Brazil,BRA,2025,Renewables,True,663.345,86.862,29
+Mozambique,MOZ,2024,Renewables,True,16.854,83.708,30
+Austria,AUT,2025,Renewables,True,61.264,83.649,31
+Greenland,GRL,2024,Renewables,True,0.501,83.417,32
+Portugal,PRT,2025,Renewables,True,41.346,80.882,33
+Georgia,GEO,2025,Renewables,True,11.471,80.579,34
+Sudan,SDN,2024,Renewables,True,12.033,80.042,35
+Ecuador,ECU,2025,Renewables,True,29.216,79.522,36
+Lithuania,LTU,2025,Renewables,True,6.874,77.704,37
+Colombia,COL,2025,Renewables,True,70.375,77.149,38
+Burundi,BDI,2024,Renewables,True,0.398,76.904,39
+Lao PDR,LAO,2024,Renewables,True,40.128,76.716,40
+Croatia,HRV,2025,Renewables,True,11.238,76.323,41
+Guinea,GIN,2024,Renewables,True,3.102,75.615,42
+Montenegro,MNE,2025,Renewables,True,1.812,74.571,43
+Angola,AGO,2024,Renewables,True,11.734,74.107,44
+Cameroon,CMR,2024,Renewables,True,5.573,74.076,45
+Latvia,LVA,2025,Renewables,True,4.577,73.499,46
+Djibouti,DJI,2024,Renewables,True,0.329,71.713,47
+Sweden,SWE,2025,Renewables,True,121.501,71.346,48
+Panama,PAN,2024,Renewables,True,9.434,68.691,49
+Guatemala,GTM,2024,Renewables,True,10.9,68.555,50
+Switzerland,CHE,2025,Renewables,True,44.096,67.818,51
+French Guiana,GUF,2023,Renewables,True,0.674,66.461,52
+Chile,CHL,2025,Renewables,True,58.74,66.373,53
+Fiji,FJI,2024,Renewables,True,0.753,64.187,54
+Peru,PER,2025,Renewables,True,39.335,64.147,55
+Canada,CAN,2025,Renewables,True,420.052,63.627,56
+North Korea,PRK,2024,Renewables,True,17.171,63.359,57
+Nicaragua,NIC,2024,Renewables,True,2.917,63.182,58
+Estonia,EST,2025,Renewables,True,3.671,59.813,59
+Zimbabwe,ZWE,2024,Renewables,True,6.267,58.751,60
+Germany,DEU,2025,Renewables,True,290.57,58.461,61
+Sri Lanka,LKA,2025,Renewables,True,10.836,58.351,62
+Reunion,REU,2023,Renewables,True,1.826,57.85,63
+Finland,FIN,2025,Renewables,True,46.541,56.425,64
+Liberia,LBR,2024,Renewables,True,0.33,55.951,65
+Spain,ESP,2025,Renewables,True,161.002,55.842,66
+Honduras,HND,2024,Renewables,True,6.912,55.422,67
+Suriname,SUR,2024,Renewables,True,0.931,53.184,68
+United Kingdom,GBR,2025,Renewables,True,152.187,51.824,69
+Netherlands,NLD,2025,Renewables,True,69.154,51.207,70
+Myanmar,MMR,2024,Renewables,True,11.52,50.437,71
+Rwanda,RWA,2024,Renewables,True,0.56,49.558,72
+Italy,ITA,2025,Renewables,True,129.118,48.687,73
+Madagascar,MDG,2024,Renewables,True,1.31,48.342,74
+Ireland,IRL,2025,Renewables,True,14.916,47.838,75
+Greece,GRC,2025,Renewables,True,27.635,47.745,76
+Romania,ROU,2025,Renewables,True,23.498,47.101,77
+Faroe Islands,FRO,2023,Renewables,True,0.23,46.917,78
+Pakistan,PAK,2025,Renewables,True,79.975,46.863,79
+Viet Nam,VNM,2025,Renewables,True,151.512,46.046,80
+North Macedonia,MKD,2025,Renewables,True,2.911,45.389,81
+Bosnia Herzegovina,BIH,2025,Renewables,True,6.397,43.646,82
+Samoa,WSM,2024,Renewables,True,0.07,43.618,83
+Lebanon,LBN,2024,Renewables,True,2.294,43.334,84
+Türkiye,TUR,2025,Renewables,True,153.07,43.257,85
+Palestine (State of),PSE,2024,Renewables,True,0.452,42.971,86
+Togo,TGO,2024,Renewables,True,0.372,42.685,87
+Cambodia,KHM,2025,Renewables,True,7.26,40.878,88
+French Polynesia,PYF,2024,Renewables,True,0.312,39.885,89
+Australia,AUS,2025,Renewables,True,113.69,39.763,90
+Somalia,SOM,2024,Renewables,True,0.223,39.612,91
+Slovenia,SVN,2025,Renewables,True,5.88,39.589,92
+Belgium,BEL,2025,Renewables,True,27.803,38.572,93
+Moldova,MDA,2025,Renewables,True,1.248,37.42,94
+Ghana,GHA,2024,Renewables,True,9.243,37.386,95
+Guadeloupe,GLP,2023,Renewables,True,0.635,37.032,96
+Tanzania (the United Republic of),TZA,2024,Renewables,True,3.467,36.894,97
+Nigeria,NGA,2025,Renewables,True,16.639,36.521,98
+Haiti,HTI,2024,Renewables,True,0.402,36.486,99
+China,CHN,2025,Renewables,True,3829.96,36.456,100
+Bolivia,BOL,2025,Renewables,True,4.918,36.108,101
+Gabon,GAB,2024,Renewables,True,0.928,35.582,102
+Hungary,HUN,2025,Renewables,True,14.152,35.27,103
+Argentina,ARG,2025,Renewables,True,52.261,33.996,104
+Bulgaria,BGR,2025,Renewables,True,12.509,32.856,105
+Macao (SAR of China),MAC,2024,Renewables,True,0.249,31.542,106
+Poland,POL,2025,Renewables,True,53.936,31.222,107
+Cote d'Ivoire,CIV,2024,Renewables,True,3.342,30.35,108
+Jordan,JOR,2024,Renewables,True,7.827,30.341,109
+Armenia,ARM,2025,Renewables,True,2.555,29.732,110
+Cook Islands (the),COK,2024,Renewables,True,0.008,28.691,111
+Burkina Faso,BFA,2024,Renewables,True,0.563,28.68,112
+Serbia,SRB,2025,Renewables,True,10.375,28.535,113
+Dominican Republic,DOM,2025,Renewables,True,7.653,28.423,114
+Kiribati,KIR,2024,Renewables,True,0.012,28.333,115
+New Caledonia,NCL,2024,Renewables,True,0.884,27.94,116
+Martinique,MTQ,2023,Renewables,True,0.431,27.787,117
+Equatorial Guinea,GNQ,2024,Renewables,True,0.405,27.097,118
+The Philippines,PHL,2025,Renewables,True,34.91,26.987,119
+Tonga,TON,2024,Renewables,True,0.022,26.888,120
+Morocco,MAR,2025,Renewables,True,12.419,26.811,121
+France,FRA,2025,Renewables,True,152.99,26.636,122
+Cabo Verde,CPV,2024,Renewables,True,0.125,25.752,123
+United States,USA,2025,Renewables,True,1158.8,25.638,124
+Mauritania,MRT,2024,Renewables,True,0.551,25.618,125
+Senegal,SEN,2024,Renewables,True,2.061,25.194,126
+Cyprus,CYP,2025,Renewables,True,1.447,25.059,127
+India,IND,2025,Renewables,True,514.048,24.562,128
+Nauru,NRU,2024,Renewables,True,0.013,24.347,129
+Papua New Guinea,PNG,2024,Renewables,True,1.157,24.27,130
+Vanuatu,VUT,2023,Renewables,True,0.019,23.91,131
+Japan,JPN,2025,Renewables,True,245.462,23.893,132
+Thailand,THA,2025,Renewables,True,43.451,21.672,133
+Mexico,MEX,2025,Renewables,True,84.121,21.584,134
+Malaysia,MYS,2025,Renewables,True,44.551,21.016,135
+Congo,COG,2024,Renewables,True,1.14,20.877,136
+Mali,MLI,2024,Renewables,True,1.208,20.107,137
+Saint Vincent and the Grenadines,VCT,2024,Renewables,True,0.032,19.772,138
+Uzbekistan,UZB,2025,Renewables,True,17.114,19.668,139
+Mauritius,MUS,2024,Renewables,True,0.682,19.586,140
+Chad,TCD,2024,Renewables,True,0.085,19.561,141
+Benin,BEN,2024,Renewables,True,0.231,19.23,142
+Dominica,DMA,2023,Renewables,True,0.03,18.791,143
+Slovakia,SVK,2025,Renewables,True,5.429,18.667,144
+Aruba,ABW,2024,Renewables,True,0.184,18.15,145
+Yemen,YEM,2024,Renewables,True,1.009,17.799,146
+Barbados,BRB,2024,Renewables,True,0.218,17.757,147
+Russia,RUS,2025,Renewables,True,207.663,17.385,148
+Montserrat,MSR,2024,Renewables,True,0.002,17.352,149
+Israel,ISR,2025,Renewables,True,13.9,16.931,150
+Czechia,CZE,2025,Renewables,True,12.779,16.92,151
+Malta,MLT,2025,Renewables,True,0.367,16.474,152
+Ukraine,UKR,2022,Renewables,True,18.3,16.411,153
+Eritrea,ERI,2024,Renewables,True,0.076,15.951,154
+Indonesia,IDN,2025,Renewables,True,83.494,15.807,155
+Jamaica,JAM,2024,Renewables,True,0.748,14.818,156
+Kazakhstan,KAZ,2025,Renewables,True,17.806,14.294,157
+Sao Tome and Principe,STP,2023,Renewables,True,0.013,14.012,158
+Egypt,EGY,2025,Renewables,True,33.295,13.78,159
+South Africa,ZAF,2025,Renewables,True,33.137,13.646,160
+Niger,NER,2024,Renewables,True,0.145,13.612,161
+Solomon Islands,SLB,2024,Renewables,True,0.015,13.098,162
+Taiwan (China),TWN,2025,Renewables,True,35.893,12.423,163
+Azerbaijan,AZE,2025,Renewables,True,3.476,12.337,164
+Oman,OMN,2025,Renewables,True,6.608,11.923,165
+Maldives,MDV,2024,Renewables,True,0.1,11.241,166
+Kosovo,XKX,2025,Renewables,True,0.632,10.752,167
+Syria,SYR,2024,Renewables,True,2.887,10.738,168
+Gambia,GMB,2024,Renewables,True,0.061,10.679,169
+South Korea,KOR,2025,Renewables,True,65.634,10.454,170
+United Arab Emirates,ARE,2025,Renewables,True,19.179,10.4,171
+Mongolia,MNG,2025,Renewables,True,1.062,10.319,172
+Guam,GUM,2024,Renewables,True,0.177,9.432,173
+American Samoa,ASM,2024,Renewables,True,0.015,8.108,174
+Puerto Rico,PRI,2025,Renewables,True,1.619,8.088,175
+South Sudan,SSD,2024,Renewables,True,0.045,7.567,176
+Antigua and Barbuda,ATG,2024,Renewables,True,0.027,7.363,177
+Saint Kitts and Nevis,KNA,2024,Renewables,True,0.016,7.092,178
+Tunisia,TUN,2025,Renewables,True,1.604,6.966,179
+Guinea-Bissau,GNB,2024,Renewables,True,0.006,6.955,180
+Seychelles,SYC,2024,Renewables,True,0.038,6.69,181
+Comoros,COM,2023,Renewables,True,0.01,6.683,182
+Cuba,CUB,2024,Renewables,True,1.117,5.651,183
+Singapore,SGP,2025,Renewables,True,3.317,5.516,184
+Guyana,GUY,2024,Renewables,True,0.073,5.168,185
+Saudi Arabia,SAU,2025,Renewables,True,22.968,4.839,186
+Qatar,QAT,2024,Renewables,True,2.28,4.023,187
+Grenada,GRD,2024,Renewables,True,0.01,3.998,188
+Iran,IRN,2025,Renewables,True,15.683,3.931,189
+Cayman Islands,CYM,2024,Renewables,True,0.023,3.274,190
+Belarus,BLR,2025,Renewables,True,1.381,3.032,191
+Bangladesh,BGD,2025,Renewables,True,3.142,3.012,192
+Libya,LBY,2024,Renewables,True,0.944,2.657,193
+Virgin Islands (U.S.),VIR,2023,Renewables,True,0.018,2.655,194
+Kuwait,KWT,2025,Renewables,True,2.111,2.356,195
+Turks and Caicos Islands,TCA,2024,Renewables,True,0.006,2.254,196
+Bahamas,BHS,2024,Renewables,True,0.047,2.064,197
+Saint Lucia,LCA,2024,Renewables,True,0.008,2.011,198
+Botswana,BWA,2024,Renewables,True,0.067,1.921,199
+Iraq,IRQ,2024,Renewables,True,2.61,1.741,200
+Virgin Islands (British),VGB,2023,Renewables,True,0.003,1.733,201
+Hong Kong (SAR of China),HKG,2024,Renewables,True,0.551,1.465,202
+Algeria,DZA,2024,Renewables,True,0.97,1.007,203
+Trinidad and Tobago,TTO,2024,Renewables,True,0.04,0.418,204
+Bahrain,BHR,2024,Renewables,True,0.1,0.264,205
+Brunei Darussalam,BRN,2024,Renewables,True,0.009,0.162,206
+Turkmenistan,TKM,2024,Renewables,True,0.024,0.073,207
+Falkland Islands (Malvinas),FLK,2023,Renewables,True,0.0,0.0,208
+Saint Pierre and Miquelon,SPM,2023,Renewables,True,0.0,0.0,208

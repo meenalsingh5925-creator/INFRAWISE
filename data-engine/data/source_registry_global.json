@@ -1,0 +1,48 @@
+[
+    {
+        "source_id": "GLOBAL_EMBER",
+        "name": "Ember Global Electricity Data",
+        "organisation": "Ember",
+        "coverage": "Global",
+        "categories": [
+            "electricity_generation",
+            "electricity_demand",
+            "installed_capacity",
+            "renewable_energy",
+            "electricity_emissions"
+        ],
+        "source_url": "https://ember-energy.org/data/",
+        "access_method": "Downloadable datasets",
+        "status": "REGISTERED"
+    },
+    {
+        "source_id": "GLOBAL_IEA",
+        "name": "International Energy Agency",
+        "organisation": "IEA",
+        "coverage": "Global",
+        "categories": [
+            "energy_statistics",
+            "electricity_generation",
+            "electricity_consumption",
+            "energy_balances"
+        ],
+        "source_url": "https://www.iea.org/data-and-statistics",
+        "access_method": "Data portal and publications",
+        "status": "REGISTERED"
+    },
+    {
+        "source_id": "GLOBAL_WB",
+        "name": "World Bank Open Data",
+        "organisation": "World Bank",
+        "coverage": "Global",
+        "categories": [
+            "electricity_access",
+            "electricity_consumption",
+            "renewable_energy",
+            "energy_indicators"
+        ],
+        "source_url": "https://data.worldbank.org/",
+        "access_method": "Open data and API",
+        "status": "REGISTERED"
+    }
+]

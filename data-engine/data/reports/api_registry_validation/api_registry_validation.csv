@@ -1,0 +1,13 @@
+test,status,details
+Registry overview,PASS,HTTP 200; Paths=65; operations=65
+Endpoint listing,PASS,HTTP 200; Returned=10
+Endpoint pagination,PASS,Page 1=5; Page 2=5
+Analytics domain filter,PASS,Returned=6
+HTTP method filter,PASS,GET endpoints=65
+Domain summary,PASS,Domains=16
+OpenAPI summary,PASS,HTTP 200; OpenAPI version=3.1.0
+System endpoints registered,PASS,Missing=[]
+Core API domains registered,PASS,Missing=[]
+Endpoint metadata structure,PASS,Missing fields=[]
+Invalid domain filter,PASS,Returned=0
+OpenAPI path count consistency,PASS,Registry=65; OpenAPI=65

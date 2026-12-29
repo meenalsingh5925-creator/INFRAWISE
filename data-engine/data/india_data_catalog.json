@@ -1,0 +1,59 @@
+[
+    {
+        "dataset_id": "IND_CEA_GENERATION",
+        "dataset_name": "Station-wise Power Generation",
+        "organisation": "Central Electricity Authority",
+        "source_id": "IND_CEA",
+        "source_url": "https://data.gov.in/catalog/power-generation",
+        "scope": "INDIA",
+        "frequency": "MONTHLY",
+        "priority": "HIGH",
+        "target_file": "india_station_wise_power_generation.csv",
+        "status": "PENDING_DOWNLOAD",
+        "target_variables": [
+            "station",
+            "state",
+            "fuel",
+            "installed_capacity",
+            "programmed_generation",
+            "actual_generation"
+        ]
+    },
+    {
+        "dataset_id": "IND_CEA_DAILY_GENERATION",
+        "dataset_name": "Daily Generation Reports",
+        "organisation": "Central Electricity Authority",
+        "source_id": "IND_CEA",
+        "source_url": "https://cea.nic.in/reports/external/daily-generation",
+        "scope": "INDIA",
+        "frequency": "DAILY",
+        "priority": "HIGH",
+        "target_file": "india_daily_generation.xlsx",
+        "status": "PENDING_DOWNLOAD",
+        "target_variables": [
+            "region",
+            "state",
+            "station",
+            "generation",
+            "fuel_type"
+        ]
+    },
+    {
+        "dataset_id": "IND_CEA_ANNUAL_STATISTICS",
+        "dataset_name": "All India Electricity Statistics",
+        "organisation": "Central Electricity Authority",
+        "source_id": "IND_CEA",
+        "source_url": "https://cea.nic.in/reports/dashboardView?headingId=107&lang=en&subHeadingId=1001&subSubHeadingId=10084&title=General+Review",
+        "scope": "INDIA",
+        "frequency": "ANNUAL",
+        "priority": "HIGH",
+        "target_file": "india_annual_electricity_statistics.xlsx",
+        "status": "PENDING_DOWNLOAD",
+        "target_variables": [
+            "generation",
+            "consumption",
+            "installed_capacity",
+            "electricity_sales"
+        ]
+    }
+]

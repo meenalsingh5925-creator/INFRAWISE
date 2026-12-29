@@ -1,0 +1,72 @@
+{
+    "project": "INFRAWISE",
+    "module": "India Generation-Demand Integration",
+    "generation_dataset": {
+        "file": "india_generation_cleaned.csv",
+        "records": 458,
+        "states": 31,
+        "months": [
+            "2015-10"
+        ]
+    },
+    "supply_dataset": {
+        "file": "india_demand_supply_cleaned.csv",
+        "records": 6979,
+        "national_records": 166,
+        "state_records": 5793,
+        "reporting_levels": {
+            "STATE": 5793,
+            "REGION": 830,
+            "OTHER": 190,
+            "ALL INDIA": 166
+        },
+        "months": 166
+    },
+    "temporal_compatibility": {
+        "common_months": [
+            "2015-10"
+        ],
+        "common_month_count": 1,
+        "generation_month_count": 1,
+        "supply_month_count": 166
+    },
+    "geographical_compatibility": {
+        "generation_state_count": 31,
+        "supply_state_count": 36,
+        "common_state_count": 29,
+        "generation_only_states": [
+            "ANDAMAN NICOBAR",
+            "ORISSA"
+        ],
+        "supply_only_states": [
+            "ANDAMAN AND NICOBAR ISLANDS",
+            "CHANDIGARH",
+            "JAMMU AND KASHMIR AND LADAKH",
+            "LAKSHADWEEP",
+            "MIZORAM",
+            "ODISHA",
+            "THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU"
+        ]
+    },
+    "metric_compatibility": {
+        "unit_compatibility_verified": false,
+        "time_basis_compatibility_verified": false,
+        "numeric_merge_performed": false
+    },
+    "integration_status": "METADATA AUDIT COMPLETED - NUMERIC INTEGRATION NOT APPROVED",
+    "limitations": [
+        "Generation source covers October 2015 only.",
+        "Supply source covers January 2013 to October 2026.",
+        "Source measurement units have not been verified.",
+        "State name matching uses normalized text only.",
+        "National and state reporting levels are kept separate.",
+        "No generation-demand balance has been calculated."
+    ],
+    "outputs": [
+        "india_source_coverage_comparison.csv",
+        "india_month_coverage_comparison.csv",
+        "india_state_coverage_comparison.csv",
+        "india_metric_compatibility_audit.csv",
+        "india_generation_demand_integration_report.json"
+    ]
+}

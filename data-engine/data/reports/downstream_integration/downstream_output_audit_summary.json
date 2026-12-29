@@ -1,0 +1,9 @@
+{
+    "audit_name": "INFRAWISE Downstream Integration Output Audit",
+    "processed_directory": "data/processed",
+    "total_files_discovered": 119,
+    "files_read_successfully": 119,
+    "files_failed": 0,
+    "overall_status": "PASS",
+    "inventory_file": "data/reports/downstream_integration/processed_output_inventory.csv"
+}

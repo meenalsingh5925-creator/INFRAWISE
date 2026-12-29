@@ -1,0 +1,14 @@
+[
+    {
+        "file_name": "ember_global_yearly_electricity.csv",
+        "file_path": "/Users/meenalsingh49/INFRAWISE/data-engine/data/raw/global/ember_global_yearly_electricity.csv",
+        "source_id": "GLOBAL_EMBER",
+        "source_name": "Ember Global Electricity Data",
+        "source_url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+        "data_scope": "GLOBAL",
+        "acquisition_method": "direct_download",
+        "file_size_bytes": 16149413,
+        "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+        "collection_date": "2026-12-28T22:42:49.217401+00:00"
+    }
+]

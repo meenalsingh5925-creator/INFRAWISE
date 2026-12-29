@@ -1,0 +1,9 @@
+test,status,details
+Analytics API overview,PASS,HTTP 200; registered=49
+Analytics catalog,PASS,"HTTP 200; datasets=49; domains=['global', 'india']"
+India annual demand analytics,PASS,HTTP 200; rows=5; columns=8
+India regional risk analytics,PASS,HTTP 200; regions=5
+Global electricity indicators,PASS,HTTP 200; rows=5
+Analytics metadata,PASS,HTTP 200; rows=14; columns=8
+Analytics pagination,PASS,HTTP 200; returned=3
+Invalid analytics domain handling,PASS,HTTP 404

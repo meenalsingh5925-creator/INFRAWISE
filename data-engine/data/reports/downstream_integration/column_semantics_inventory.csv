@@ -1,0 +1,1351 @@
+file_path,column_original,column_normalised,semantic_candidates,dtype,missing_count,missing_percentage,unique_values
+exports/demand_analysis_demo_20261228_211310.csv,country,country,geography,str,0,0.0,1
+exports/demand_analysis_demo_20261228_211310.csv,region,region,geography,str,0,0.0,3
+exports/demand_analysis_demo_20261228_211310.csv,year,year,time,int64,0,0.0,1
+exports/demand_analysis_demo_20261228_211310.csv,peak_demand_mw,peak_demand_mw,demand_supply | units,int64,0,0.0,3
+exports/demand_analysis_demo_20261228_211310.csv,data_scope,data_scope,,str,0,0.0,1
+exports/demand_analysis_demo_20261228_211310.parquet,country,country,geography,str,0,0.0,1
+exports/demand_analysis_demo_20261228_211310.parquet,region,region,geography,str,0,0.0,3
+exports/demand_analysis_demo_20261228_211310.parquet,year,year,time,int64,0,0.0,1
+exports/demand_analysis_demo_20261228_211310.parquet,peak_demand_mw,peak_demand_mw,demand_supply | units,int64,0,0.0,3
+exports/demand_analysis_demo_20261228_211310.parquet,data_scope,data_scope,,str,0,0.0,1
+global/carbon_intensity/global_annual_carbon_statistics.csv,year,year,time,int64,0,0.0,41
+global/carbon_intensity/global_annual_carbon_statistics.csv,countries_reporting,countries_reporting,,int64,0,0.0,7
+global/carbon_intensity/global_annual_carbon_statistics.csv,mean_intensity,mean_intensity,emissions,float64,0,0.0,41
+global/carbon_intensity/global_annual_carbon_statistics.csv,median_intensity,median_intensity,emissions,float64,0,0.0,41
+global/carbon_intensity/global_annual_carbon_statistics.csv,mean_emissions_mtco2e,mean_emissions_mtco2e,emissions,float64,0,0.0,41
+global/carbon_intensity/global_annual_carbon_statistics.csv,median_emissions_mtco2e,median_emissions_mtco2e,emissions,float64,0,0.0,41
+global/carbon_intensity/global_annual_carbon_statistics.csv,intensity_observations,intensity_observations,emissions,int64,0,0.0,7
+global/carbon_intensity/global_annual_carbon_statistics.csv,emissions_observations,emissions_observations,emissions,int64,0,0.0,7
+global/carbon_intensity/global_carbon_data_coverage.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_carbon_data_coverage.csv,first_year,first_year,time,int64,0,0.0,5
+global/carbon_intensity/global_carbon_data_coverage.csv,last_year,last_year,time,int64,0,0.0,4
+global/carbon_intensity/global_carbon_data_coverage.csv,observations,observations,,int64,0,0.0,8
+global/carbon_intensity/global_carbon_data_coverage.csv,available_emissions,available_emissions,emissions,int64,0,0.0,8
+global/carbon_intensity/global_carbon_data_coverage.csv,available_intensity,available_intensity,emissions,int64,0,0.0,8
+global/carbon_intensity/global_carbon_intensity_ranking.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_carbon_intensity_ranking.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/carbon_intensity/global_carbon_intensity_ranking.csv,year,year,time,int64,0,0.0,4
+global/carbon_intensity/global_carbon_intensity_ranking.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,205
+global/carbon_intensity/global_carbon_intensity_ranking.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,208
+global/carbon_intensity/global_carbon_intensity_ranking.csv,intensity_rank,intensity_rank,emissions,int64,0,0.0,208
+global/carbon_intensity/global_country_carbon_history.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_country_carbon_history.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/carbon_intensity/global_country_carbon_history.csv,year,year,time,int64,0,0.0,41
+global/carbon_intensity/global_country_carbon_history.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,4240
+global/carbon_intensity/global_country_carbon_history.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,5129
+global/carbon_intensity/global_country_carbon_trends.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_country_carbon_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/carbon_intensity/global_country_carbon_trends.csv,year,year,time,int64,0,0.0,41
+global/carbon_intensity/global_country_carbon_trends.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,4240
+global/carbon_intensity/global_country_carbon_trends.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,5129
+global/carbon_intensity/global_country_carbon_trends.csv,emissions_change_mtco2e,emissions_change_mtco2e,emissions,float64,209,3.532,3798
+global/carbon_intensity/global_country_carbon_trends.csv,intensity_change_gco2e_kwh,intensity_change_gco2e_kwh,emissions,float64,209,3.532,5110
+global/carbon_intensity/global_country_carbon_trends.csv,emissions_change_pct,emissions_change_pct,emissions | units,float64,209,3.532,5011
+global/carbon_intensity/global_country_carbon_trends.csv,intensity_change_pct,intensity_change_pct,emissions | units,float64,209,3.532,5279
+global/carbon_intensity/global_electricity_emissions_ranking.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_electricity_emissions_ranking.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/carbon_intensity/global_electricity_emissions_ranking.csv,year,year,time,int64,0,0.0,4
+global/carbon_intensity/global_electricity_emissions_ranking.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,205
+global/carbon_intensity/global_electricity_emissions_ranking.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,208
+global/carbon_intensity/global_electricity_emissions_ranking.csv,emissions_rank,emissions_rank,emissions,int64,0,0.0,205
+global/carbon_intensity/global_latest_country_carbon_metrics.csv,area,area,geography,str,0,0.0,209
+global/carbon_intensity/global_latest_country_carbon_metrics.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/carbon_intensity/global_latest_country_carbon_metrics.csv,year,year,time,int64,0,0.0,4
+global/carbon_intensity/global_latest_country_carbon_metrics.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,205
+global/carbon_intensity/global_latest_country_carbon_metrics.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,208
+global/carbon_intensity/india_electricity_carbon_history.csv,area,area,geography,str,0,0.0,1
+global/carbon_intensity/india_electricity_carbon_history.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/carbon_intensity/india_electricity_carbon_history.csv,year,year,time,int64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_history.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_history.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_trends.csv,area,area,geography,str,0,0.0,1
+global/carbon_intensity/india_electricity_carbon_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/carbon_intensity/india_electricity_carbon_trends.csv,year,year,time,int64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_trends.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_trends.csv,emissions_intensity_gco2e_kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,41
+global/carbon_intensity/india_electricity_carbon_trends.csv,emissions_change_mtco2e,emissions_change_mtco2e,emissions,float64,1,2.439,40
+global/carbon_intensity/india_electricity_carbon_trends.csv,intensity_change_gco2e_kwh,intensity_change_gco2e_kwh,emissions,float64,1,2.439,40
+global/carbon_intensity/india_electricity_carbon_trends.csv,emissions_change_pct,emissions_change_pct,emissions | units,float64,1,2.439,40
+global/carbon_intensity/india_electricity_carbon_trends.csv,intensity_change_pct,intensity_change_pct,emissions | units,float64,1,2.439,40
+global/electricity_analytics/global_country_data_coverage.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_country_data_coverage.csv,first_year,first_year,time,int64,0,0.0,5
+global/electricity_analytics/global_country_data_coverage.csv,last_year,last_year,time,int64,0,0.0,4
+global/electricity_analytics/global_country_data_coverage.csv,records,records,,int64,0,0.0,40
+global/electricity_analytics/global_country_data_coverage.csv,source_categories,source_categories,fuel_or_source,int64,0,0.0,6
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,9
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,8375
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,1832,3.593,5194
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,26505,51.976,13402
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,15599
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,1832,3.593,8614
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,capacity_gw,capacity_gw,geography | generation | units,float64,11469,22.49,2538
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,7263
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,1832,3.593,4359
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,27889,54.69,12618
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,12972
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,25459,49.925,7420
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,continent,continent,,str,0,0.0,6
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,eu_member,eu_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,g20_member,g20_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,g7_member,g7_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,asean_member,asean_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_detailed_fuel_mix.csv,validation_issue,validation_issue,,float64,50995,100.0,0
+global/electricity_analytics/global_country_electricity_indicators.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_country_electricity_indicators.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/electricity_analytics/global_country_electricity_indicators.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/global_country_electricity_indicators.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/global_country_electricity_indicators.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,6
+global/electricity_analytics/global_country_electricity_indicators.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,11722
+global/electricity_analytics/global_country_electricity_indicators.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,1254,3.57,6147
+global/electricity_analytics/global_country_electricity_indicators.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,5154,14.672,14449
+global/electricity_analytics/global_country_electricity_indicators.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,15606
+global/electricity_analytics/global_country_electricity_indicators.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,1254,3.57,8437
+global/electricity_analytics/global_country_electricity_indicators.csv,capacity_gw,capacity_gw,geography | generation | units,float64,14222,40.487,4596
+global/electricity_analytics/global_country_electricity_indicators.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,5917,16.845,8360
+global/electricity_analytics/global_country_electricity_indicators.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,6962,19.82,4714
+global/electricity_analytics/global_country_electricity_indicators.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,14652,41.712,10894
+global/electricity_analytics/global_country_electricity_indicators.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,5917,16.845,7971
+global/electricity_analytics/global_country_electricity_indicators.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,9912,28.218,12724
+global/electricity_analytics/global_country_electricity_indicators.csv,continent,continent,,str,0,0.0,6
+global/electricity_analytics/global_country_electricity_indicators.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/electricity_analytics/global_country_electricity_indicators.csv,eu_member,eu_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,g20_member,g20_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,g7_member,g7_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,asean_member,asean_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_electricity_indicators.csv,validation_issue,validation_issue,,float64,35127,100.0,0
+global/electricity_analytics/global_country_emissions_trends.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_country_emissions_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/electricity_analytics/global_country_emissions_trends.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/global_country_emissions_trends.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,4240
+global/electricity_analytics/global_country_emissions_trends.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,209,3.532,2820
+global/electricity_analytics/global_country_emissions_trends.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,209,3.532,4662
+global/electricity_analytics/global_country_emissions_trends.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,5129
+global/electricity_analytics/global_country_generation_trends.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_country_generation_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/electricity_analytics/global_country_generation_trends.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/global_country_generation_trends.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/global_country_generation_trends.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/electricity_analytics/global_country_generation_trends.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/electricity_analytics/global_country_generation_trends.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,4128
+global/electricity_analytics/global_country_generation_trends.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,209,3.532,2320
+global/electricity_analytics/global_country_generation_trends.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,209,3.532,4341
+global/electricity_analytics/global_country_generation_trends.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,295
+global/electricity_analytics/global_country_generation_trends.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,209,3.532,304
+global/electricity_analytics/global_country_generation_trends.csv,capacity_gw,capacity_gw,geography | generation | units,float64,649,10.968,2317
+global/electricity_analytics/global_country_generation_trends.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,4240
+global/electricity_analytics/global_country_generation_trends.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,209,3.532,2820
+global/electricity_analytics/global_country_generation_trends.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,209,3.532,4662
+global/electricity_analytics/global_country_generation_trends.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,721
+global/electricity_analytics/global_country_generation_trends.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,5129
+global/electricity_analytics/global_country_generation_trends.csv,continent,continent,,str,0,0.0,6
+global/electricity_analytics/global_country_generation_trends.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/electricity_analytics/global_country_generation_trends.csv,eu_member,eu_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_generation_trends.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_generation_trends.csv,g20_member,g20_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_generation_trends.csv,g7_member,g7_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_generation_trends.csv,asean_member,asean_member,,bool,0,0.0,2
+global/electricity_analytics/global_country_generation_trends.csv,validation_issue,validation_issue,,float64,5917,100.0,0
+global/electricity_analytics/global_latest_country_generation.csv,area,area,geography,str,0,0.0,209
+global/electricity_analytics/global_latest_country_generation.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/electricity_analytics/global_latest_country_generation.csv,year,year,time,int64,0,0.0,4
+global/electricity_analytics/global_latest_country_generation.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/global_latest_country_generation.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/electricity_analytics/global_latest_country_generation.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/electricity_analytics/global_latest_country_generation.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,207
+global/electricity_analytics/global_latest_country_generation.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,0,0.0,175
+global/electricity_analytics/global_latest_country_generation.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,0,0.0,200
+global/electricity_analytics/global_latest_country_generation.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,70
+global/electricity_analytics/global_latest_country_generation.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,0,0.0,77
+global/electricity_analytics/global_latest_country_generation.csv,capacity_gw,capacity_gw,geography | generation | units,float64,16,7.656,170
+global/electricity_analytics/global_latest_country_generation.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,205
+global/electricity_analytics/global_latest_country_generation.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,0,0.0,150
+global/electricity_analytics/global_latest_country_generation.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,0,0.0,179
+global/electricity_analytics/global_latest_country_generation.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,99
+global/electricity_analytics/global_latest_country_generation.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,208
+global/electricity_analytics/global_latest_country_generation.csv,continent,continent,,str,0,0.0,6
+global/electricity_analytics/global_latest_country_generation.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/electricity_analytics/global_latest_country_generation.csv,eu_member,eu_member,,bool,0,0.0,2
+global/electricity_analytics/global_latest_country_generation.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/electricity_analytics/global_latest_country_generation.csv,g20_member,g20_member,,bool,0,0.0,2
+global/electricity_analytics/global_latest_country_generation.csv,g7_member,g7_member,,bool,0,0.0,2
+global/electricity_analytics/global_latest_country_generation.csv,asean_member,asean_member,,bool,0,0.0,2
+global/electricity_analytics/global_latest_country_generation.csv,validation_issue,validation_issue,,float64,209,100.0,0
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,area,area,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,300
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,8,2.439,290
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,28,8.537,294
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,298
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,8,2.439,264
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,capacity_gw,capacity_gw,geography | generation | units,float64,120,36.585,184
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,286
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,8,2.439,243
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,36,10.976,283
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,240
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,20,6.098,205
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,continent,continent,,str,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,ember_region,ember_region,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,eu_member,eu_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,oecd_member,oecd_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,g20_member,g20_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,g7_member,g7_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,asean_member,asean_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_detailed_fuel_mix.csv,validation_issue,validation_issue,,float64,328,100.0,0
+global/electricity_analytics/india_ember_electricity_indicators.csv,area,area,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/india_ember_electricity_indicators.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,6
+global/electricity_analytics/india_ember_electricity_indicators.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/electricity_analytics/india_ember_electricity_indicators.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,216
+global/electricity_analytics/india_ember_electricity_indicators.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,6,2.597,211
+global/electricity_analytics/india_ember_electricity_indicators.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,6,2.597,210
+global/electricity_analytics/india_ember_electricity_indicators.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,174
+global/electricity_analytics/india_ember_electricity_indicators.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,6,2.597,147
+global/electricity_analytics/india_ember_electricity_indicators.csv,capacity_gw,capacity_gw,geography | generation | units,float64,127,54.978,104
+global/electricity_analytics/india_ember_electricity_indicators.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,41,17.749,165
+global/electricity_analytics/india_ember_electricity_indicators.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,46,19.913,159
+global/electricity_analytics/india_ember_electricity_indicators.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,71,30.736,160
+global/electricity_analytics/india_ember_electricity_indicators.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,41,17.749,122
+global/electricity_analytics/india_ember_electricity_indicators.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,41,17.749,164
+global/electricity_analytics/india_ember_electricity_indicators.csv,continent,continent,,str,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,ember_region,ember_region,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,eu_member,eu_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,oecd_member,oecd_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,g20_member,g20_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,g7_member,g7_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,asean_member,asean_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_electricity_indicators.csv,validation_issue,validation_issue,,float64,231,100.0,0
+global/electricity_analytics/india_ember_generation_trends.csv,area,area,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,year,year,time,int64,0,0.0,41
+global/electricity_analytics/india_ember_generation_trends.csv,area_type,area_type,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,41
+global/electricity_analytics/india_ember_generation_trends.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,1,2.439,40
+global/electricity_analytics/india_ember_generation_trends.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,1,2.439,40
+global/electricity_analytics/india_ember_generation_trends.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,1,2.439,1
+global/electricity_analytics/india_ember_generation_trends.csv,capacity_gw,capacity_gw,geography | generation | units,float64,15,36.585,26
+global/electricity_analytics/india_ember_generation_trends.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,41
+global/electricity_analytics/india_ember_generation_trends.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,1,2.439,40
+global/electricity_analytics/india_ember_generation_trends.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,1,2.439,40
+global/electricity_analytics/india_ember_generation_trends.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,41
+global/electricity_analytics/india_ember_generation_trends.csv,continent,continent,,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,ember_region,ember_region,geography,str,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,eu_member,eu_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,oecd_member,oecd_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,g20_member,g20_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,g7_member,g7_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,asean_member,asean_member,,bool,0,0.0,1
+global/electricity_analytics/india_ember_generation_trends.csv,validation_issue,validation_issue,,float64,41,100.0,0
+global/ember_analytics/ember_aggregated_records.csv,area,area,geography,str,0,0.0,224
+global/ember_analytics/ember_aggregated_records.csv,iso_3_code,iso_3_code,geography,str,2730,6.193,209
+global/ember_analytics/ember_aggregated_records.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_aggregated_records.csv,area_type,area_type,geography,str,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,7
+global/ember_analytics/ember_aggregated_records.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/ember_analytics/ember_aggregated_records.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,14409
+global/ember_analytics/ember_aggregated_records.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,1568,3.557,8516
+global/ember_analytics/ember_aggregated_records.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,7169,16.263,16064
+global/ember_analytics/ember_aggregated_records.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,18060
+global/ember_analytics/ember_aggregated_records.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,1568,3.557,9560
+global/ember_analytics/ember_aggregated_records.csv,capacity_gw,capacity_gw,geography | generation | units,float64,10763,24.416,6955
+global/ember_analytics/ember_aggregated_records.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,6307,14.307,10573
+global/ember_analytics/ember_aggregated_records.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,7651,17.356,6027
+global/ember_analytics/ember_aggregated_records.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,14622,33.17,13868
+global/ember_analytics/ember_aggregated_records.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,6307,14.307,9875
+global/ember_analytics/ember_aggregated_records.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,11967,27.147,17569
+global/ember_analytics/ember_aggregated_records.csv,continent,continent,,str,2730,6.193,6
+global/ember_analytics/ember_aggregated_records.csv,ember_region,ember_region,geography,str,2730,6.193,7
+global/ember_analytics/ember_aggregated_records.csv,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_aggregated_records.csv,validation_issue,validation_issue,,float64,44082,100.0,0
+global/ember_analytics/ember_annual_data_coverage.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_annual_data_coverage.csv,area_type,area_type,geography,str,0,0.0,2
+global/ember_analytics/ember_annual_data_coverage.csv,record_count,record_count,,int64,0,0.0,23
+global/ember_analytics/ember_annual_data_coverage.csv,area_count,area_count,geography,int64,0,0.0,8
+global/ember_analytics/ember_annual_data_coverage.csv,source_count,source_count,fuel_or_source,int64,0,0.0,2
+global/ember_analytics/ember_area_coverage.csv,area_type,area_type,geography,str,0,0.0,2
+global/ember_analytics/ember_area_coverage.csv,area,area,geography,str,0,0.0,224
+global/ember_analytics/ember_area_coverage.csv,record_count,record_count,,int64,0,0.0,40
+global/ember_analytics/ember_area_coverage.csv,first_year,first_year,time,int64,0,0.0,5
+global/ember_analytics/ember_area_coverage.csv,last_year,last_year,time,int64,0,0.0,4
+global/ember_analytics/ember_area_coverage.csv,source_count,source_count,fuel_or_source,int64,0,0.0,6
+global/ember_analytics/ember_country_key_electricity_metrics.csv,area,area,geography,str,0,0.0,209
+global/ember_analytics/ember_country_key_electricity_metrics.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/ember_analytics/ember_country_key_electricity_metrics.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_country_key_electricity_metrics.csv,area_type,area_type,geography,str,0,0.0,1
+global/ember_analytics/ember_country_key_electricity_metrics.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,6
+global/ember_analytics/ember_country_key_electricity_metrics.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,11722
+global/ember_analytics/ember_country_key_electricity_metrics.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,1254,3.57,6147
+global/ember_analytics/ember_country_key_electricity_metrics.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,5154,14.672,14449
+global/ember_analytics/ember_country_key_electricity_metrics.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,15606
+global/ember_analytics/ember_country_key_electricity_metrics.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,1254,3.57,8437
+global/ember_analytics/ember_country_key_electricity_metrics.csv,capacity_gw,capacity_gw,geography | generation | units,float64,14222,40.487,4596
+global/ember_analytics/ember_country_key_electricity_metrics.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,5917,16.845,8360
+global/ember_analytics/ember_country_key_electricity_metrics.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,6962,19.82,4714
+global/ember_analytics/ember_country_key_electricity_metrics.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,14652,41.712,10894
+global/ember_analytics/ember_country_key_electricity_metrics.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,5917,16.845,7971
+global/ember_analytics/ember_country_key_electricity_metrics.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,9912,28.218,12724
+global/ember_analytics/ember_country_key_electricity_metrics.csv,continent,continent,,str,0,0.0,6
+global/ember_analytics/ember_country_key_electricity_metrics.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/ember_analytics/ember_country_key_electricity_metrics.csv,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_key_electricity_metrics.csv,validation_issue,validation_issue,,float64,35127,100.0,0
+global/ember_analytics/ember_country_total_generation.csv,area,area,geography,str,0,0.0,209
+global/ember_analytics/ember_country_total_generation.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/ember_analytics/ember_country_total_generation.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_country_total_generation.csv,area_type,area_type,geography,str,0,0.0,1
+global/ember_analytics/ember_country_total_generation.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/ember_analytics/ember_country_total_generation.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/ember_analytics/ember_country_total_generation.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,4128
+global/ember_analytics/ember_country_total_generation.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,209,3.532,2320
+global/ember_analytics/ember_country_total_generation.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,209,3.532,4341
+global/ember_analytics/ember_country_total_generation.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,295
+global/ember_analytics/ember_country_total_generation.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,209,3.532,304
+global/ember_analytics/ember_country_total_generation.csv,capacity_gw,capacity_gw,geography | generation | units,float64,649,10.968,2317
+global/ember_analytics/ember_country_total_generation.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,4240
+global/ember_analytics/ember_country_total_generation.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,209,3.532,2820
+global/ember_analytics/ember_country_total_generation.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,209,3.532,4662
+global/ember_analytics/ember_country_total_generation.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,721
+global/ember_analytics/ember_country_total_generation.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,5129
+global/ember_analytics/ember_country_total_generation.csv,continent,continent,,str,0,0.0,6
+global/ember_analytics/ember_country_total_generation.csv,ember_region,ember_region,geography,str,0,0.0,7
+global/ember_analytics/ember_country_total_generation.csv,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_total_generation.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_total_generation.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_total_generation.csv,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_total_generation.csv,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_country_total_generation.csv,validation_issue,validation_issue,,float64,5917,100.0,0
+global/ember_analytics/ember_disaggregated_records.csv,area,area,geography,str,0,0.0,224
+global/ember_analytics/ember_disaggregated_records.csv,iso_3_code,iso_3_code,geography,str,3536,5.885,209
+global/ember_analytics/ember_disaggregated_records.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_disaggregated_records.csv,area_type,area_type,geography,str,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,10
+global/ember_analytics/ember_disaggregated_records.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/ember_analytics/ember_disaggregated_records.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,12063
+global/ember_analytics/ember_disaggregated_records.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,2177,3.623,7676
+global/ember_analytics/ember_disaggregated_records.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,29087,48.408,17334
+global/ember_analytics/ember_disaggregated_records.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,19296
+global/ember_analytics/ember_disaggregated_records.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,2177,3.623,10004
+global/ember_analytics/ember_disaggregated_records.csv,capacity_gw,capacity_gw,geography | generation | units,float64,17519,29.156,4345
+global/ember_analytics/ember_disaggregated_records.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,9275
+global/ember_analytics/ember_disaggregated_records.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,2177,3.623,5609
+global/ember_analytics/ember_disaggregated_records.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,33760,56.185,14515
+global/ember_analytics/ember_disaggregated_records.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,14005
+global/ember_analytics/ember_disaggregated_records.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,27782,46.236,9156
+global/ember_analytics/ember_disaggregated_records.csv,continent,continent,,str,3536,5.885,6
+global/ember_analytics/ember_disaggregated_records.csv,ember_region,ember_region,geography,str,3536,5.885,7
+global/ember_analytics/ember_disaggregated_records.csv,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_disaggregated_records.csv,validation_issue,validation_issue,,float64,60087,100.0,0
+global/ember_analytics/ember_electricity_source_coverage.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,17
+global/ember_analytics/ember_electricity_source_coverage.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/ember_analytics/ember_electricity_source_coverage.csv,record_count,record_count,,int64,0,0.0,13
+global/ember_analytics/ember_electricity_source_coverage.csv,first_year,first_year,time,int64,0,0.0,2
+global/ember_analytics/ember_electricity_source_coverage.csv,last_year,last_year,time,int64,0,0.0,1
+global/ember_analytics/ember_electricity_source_coverage.csv,area_count,area_count,geography,int64,0,0.0,8
+global/ember_analytics/ember_global_cleaned.csv,area,area,geography,str,0,0.0,224
+global/ember_analytics/ember_global_cleaned.csv,iso_3_code,iso_3_code,geography,str,6266,6.015,209
+global/ember_analytics/ember_global_cleaned.csv,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_global_cleaned.csv,area_type,area_type,geography,str,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,17
+global/ember_analytics/ember_global_cleaned.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,22939
+global/ember_analytics/ember_global_cleaned.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,3745,3.595,13422
+global/ember_analytics/ember_global_cleaned.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,36256,34.805,26840
+global/ember_analytics/ember_global_cleaned.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,31038
+global/ember_analytics/ember_global_cleaned.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,3745,3.595,12787
+global/ember_analytics/ember_global_cleaned.csv,capacity_gw,capacity_gw,geography | generation | units,float64,28282,27.15,9634
+global/ember_analytics/ember_global_cleaned.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,6307,6.055,16818
+global/ember_analytics/ember_global_cleaned.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,9828,9.435,9266
+global/ember_analytics/ember_global_cleaned.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,48382,46.446,23072
+global/ember_analytics/ember_global_cleaned.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,6307,6.055,18889
+global/ember_analytics/ember_global_cleaned.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,39749,38.158,25289
+global/ember_analytics/ember_global_cleaned.csv,continent,continent,,str,6266,6.015,6
+global/ember_analytics/ember_global_cleaned.csv,ember_region,ember_region,geography,str,6266,6.015,7
+global/ember_analytics/ember_global_cleaned.csv,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.csv,validation_issue,validation_issue,,float64,104169,100.0,0
+global/ember_analytics/ember_global_cleaned.parquet,area,area,geography,string,0,0.0,224
+global/ember_analytics/ember_global_cleaned.parquet,iso_3_code,iso_3_code,geography,string,6266,6.015,209
+global/ember_analytics/ember_global_cleaned.parquet,year,year,time,int64,0,0.0,41
+global/ember_analytics/ember_global_cleaned.parquet,area_type,area_type,geography,string,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,electricity_source,electricity_source,geography | fuel_or_source,string,0,0.0,17
+global/ember_analytics/ember_global_cleaned.parquet,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,generation_twh,generation_twh,generation | units,float64,0,0.0,22939
+global/ember_analytics/ember_global_cleaned.parquet,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,3745,3.595,13422
+global/ember_analytics/ember_global_cleaned.parquet,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,36256,34.805,26840
+global/ember_analytics/ember_global_cleaned.parquet,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,31038
+global/ember_analytics/ember_global_cleaned.parquet,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,3745,3.595,12787
+global/ember_analytics/ember_global_cleaned.parquet,capacity_gw,capacity_gw,geography | generation | units,float64,28282,27.15,9634
+global/ember_analytics/ember_global_cleaned.parquet,emissions_mtco2e,emissions_mtco2e,emissions,float64,6307,6.055,16818
+global/ember_analytics/ember_global_cleaned.parquet,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,9828,9.435,9266
+global/ember_analytics/ember_global_cleaned.parquet,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,48382,46.446,23072
+global/ember_analytics/ember_global_cleaned.parquet,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,6307,6.055,18889
+global/ember_analytics/ember_global_cleaned.parquet,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,39749,38.158,25289
+global/ember_analytics/ember_global_cleaned.parquet,continent,continent,,string,6266,6.015,6
+global/ember_analytics/ember_global_cleaned.parquet,ember_region,ember_region,geography,string,6266,6.015,7
+global/ember_analytics/ember_global_cleaned.parquet,eu_member,eu_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,oecd_member,oecd_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,g7_member,g7_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,asean_member,asean_member,,bool,0,0.0,2
+global/ember_analytics/ember_global_cleaned.parquet,validation_issue,validation_issue,,str,0,0.0,1
+global/ember_analytics/ember_invalid_records.csv,area,area,geography,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,iso_3_code,iso_3_code,geography,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,year,year,time,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,area_type,area_type,geography,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,electricity_source,electricity_source,geography | fuel_or_source,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,generation_twh,generation_twh,generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,share_of_generation_pct,share_of_generation_pct,generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,capacity_gw,capacity_gw,geography | generation | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,emissions_mtco2e,emissions_mtco2e,emissions,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,continent,continent,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,ember_region,ember_region,geography,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,eu_member,eu_member,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,oecd_member,oecd_member,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,g20_member,g20_member,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,g7_member,g7_member,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,asean_member,asean_member,,object,0,,0
+global/ember_analytics/ember_invalid_records.csv,validation_issue,validation_issue,,object,0,,0
+global/ember_analytics/ember_missing_values_report.csv,column,column,,str,0,0.0,25
+global/ember_analytics/ember_missing_values_report.csv,missing_records,missing_records,,int64,0,0.0,9
+global/ember_analytics/ember_missing_values_report.csv,missing_pct,missing_pct,units,float64,0,0.0,9
+global/ember_analytics/ember_regional_total_generation.csv,area,area,geography,str,0,0.0,15
+global/ember_analytics/ember_regional_total_generation.csv,iso_3_code,iso_3_code,geography,float64,390,100.0,0
+global/ember_analytics/ember_regional_total_generation.csv,year,year,time,int64,0,0.0,26
+global/ember_analytics/ember_regional_total_generation.csv,area_type,area_type,geography,str,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,390
+global/ember_analytics/ember_regional_total_generation.csv,generation_yoy_change_twh,generation_yoy_change_twh,generation | units,float64,15,3.846,374
+global/ember_analytics/ember_regional_total_generation.csv,generation_yoy_change_pct,generation_yoy_change_pct,generation | units,float64,15,3.846,367
+global/ember_analytics/ember_regional_total_generation.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,share_of_generation_yoy_change_pct_points,share_of_generation_yoy_change_pct_points,generation | units,float64,15,3.846,1
+global/ember_analytics/ember_regional_total_generation.csv,capacity_gw,capacity_gw,geography | generation | units,float64,52,13.333,338
+global/ember_analytics/ember_regional_total_generation.csv,emissions_mtco2e,emissions_mtco2e,emissions,float64,0,0.0,390
+global/ember_analytics/ember_regional_total_generation.csv,emissions_yoy_change_mtco2e,emissions_yoy_change_mtco2e,emissions,float64,15,3.846,374
+global/ember_analytics/ember_regional_total_generation.csv,emissions_yoy_change_pct,emissions_yoy_change_pct,emissions | units,float64,15,3.846,371
+global/ember_analytics/ember_regional_total_generation.csv,share_of_emissions_pct,share_of_emissions_pct,emissions | units,float64,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,emissions_intensity_gco2e/kwh,emissions_intensity_gco2e_kwh,emissions,float64,0,0.0,390
+global/ember_analytics/ember_regional_total_generation.csv,continent,continent,,float64,390,100.0,0
+global/ember_analytics/ember_regional_total_generation.csv,ember_region,ember_region,geography,float64,390,100.0,0
+global/ember_analytics/ember_regional_total_generation.csv,eu_member,eu_member,,bool,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,oecd_member,oecd_member,,bool,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,g20_member,g20_member,,bool,0,0.0,2
+global/ember_analytics/ember_regional_total_generation.csv,g7_member,g7_member,,bool,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,asean_member,asean_member,,bool,0,0.0,1
+global/ember_analytics/ember_regional_total_generation.csv,validation_issue,validation_issue,,float64,390,100.0,0
+global/energy_transition/global_clean_share_ranking.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_clean_share_ranking.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_clean_share_ranking.csv,year,year,time,int64,0,0.0,4
+global/energy_transition/global_clean_share_ranking.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_clean_share_ranking.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_clean_share_ranking.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,201
+global/energy_transition/global_clean_share_ranking.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,206
+global/energy_transition/global_clean_share_ranking.csv,clean_share_rank,clean_share_rank,,int64,0,0.0,206
+global/energy_transition/global_clean_transition_trends.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_clean_transition_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_clean_transition_trends.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/global_clean_transition_trends.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_clean_transition_trends.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_clean_transition_trends.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,3148
+global/energy_transition/global_clean_transition_trends.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,4526
+global/energy_transition/global_clean_transition_trends.csv,share_change_pp,share_change_pp,,float64,209,3.536,4391
+global/energy_transition/global_clean_transition_trends.csv,generation_change_twh,generation_change_twh,generation | units,float64,209,3.536,2856
+global/energy_transition/global_energy_transition_history.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_energy_transition_history.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_energy_transition_history.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/global_energy_transition_history.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,3
+global/energy_transition/global_energy_transition_history.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_energy_transition_history.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,6175
+global/energy_transition/global_energy_transition_history.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,9753
+global/energy_transition/global_fossil_share_ranking.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_fossil_share_ranking.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_fossil_share_ranking.csv,year,year,time,int64,0,0.0,4
+global/energy_transition/global_fossil_share_ranking.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_fossil_share_ranking.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_fossil_share_ranking.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,178
+global/energy_transition/global_fossil_share_ranking.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,201
+global/energy_transition/global_fossil_share_ranking.csv,fossil_share_rank,fossil_share_rank,,int64,0,0.0,201
+global/energy_transition/global_fossil_transition_trends.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_fossil_transition_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_fossil_transition_trends.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/global_fossil_transition_trends.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_fossil_transition_trends.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_fossil_transition_trends.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,3004
+global/energy_transition/global_fossil_transition_trends.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,4555
+global/energy_transition/global_fossil_transition_trends.csv,share_change_pp,share_change_pp,,float64,209,3.532,4189
+global/energy_transition/global_fossil_transition_trends.csv,generation_change_twh,generation_change_twh,generation | units,float64,209,3.532,2731
+global/energy_transition/global_latest_transition_indicators.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_latest_transition_indicators.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_latest_transition_indicators.csv,year,year,time,int64,0,0.0,4
+global/energy_transition/global_latest_transition_indicators.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,3
+global/energy_transition/global_latest_transition_indicators.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_latest_transition_indicators.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,404
+global/energy_transition/global_latest_transition_indicators.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,438
+global/energy_transition/global_renewable_share_ranking.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_renewable_share_ranking.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_renewable_share_ranking.csv,year,year,time,int64,0,0.0,4
+global/energy_transition/global_renewable_share_ranking.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_renewable_share_ranking.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_renewable_share_ranking.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,201
+global/energy_transition/global_renewable_share_ranking.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,206
+global/energy_transition/global_renewable_share_ranking.csv,renewable_share_rank,renewable_share_rank,,int64,0,0.0,206
+global/energy_transition/global_renewables_transition_trends.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_renewables_transition_trends.csv,iso_3_code,iso_3_code,geography,str,0,0.0,209
+global/energy_transition/global_renewables_transition_trends.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/global_renewables_transition_trends.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/global_renewables_transition_trends.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/global_renewables_transition_trends.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,2984
+global/energy_transition/global_renewables_transition_trends.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,4501
+global/energy_transition/global_renewables_transition_trends.csv,share_change_pp,share_change_pp,,float64,209,3.536,4389
+global/energy_transition/global_renewables_transition_trends.csv,generation_change_twh,generation_change_twh,generation | units,float64,209,3.536,2764
+global/energy_transition/global_transition_data_coverage.csv,area,area,geography,str,0,0.0,209
+global/energy_transition/global_transition_data_coverage.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,3
+global/energy_transition/global_transition_data_coverage.csv,first_year,first_year,time,int64,0,0.0,6
+global/energy_transition/global_transition_data_coverage.csv,last_year,last_year,time,int64,0,0.0,4
+global/energy_transition/global_transition_data_coverage.csv,observations,observations,,int64,0,0.0,9
+global/energy_transition/global_transition_data_coverage.csv,available_share_values,available_share_values,,int64,0,0.0,9
+global/energy_transition/india_energy_transition_history.csv,area,area,geography,str,0,0.0,1
+global/energy_transition/india_energy_transition_history.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/energy_transition/india_energy_transition_history.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/india_energy_transition_history.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,3
+global/energy_transition/india_energy_transition_history.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/india_energy_transition_history.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,123
+global/energy_transition/india_energy_transition_history.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,123
+global/energy_transition/india_energy_transition_summary.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/india_energy_transition_summary.csv,Clean,clean,,float64,0,0.0,41
+global/energy_transition/india_energy_transition_summary.csv,Fossil,fossil,,float64,0,0.0,41
+global/energy_transition/india_energy_transition_summary.csv,Renewables,renewables,,float64,0,0.0,41
+global/energy_transition/india_fossil_clean_transition.csv,area,area,geography,str,0,0.0,1
+global/energy_transition/india_fossil_clean_transition.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/energy_transition/india_fossil_clean_transition.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/india_fossil_clean_transition.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,2
+global/energy_transition/india_fossil_clean_transition.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/india_fossil_clean_transition.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,82
+global/energy_transition/india_fossil_clean_transition.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,82
+global/energy_transition/india_renewable_transition_trend.csv,area,area,geography,str,0,0.0,1
+global/energy_transition/india_renewable_transition_trend.csv,iso_3_code,iso_3_code,geography,str,0,0.0,1
+global/energy_transition/india_renewable_transition_trend.csv,year,year,time,int64,0,0.0,41
+global/energy_transition/india_renewable_transition_trend.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,1
+global/energy_transition/india_renewable_transition_trend.csv,is_aggregated_source,is_aggregated_source,fuel_or_source,bool,0,0.0,1
+global/energy_transition/india_renewable_transition_trend.csv,generation_twh,generation_twh,generation | units,float64,0,0.0,41
+global/energy_transition/india_renewable_transition_trend.csv,share_of_generation_pct,share_of_generation_pct,generation | units,float64,0,0.0,41
+global/energy_transition/india_renewable_transition_trend.csv,renewable_share_change_pp,renewable_share_change_pp,,float64,1,2.439,40
+global/energy_transition/india_renewable_transition_trend.csv,renewable_generation_change_twh,renewable_generation_change_twh,generation | units,float64,1,2.439,40
+india/anomaly_detection/india_anomaly_detection_summary.csv,anomaly_type,anomaly_type,risk_reliability,str,0,0.0,10
+india/anomaly_detection/india_anomaly_detection_summary.csv,flagged_records,flagged_records,,int64,0,0.0,6
+india/anomaly_detection/india_data_quality_anomalies.csv,id,id,,int64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,date,date,time,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,region,region,geography,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,state_name,state_name,geography,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,state_code,state_code,geography,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,level,level,,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_demand,peak_demand,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_met,peak_met,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_not_met,peak_not_met,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,year,year,time,int64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,month,month,time,int64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,year_month,year_month,time,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,level_normalized,level_normalized,,str,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,negative_energy_shortage,negative_energy_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,negative_peak_shortage,negative_peak_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_met_exceeds_demand,peak_met_exceeds_demand,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_balance_difference,energy_balance_difference,,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_balance_anomaly,energy_balance_anomaly,risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_balance_difference,peak_balance_difference,demand_supply,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_balance_anomaly,peak_balance_anomaly,demand_supply | risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,1
+india/anomaly_detection/india_data_quality_anomalies.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,id,id,,int64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,date,date,time,str,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,region,region,geography,float64,166,100.0,0
+india/anomaly_detection/india_national_time_series_anomalies.csv,state_name,state_name,geography,str,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,state_code,state_code,geography,float64,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,level,level,,str,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,41
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,2,1.205,48
+india/anomaly_detection/india_national_time_series_anomalies.csv,year,year,time,int64,0,0.0,14
+india/anomaly_detection/india_national_time_series_anomalies.csv,month,month,time,int64,0,0.0,12
+india/anomaly_detection/india_national_time_series_anomalies.csv,year_month,year_month,time,str,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,level_normalized,level_normalized,,str,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,negative_energy_shortage,negative_energy_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,negative_peak_shortage,negative_peak_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_met_exceeds_demand,peak_met_exceeds_demand,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_balance_difference,energy_balance_difference,,float64,0,0.0,3
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_balance_anomaly,energy_balance_anomaly,risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_balance_difference,peak_balance_difference,demand_supply,float64,2,1.205,3
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_balance_anomaly,peak_balance_anomaly,demand_supply | risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_national_time_series_anomalies.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,2,1.205,160
+india/anomaly_detection/india_national_time_series_anomalies.csv,shortage_change_pct,shortage_change_pct,demand_supply | units,float64,1,0.602,165
+india/anomaly_detection/india_national_time_series_anomalies.csv,shortage_zscore,shortage_zscore,demand_supply | risk_reliability,float64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,shortage_robust_zscore,shortage_robust_zscore,demand_supply | risk_reliability,float64,0,0.0,166
+india/anomaly_detection/india_national_time_series_anomalies.csv,demand_change_pct,demand_change_pct,demand_supply | units,float64,1,0.602,165
+india/anomaly_detection/india_national_time_series_anomalies.csv,peak_change_pct,peak_change_pct,demand_supply | units,float64,5,3.012,161
+india/anomaly_detection/india_national_time_series_anomalies.csv,statistical_anomaly,statistical_anomaly,risk_reliability,bool,0,0.0,2
+india/anomaly_detection/india_national_time_series_anomalies.csv,robust_statistical_anomaly,robust_statistical_anomaly,risk_reliability,bool,0,0.0,2
+india/anomaly_detection/india_national_time_series_anomalies.csv,sudden_shortage_change,sudden_shortage_change,demand_supply,bool,0,0.0,2
+india/anomaly_detection/india_national_time_series_anomalies.csv,anomaly_count,anomaly_count,risk_reliability,int64,0,0.0,3
+india/anomaly_detection/india_national_time_series_anomalies.csv,anomaly_status,anomaly_status,risk_reliability,str,0,0.0,2
+india/anomaly_detection/india_peak_demand_anomalies.csv,date,date,time,str,0,0.0,166
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,2,1.205,160
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_demand_robust_zscore,peak_demand_robust_zscore,demand_supply | risk_reliability,float64,2,1.205,164
+india/anomaly_detection/india_peak_demand_anomalies.csv,peak_anomaly,peak_anomaly,demand_supply | risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,id,id,,int64,0,0.0,620
+india/anomaly_detection/india_state_statistical_anomalies.csv,date,date,time,str,0,0.0,136
+india/anomaly_detection/india_state_statistical_anomalies.csv,region,region,geography,str,0,0.0,5
+india/anomaly_detection/india_state_statistical_anomalies.csv,state_name,state_name,geography,str,0,0.0,22
+india/anomaly_detection/india_state_statistical_anomalies.csv,state_code,state_code,geography,float64,0,0.0,21
+india/anomaly_detection/india_state_statistical_anomalies.csv,level,level,,str,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,595
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,594
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,267
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,165
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_demand,peak_demand,demand_supply,float64,13,2.097,590
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_met,peak_met,demand_supply,float64,13,2.097,588
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_not_met,peak_not_met,demand_supply,float64,13,2.097,348
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,13,2.097,162
+india/anomaly_detection/india_state_statistical_anomalies.csv,year,year,time,int64,0,0.0,14
+india/anomaly_detection/india_state_statistical_anomalies.csv,month,month,time,int64,0,0.0,12
+india/anomaly_detection/india_state_statistical_anomalies.csv,year_month,year_month,time,str,0,0.0,136
+india/anomaly_detection/india_state_statistical_anomalies.csv,level_normalized,level_normalized,,str,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,negative_energy_shortage,negative_energy_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,negative_peak_shortage,negative_peak_shortage,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_met_exceeds_demand,peak_met_exceeds_demand,demand_supply,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_balance_difference,energy_balance_difference,,float64,0,0.0,3
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_balance_anomaly,energy_balance_anomaly,risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_balance_difference,peak_balance_difference,demand_supply,float64,13,2.097,3
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_balance_anomaly,peak_balance_anomaly,demand_supply | risk_reliability,bool,0,0.0,1
+india/anomaly_detection/india_state_statistical_anomalies.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,618
+india/anomaly_detection/india_state_statistical_anomalies.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,13,2.097,479
+india/anomaly_detection/india_state_statistical_anomalies.csv,state_robust_zscore,state_robust_zscore,geography | risk_reliability,float64,0,0.0,619
+india/anomaly_detection/india_state_statistical_anomalies.csv,state_anomaly,state_anomaly,geography | risk_reliability,bool,0,0.0,1
+india/demand_analytics/india_annual_demand_analytics.csv,year,year,time,int64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,months_reported,months_reported,time,int64,0,0.0,2
+india/demand_analytics/india_annual_demand_analytics.csv,annual_energy_requirement,annual_energy_requirement,demand_supply,float64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,annual_energy_supplied,annual_energy_supplied,demand_supply,float64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,average_monthly_demand,average_monthly_demand,time | demand_supply,float64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,maximum_monthly_peak_demand,maximum_monthly_peak_demand,time | demand_supply,float64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,average_peak_demand,average_peak_demand,demand_supply,float64,0,0.0,14
+india/demand_analytics/india_annual_demand_analytics.csv,annual_demand_growth_pct,annual_demand_growth_pct,demand_supply | units,float64,1,7.143,13
+india/demand_analytics/india_monthly_demand_analytics.csv,date,date,time,str,0,0.0,166
+india/demand_analytics/india_monthly_demand_analytics.csv,year,year,time,int64,0,0.0,14
+india/demand_analytics/india_monthly_demand_analytics.csv,month,month,time,int64,0,0.0,12
+india/demand_analytics/india_monthly_demand_analytics.csv,month_name,month_name,time,str,0,0.0,12
+india/demand_analytics/india_monthly_demand_analytics.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/demand_analytics/india_monthly_demand_analytics.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/demand_analytics/india_monthly_demand_analytics.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/demand_analytics/india_monthly_demand_analytics.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/demand_analytics/india_monthly_demand_analytics.csv,load_factor_pct,load_factor_pct,units,float64,2,1.205,164
+india/demand_analytics/india_monthly_demand_analytics.csv,peak_met_pct,peak_met_pct,demand_supply | units,float64,2,1.205,160
+india/demand_analytics/india_monthly_demand_analytics.csv,demand_change_pct,demand_change_pct,demand_supply | units,float64,1,0.602,165
+india/demand_analytics/india_monthly_demand_analytics.csv,demand_yoy_pct,demand_yoy_pct,demand_supply | units,float64,12,7.229,154
+india/demand_analytics/india_peak_demand_analysis.csv,date,date,time,str,0,0.0,166
+india/demand_analytics/india_peak_demand_analysis.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/demand_analytics/india_peak_demand_analysis.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/demand_analytics/india_peak_demand_analysis.csv,peak_met_pct,peak_met_pct,demand_supply | units,float64,2,1.205,160
+india/demand_analytics/india_peak_demand_analysis.csv,peak_demand_change_pct,peak_demand_change_pct,demand_supply | units,float64,5,3.012,161
+india/demand_analytics/india_regional_demand_summary.csv,region,region,geography,str,0,0.0,5
+india/demand_analytics/india_regional_demand_summary.csv,observations,observations,,int64,0,0.0,1
+india/demand_analytics/india_regional_demand_summary.csv,total_energy_requirement,total_energy_requirement,demand_supply,float64,0,0.0,5
+india/demand_analytics/india_regional_demand_summary.csv,average_monthly_requirement,average_monthly_requirement,time | demand_supply,float64,0,0.0,5
+india/demand_analytics/india_regional_demand_summary.csv,maximum_peak_demand,maximum_peak_demand,demand_supply,float64,0,0.0,5
+india/demand_analytics/india_state_demand_summary.csv,state_name,state_name,geography,str,0,0.0,36
+india/demand_analytics/india_state_demand_summary.csv,observations,observations,,int64,0,0.0,4
+india/demand_analytics/india_state_demand_summary.csv,total_energy_requirement,total_energy_requirement,demand_supply,float64,0,0.0,36
+india/demand_analytics/india_state_demand_summary.csv,average_monthly_requirement,average_monthly_requirement,time | demand_supply,float64,0,0.0,36
+india/demand_analytics/india_state_demand_summary.csv,maximum_peak_demand,maximum_peak_demand,demand_supply,float64,0,0.0,36
+india/demand_analytics/india_state_demand_summary.csv,average_peak_demand,average_peak_demand,demand_supply,float64,0,0.0,36
+india/demand_analytics/india_state_demand_summary.csv,share_of_reported_state_demand_pct,share_of_reported_state_demand_pct,geography | demand_supply | units,float64,0,0.0,36
+india/demand_supply/india_demand_supply_cleaned.csv,id,id,,int64,0,0.0,6979
+india/demand_supply/india_demand_supply_cleaned.csv,date,date,time,str,0,0.0,166
+india/demand_supply/india_demand_supply_cleaned.csv,region,region,geography,str,166,2.379,5
+india/demand_supply/india_demand_supply_cleaned.csv,state_name,state_name,geography,str,0,0.0,48
+india/demand_supply/india_demand_supply_cleaned.csv,state_code,state_code,geography,float64,1020,14.615,36
+india/demand_supply/india_demand_supply_cleaned.csv,level,level,,str,0,0.0,4
+india/demand_supply/india_demand_supply_cleaned.csv,energy_requirement,energy_requirement,demand_supply,float64,4,0.057,4408
+india/demand_supply/india_demand_supply_cleaned.csv,energy_supplied,energy_supplied,demand_supply,float64,4,0.057,4430
+india/demand_supply/india_demand_supply_cleaned.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,4,0.057,594
+india/demand_supply/india_demand_supply_cleaned.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,4,0.057,206
+india/demand_supply/india_demand_supply_cleaned.csv,peak_demand,peak_demand,demand_supply,float64,91,1.304,4827
+india/demand_supply/india_demand_supply_cleaned.csv,peak_met,peak_met,demand_supply,float64,91,1.304,4870
+india/demand_supply/india_demand_supply_cleaned.csv,peak_not_met,peak_not_met,demand_supply,float64,91,1.304,849
+india/demand_supply/india_demand_supply_cleaned.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,91,1.304,213
+india/demand_supply/india_demand_supply_cleaned.csv,year,year,time,int64,0,0.0,14
+india/demand_supply/india_demand_supply_cleaned.csv,month,month,time,int64,0,0.0,12
+india/demand_supply/india_demand_supply_cleaned.csv,year_month,year_month,time,str,0,0.0,166
+india/demand_supply/india_demand_supply_cleaned.parquet,id,id,,int64,0,0.0,6979
+india/demand_supply/india_demand_supply_cleaned.parquet,date,date,time,datetime64[us],0,0.0,166
+india/demand_supply/india_demand_supply_cleaned.parquet,region,region,geography,string,166,2.379,5
+india/demand_supply/india_demand_supply_cleaned.parquet,state_name,state_name,geography,string,0,0.0,48
+india/demand_supply/india_demand_supply_cleaned.parquet,state_code,state_code,geography,float64,1020,14.615,36
+india/demand_supply/india_demand_supply_cleaned.parquet,level,level,,string,0,0.0,4
+india/demand_supply/india_demand_supply_cleaned.parquet,energy_requirement,energy_requirement,demand_supply,float64,4,0.057,4408
+india/demand_supply/india_demand_supply_cleaned.parquet,energy_supplied,energy_supplied,demand_supply,float64,4,0.057,4430
+india/demand_supply/india_demand_supply_cleaned.parquet,energy_not_supplied,energy_not_supplied,demand_supply,float64,4,0.057,594
+india/demand_supply/india_demand_supply_cleaned.parquet,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,4,0.057,206
+india/demand_supply/india_demand_supply_cleaned.parquet,peak_demand,peak_demand,demand_supply,float64,91,1.304,4827
+india/demand_supply/india_demand_supply_cleaned.parquet,peak_met,peak_met,demand_supply,float64,91,1.304,4870
+india/demand_supply/india_demand_supply_cleaned.parquet,peak_not_met,peak_not_met,demand_supply,float64,91,1.304,849
+india/demand_supply/india_demand_supply_cleaned.parquet,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,91,1.304,213
+india/demand_supply/india_demand_supply_cleaned.parquet,year,year,time,int32,0,0.0,14
+india/demand_supply/india_demand_supply_cleaned.parquet,month,month,time,int32,0,0.0,12
+india/demand_supply/india_demand_supply_cleaned.parquet,year_month,year_month,time,string,0,0.0,166
+india/demand_supply/india_supply_anomaly_register.csv,id,id,,int64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,date,date,time,str,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,region,region,geography,str,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,state_name,state_name,geography,str,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,state_code,state_code,geography,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,level,level,,str,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_demand,peak_demand,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_met,peak_met,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_not_met,peak_not_met,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,year,year,time,int64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,month,month,time,int64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,year_month,year_month,time,str,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_not_met_negative_flag,peak_not_met_negative_flag,demand_supply,bool,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_supply_exceeds_demand_flag,peak_supply_exceeds_demand_flag,demand_supply,bool,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,energy_balance_difference,energy_balance_difference,,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,peak_balance_difference,peak_balance_difference,demand_supply,float64,0,0.0,1
+india/demand_supply/india_supply_anomaly_register.csv,investigation_status,investigation_status,,str,0,0.0,1
+india/demand_supply/monthly_region_demand_supply.csv,date,date,time,str,0,0.0,166
+india/demand_supply/monthly_region_demand_supply.csv,year,year,time,int64,0,0.0,14
+india/demand_supply/monthly_region_demand_supply.csv,month,month,time,int64,0,0.0,12
+india/demand_supply/monthly_region_demand_supply.csv,region,region,geography,str,166,8.25,5
+india/demand_supply/monthly_region_demand_supply.csv,level,level,,str,0,0.0,4
+india/demand_supply/monthly_region_demand_supply.csv,energy_requirement,energy_requirement,demand_supply,float64,4,0.199,1703
+india/demand_supply/monthly_region_demand_supply.csv,energy_supplied,energy_supplied,demand_supply,float64,4,0.199,1675
+india/demand_supply/monthly_region_demand_supply.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,4,0.199,484
+india/demand_supply/monthly_region_demand_supply.csv,peak_demand,peak_demand,demand_supply,float64,27,1.342,1906
+india/demand_supply/monthly_region_demand_supply.csv,peak_met,peak_met,demand_supply,float64,27,1.342,1899
+india/demand_supply/monthly_region_demand_supply.csv,peak_not_met,peak_not_met,demand_supply,float64,27,1.342,809
+india/demand_supply/monthly_region_demand_supply.csv,energy_shortage_pct_calculated,energy_shortage_pct_calculated,demand_supply | units,float64,4,0.199,1593
+india/demand_supply/monthly_region_demand_supply.csv,peak_shortage_pct_calculated,peak_shortage_pct_calculated,demand_supply | units,float64,27,1.342,1643
+india/demand_supply/monthly_reporting_level_summary.csv,date,date,time,str,0,0.0,166
+india/demand_supply/monthly_reporting_level_summary.csv,year,year,time,int64,0,0.0,14
+india/demand_supply/monthly_reporting_level_summary.csv,month,month,time,int64,0,0.0,12
+india/demand_supply/monthly_reporting_level_summary.csv,level,level,,str,0,0.0,4
+india/demand_supply/monthly_reporting_level_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,545
+india/demand_supply/monthly_reporting_level_summary.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,544
+india/demand_supply/monthly_reporting_level_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,352
+india/demand_supply/monthly_reporting_level_summary.csv,peak_demand,peak_demand,demand_supply,float64,8,1.205,623
+india/demand_supply/monthly_reporting_level_summary.csv,peak_met,peak_met,demand_supply,float64,8,1.205,623
+india/demand_supply/monthly_reporting_level_summary.csv,peak_not_met,peak_not_met,demand_supply,float64,8,1.205,448
+india/demand_supply/monthly_reporting_level_summary.csv,energy_shortage_pct_calculated,energy_shortage_pct_calculated,demand_supply | units,float64,0,0.0,517
+india/demand_supply/monthly_reporting_level_summary.csv,peak_shortage_pct_calculated,peak_shortage_pct_calculated,demand_supply | units,float64,8,1.205,535
+india/demand_supply/monthly_state_demand_supply.csv,date,date,time,str,0,0.0,166
+india/demand_supply/monthly_state_demand_supply.csv,year,year,time,int64,0,0.0,14
+india/demand_supply/monthly_state_demand_supply.csv,month,month,time,int64,0,0.0,12
+india/demand_supply/monthly_state_demand_supply.csv,region,region,geography,str,166,2.379,5
+india/demand_supply/monthly_state_demand_supply.csv,state_name,state_name,geography,str,0,0.0,48
+india/demand_supply/monthly_state_demand_supply.csv,level,level,,str,0,0.0,4
+india/demand_supply/monthly_state_demand_supply.csv,energy_requirement,energy_requirement,demand_supply,float64,4,0.057,4408
+india/demand_supply/monthly_state_demand_supply.csv,energy_supplied,energy_supplied,demand_supply,float64,4,0.057,4430
+india/demand_supply/monthly_state_demand_supply.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,4,0.057,594
+india/demand_supply/monthly_state_demand_supply.csv,peak_demand,peak_demand,demand_supply,float64,91,1.304,4827
+india/demand_supply/monthly_state_demand_supply.csv,peak_met,peak_met,demand_supply,float64,91,1.304,4870
+india/demand_supply/monthly_state_demand_supply.csv,peak_not_met,peak_not_met,demand_supply,float64,91,1.304,849
+india/demand_supply/monthly_state_demand_supply.csv,energy_shortage_pct_calculated,energy_shortage_pct_calculated,demand_supply | units,float64,4,0.057,3677
+india/demand_supply/monthly_state_demand_supply.csv,peak_shortage_pct_calculated,peak_shortage_pct_calculated,demand_supply | units,float64,91,1.304,3239
+india/forecast_analytics/india_supply_12_month_forecast.csv,date,date,time,str,0,0.0,12
+india/forecast_analytics/india_supply_12_month_forecast.csv,forecast_energy_requirement,forecast_energy_requirement,demand_supply | forecast,float64,0,0.0,12
+india/forecast_analytics/india_supply_12_month_forecast.csv,model,model,,str,0,0.0,1
+india/forecast_analytics/india_supply_forecast_model_comparison.csv,model,model,,str,0,0.0,3
+india/forecast_analytics/india_supply_forecast_model_comparison.csv,mae,mae,,float64,0,0.0,3
+india/forecast_analytics/india_supply_forecast_model_comparison.csv,rmse,rmse,,float64,0,0.0,3
+india/forecast_analytics/india_supply_forecast_model_comparison.csv,mape_pct,mape_pct,units,float64,0,0.0,3
+india/forecast_analytics/india_supply_forecast_validation.csv,date,date,time,str,0,0.0,24
+india/forecast_analytics/india_supply_forecast_validation.csv,actual_requirement,actual_requirement,demand_supply | forecast,float64,0,0.0,24
+india/forecast_analytics/india_supply_forecast_validation.csv,naive_forecast,naive_forecast,forecast,float64,0,0.0,1
+india/forecast_analytics/india_supply_forecast_validation.csv,seasonal_naive_forecast,seasonal_naive_forecast,forecast,float64,0,0.0,12
+india/forecast_analytics/india_supply_forecast_validation.csv,random_forest_forecast,random_forest_forecast,forecast,float64,0,0.0,23
+india/fuel_summary.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/fuel_summary.csv,station_records,station_records,,int64,0,0.0,5
+india/fuel_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,5
+india/fuel_summary.csv,program_generation,program_generation,generation,float64,0,0.0,5
+india/fuel_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,5
+india/generation_analytics/india_national_fuel_generation_summary.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/generation_analytics/india_national_fuel_generation_summary.csv,station_records,station_records,,int64,0,0.0,5
+india/generation_analytics/india_national_fuel_generation_summary.csv,installed_capacity_total,installed_capacity_total,geography | generation,float64,0,0.0,5
+india/generation_analytics/india_national_fuel_generation_summary.csv,program_generation_total,program_generation_total,generation,float64,0,0.0,5
+india/generation_analytics/india_national_fuel_generation_summary.csv,actual_generation_total,actual_generation_total,generation | forecast,float64,0,0.0,5
+india/generation_analytics/india_state_fuel_generation_summary.csv,reporting_month,reporting_month,time,str,0,0.0,1
+india/generation_analytics/india_state_fuel_generation_summary.csv,state,state,geography,str,0,0.0,31
+india/generation_analytics/india_state_fuel_generation_summary.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/generation_analytics/india_state_fuel_generation_summary.csv,station_records,station_records,,int64,0,0.0,20
+india/generation_analytics/india_state_fuel_generation_summary.csv,installed_capacity_total,installed_capacity_total,geography | generation,float64,0,0.0,69
+india/generation_analytics/india_state_fuel_generation_summary.csv,program_generation_total,program_generation_total,generation,float64,0,0.0,63
+india/generation_analytics/india_state_fuel_generation_summary.csv,actual_generation_total,actual_generation_total,generation | forecast,float64,0,0.0,63
+india/generation_analytics/india_state_generation_ranking.csv,reporting_month,reporting_month,time,str,0,0.0,1
+india/generation_analytics/india_state_generation_ranking.csv,state,state,geography,str,0,0.0,31
+india/generation_analytics/india_state_generation_ranking.csv,station_records,station_records,,int64,0,0.0,18
+india/generation_analytics/india_state_generation_ranking.csv,installed_capacity_total,installed_capacity_total,geography | generation,float64,0,0.0,31
+india/generation_analytics/india_state_generation_ranking.csv,program_generation_total,program_generation_total,generation,float64,0,0.0,30
+india/generation_analytics/india_state_generation_ranking.csv,actual_generation_total,actual_generation_total,generation | forecast,float64,0,0.0,31
+india/generation_analytics/india_state_generation_ranking.csv,generation_variance,generation_variance,generation,float64,0,0.0,31
+india/generation_analytics/india_state_generation_ranking.csv,generation_rank,generation_rank,generation,int64,0,0.0,31
+india/generation_analytics/india_state_generation_summary.csv,reporting_month,reporting_month,time,str,0,0.0,1
+india/generation_analytics/india_state_generation_summary.csv,state,state,geography,str,0,0.0,31
+india/generation_analytics/india_state_generation_summary.csv,station_records,station_records,,int64,0,0.0,18
+india/generation_analytics/india_state_generation_summary.csv,installed_capacity_total,installed_capacity_total,geography | generation,float64,0,0.0,31
+india/generation_analytics/india_state_generation_summary.csv,program_generation_total,program_generation_total,generation,float64,0,0.0,30
+india/generation_analytics/india_state_generation_summary.csv,actual_generation_total,actual_generation_total,generation | forecast,float64,0,0.0,31
+india/generation_analytics/india_state_generation_summary.csv,generation_variance,generation_variance,generation,float64,0,0.0,31
+india/generation_demand_integration/india_metric_compatibility_audit.csv,generation_metric,generation_metric,generation,str,0,0.0,2
+india/generation_demand_integration/india_metric_compatibility_audit.csv,supply_metric,supply_metric,,str,0,0.0,3
+india/generation_demand_integration/india_metric_compatibility_audit.csv,comparison_purpose,comparison_purpose,geography,str,0,0.0,3
+india/generation_demand_integration/india_metric_compatibility_audit.csv,unit_verified,unit_verified,units,bool,0,0.0,1
+india/generation_demand_integration/india_metric_compatibility_audit.csv,time_basis_compatible,time_basis_compatible,time,bool,0,0.0,1
+india/generation_demand_integration/india_metric_compatibility_audit.csv,numeric_integration_allowed,numeric_integration_allowed,,bool,0,0.0,1
+india/generation_demand_integration/india_metric_compatibility_audit.csv,reason,reason,,str,0,0.0,3
+india/generation_demand_integration/india_month_coverage_comparison.csv,month,month,time,str,0,0.0,166
+india/generation_demand_integration/india_month_coverage_comparison.csv,generation_available,generation_available,generation,bool,0,0.0,2
+india/generation_demand_integration/india_month_coverage_comparison.csv,supply_available,supply_available,,bool,0,0.0,1
+india/generation_demand_integration/india_month_coverage_comparison.csv,both_available,both_available,,bool,0,0.0,2
+india/generation_demand_integration/india_source_coverage_comparison.csv,dataset,dataset,,str,0,0.0,2
+india/generation_demand_integration/india_source_coverage_comparison.csv,records,records,,int64,0,0.0,2
+india/generation_demand_integration/india_source_coverage_comparison.csv,start_month,start_month,time,str,0,0.0,2
+india/generation_demand_integration/india_source_coverage_comparison.csv,end_month,end_month,time,str,0,0.0,2
+india/generation_demand_integration/india_source_coverage_comparison.csv,unique_months,unique_months,time,int64,0,0.0,2
+india/generation_demand_integration/india_state_coverage_comparison.csv,state,state,geography,str,0,0.0,38
+india/generation_demand_integration/india_state_coverage_comparison.csv,in_generation_dataset,in_generation_dataset,generation,bool,0,0.0,2
+india/generation_demand_integration/india_state_coverage_comparison.csv,in_supply_dataset,in_supply_dataset,,bool,0,0.0,2
+india/generation_demand_integration/india_state_coverage_comparison.csv,in_both_datasets,in_both_datasets,,bool,0,0.0,2
+india/generation_forecasting/india_generation_actual_vs_forecast.csv,year,year,time,int64,0,0.0,2
+india/generation_forecasting/india_generation_actual_vs_forecast.csv,type,type,,str,0,0.0,2
+india/generation_forecasting/india_generation_actual_vs_forecast.csv,total_generation_twh,total_generation_twh,generation | units,float64,0,0.0,2
+india/generation_forecasting/india_generation_actual_vs_forecast.csv,renewable_generation_twh,renewable_generation_twh,generation | units,float64,0,0.0,2
+india/generation_forecasting/india_generation_actual_vs_forecast.csv,renewable_share_pct,renewable_share_pct,units,float64,0,0.0,2
+india/generation_forecasting/india_generation_baseline_forecast.csv,year,year,time,int64,0,0.0,5
+india/generation_forecasting/india_generation_baseline_forecast.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_baseline_forecast.csv,selected_model,selected_model,,str,0,0.0,4
+india/generation_forecasting/india_generation_baseline_forecast.csv,forecast_generation_twh,forecast_generation_twh,generation | forecast | units,float64,0,0.0,36
+india/generation_forecasting/india_generation_baseline_forecast.csv,validation_wape_pct,validation_wape_pct,units,float64,0,0.0,8
+india/generation_forecasting/india_generation_baseline_forecast.csv,validation_rmse_twh,validation_rmse_twh,units,float64,0,0.0,8
+india/generation_forecasting/india_generation_baseline_forecast.csv,validation_origins,validation_origins,,int64,0,0.0,1
+india/generation_forecasting/india_generation_baseline_forecast.csv,forecast_confidence,forecast_confidence,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_baseline_forecast.csv,heuristic_lower_twh,heuristic_lower_twh,units,float64,0,0.0,35
+india/generation_forecasting/india_generation_baseline_forecast.csv,heuristic_upper_twh,heuristic_upper_twh,units,float64,0,0.0,40
+india/generation_forecasting/india_generation_baseline_forecast.csv,uncertainty_method,uncertainty_method,,str,0,0.0,1
+india/generation_forecasting/india_generation_model_evaluation.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_model_evaluation.csv,model,model,,str,0,0.0,6
+india/generation_forecasting/india_generation_model_evaluation.csv,origin_year,origin_year,time,int64,0,0.0,26
+india/generation_forecasting/india_generation_model_evaluation.csv,year,year,time,int64,0,0.0,26
+india/generation_forecasting/india_generation_model_evaluation.csv,forecast_horizon,forecast_horizon,forecast,int64,0,0.0,5
+india/generation_forecasting/india_generation_model_evaluation.csv,actual_generation_twh,actual_generation_twh,generation | forecast | units,float64,0,0.0,205
+india/generation_forecasting/india_generation_model_evaluation.csv,predicted_generation_twh,predicted_generation_twh,generation | forecast | units,float64,0,0.0,4243
+india/generation_forecasting/india_generation_model_evaluation.csv,absolute_error_twh,absolute_error_twh,units,float64,0,0.0,5716
+india/generation_forecasting/india_generation_model_evaluation.csv,signed_error_twh,signed_error_twh,units,float64,0,0.0,5722
+india/generation_forecasting/india_generation_model_performance.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_model_performance.csv,model,model,,str,0,0.0,6
+india/generation_forecasting/india_generation_model_performance.csv,mae_twh,mae_twh,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_model_performance.csv,rmse_twh,rmse_twh,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_model_performance.csv,wape_pct,wape_pct,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_model_performance.csv,validation_observations,validation_observations,,int64,0,0.0,1
+india/generation_forecasting/india_generation_model_performance.csv,validation_origins,validation_origins,,int64,0,0.0,1
+india/generation_forecasting/india_generation_model_performance.csv,mean_forecast_horizon,mean_forecast_horizon,forecast,float64,0,0.0,1
+india/generation_forecasting/india_generation_model_performance.csv,selected_model,selected_model,,bool,0,0.0,2
+india/generation_forecasting/india_generation_rolling_model_performance.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_rolling_model_performance.csv,model,model,,str,0,0.0,6
+india/generation_forecasting/india_generation_rolling_model_performance.csv,mae_twh,mae_twh,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_rolling_model_performance.csv,rmse_twh,rmse_twh,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_rolling_model_performance.csv,wape_pct,wape_pct,units,float64,0,0.0,48
+india/generation_forecasting/india_generation_rolling_model_performance.csv,validation_observations,validation_observations,,int64,0,0.0,1
+india/generation_forecasting/india_generation_rolling_model_performance.csv,validation_origins,validation_origins,,int64,0,0.0,1
+india/generation_forecasting/india_generation_rolling_model_performance.csv,mean_forecast_horizon,mean_forecast_horizon,forecast,float64,0,0.0,1
+india/generation_forecasting/india_generation_rolling_model_performance.csv,selected_model,selected_model,,bool,0,0.0,2
+india/generation_forecasting/india_generation_rolling_validation.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_rolling_validation.csv,model,model,,str,0,0.0,6
+india/generation_forecasting/india_generation_rolling_validation.csv,origin_year,origin_year,time,int64,0,0.0,26
+india/generation_forecasting/india_generation_rolling_validation.csv,year,year,time,int64,0,0.0,26
+india/generation_forecasting/india_generation_rolling_validation.csv,forecast_horizon,forecast_horizon,forecast,int64,0,0.0,5
+india/generation_forecasting/india_generation_rolling_validation.csv,actual_generation_twh,actual_generation_twh,generation | forecast | units,float64,0,0.0,205
+india/generation_forecasting/india_generation_rolling_validation.csv,predicted_generation_twh,predicted_generation_twh,generation | forecast | units,float64,0,0.0,4243
+india/generation_forecasting/india_generation_rolling_validation.csv,absolute_error_twh,absolute_error_twh,units,float64,0,0.0,5716
+india/generation_forecasting/india_generation_rolling_validation.csv,signed_error_twh,signed_error_twh,units,float64,0,0.0,5722
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,scenario,scenario,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,year,year,time,int64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,baseline_generation_twh,baseline_generation_twh,generation | units,float64,0,0.0,36
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,scenario_generation_twh,scenario_generation_twh,generation | forecast | units,float64,0,0.0,106
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,heuristic_lower_twh,heuristic_lower_twh,units,float64,0,0.0,93
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,heuristic_upper_twh,heuristic_upper_twh,units,float64,0,0.0,110
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,annual_adjustment_pct,annual_adjustment_pct,units,float64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_fuel_detail.csv,forecast_confidence,forecast_confidence,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,scenario,scenario,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,year,year,time,int64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,baseline_generation_twh,baseline_generation_twh,generation | units,float64,0,0.0,36
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,scenario_generation_twh,scenario_generation_twh,generation | forecast | units,float64,0,0.0,106
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,heuristic_lower_twh,heuristic_lower_twh,units,float64,0,0.0,93
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,heuristic_upper_twh,heuristic_upper_twh,units,float64,0,0.0,110
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,annual_adjustment_pct,annual_adjustment_pct,units,float64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,forecast_confidence,forecast_confidence,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,fuel_group,fuel_group,fuel_or_source,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,scenario_total_twh,scenario_total_twh,forecast | units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_fuel_shares.csv,generation_share_pct,generation_share_pct,generation | units,float64,0,0.0,120
+india/generation_forecasting/india_generation_scenario_summary.csv,scenario,scenario,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_scenario_summary.csv,year,year,time,int64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_summary.csv,total_generation_twh,total_generation_twh,generation | units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_summary.csv,renewables_generation_twh,renewables_generation_twh,generation | units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_summary.csv,renewables_share_pct,renewables_share_pct,units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_summary.csv,fossil_generation_twh,fossil_generation_twh,generation | units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_summary.csv,fossil_share_pct,fossil_share_pct,units,float64,0,0.0,15
+india/generation_forecasting/india_generation_scenario_summary.csv,nuclear_generation_twh,nuclear_generation_twh,generation | units,float64,0,0.0,5
+india/generation_forecasting/india_generation_scenario_summary.csv,nuclear_share_pct,nuclear_share_pct,units,float64,0,0.0,15
+india/generation_forecasting/india_generation_selected_models.csv,electricity_source,electricity_source,geography | fuel_or_source,str,0,0.0,8
+india/generation_forecasting/india_generation_selected_models.csv,selected_model,selected_model,,str,0,0.0,4
+india/generation_forecasting/india_generation_selected_models.csv,validation_wape_pct,validation_wape_pct,units,float64,0,0.0,8
+india/generation_forecasting/india_generation_selected_models.csv,validation_mae_twh,validation_mae_twh,units,float64,0,0.0,8
+india/generation_forecasting/india_generation_selected_models.csv,validation_rmse_twh,validation_rmse_twh,units,float64,0,0.0,8
+india/generation_forecasting/india_generation_selected_models.csv,validation_origins,validation_origins,,int64,0,0.0,1
+india/generation_forecasting/india_generation_selected_models.csv,confidence,confidence,forecast,str,0,0.0,3
+india/generation_forecasting/india_generation_selected_models.csv,validation_method,validation_method,,str,0,0.0,1
+india/generation_forecasting/india_historical_generation_summary.csv,year,year,time,int64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Bioenergy,bioenergy,,float64,0,0.0,36
+india/generation_forecasting/india_historical_generation_summary.csv,Coal,coal,,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Gas,gas,,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Hydro,hydro,,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Nuclear,nuclear,,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Other fossil,other_fossil,,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,Solar,solar,,float64,0,0.0,27
+india/generation_forecasting/india_historical_generation_summary.csv,Wind,wind,,float64,0,0.0,36
+india/generation_forecasting/india_historical_generation_summary.csv,total_generation_twh,total_generation_twh,generation | units,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,bioenergy_share_pct,bioenergy_share_pct,units,float64,0,0.0,37
+india/generation_forecasting/india_historical_generation_summary.csv,hydro_share_pct,hydro_share_pct,units,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,solar_share_pct,solar_share_pct,units,float64,0,0.0,32
+india/generation_forecasting/india_historical_generation_summary.csv,wind_share_pct,wind_share_pct,units,float64,0,0.0,37
+india/generation_forecasting/india_historical_generation_summary.csv,coal_share_pct,coal_share_pct,units,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,gas_share_pct,gas_share_pct,units,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,other_fossil_share_pct,other_fossil_share_pct,units,float64,0,0.0,41
+india/generation_forecasting/india_historical_generation_summary.csv,nuclear_share_pct,nuclear_share_pct,units,float64,0,0.0,41
+india/india_generation_cleaned.csv,region_name,region_name,geography,str,0,0.0,5
+india/india_generation_cleaned.csv,reporting_month,reporting_month,time,str,0,0.0,1
+india/india_generation_cleaned.csv,region,region,geography,str,0,0.0,5
+india/india_generation_cleaned.csv,state,state,geography,str,0,0.0,31
+india/india_generation_cleaned.csv,sector,sector,,str,0,0.0,3
+india/india_generation_cleaned.csv,category,category,fuel_or_source,str,0,0.0,3
+india/india_generation_cleaned.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/india_generation_cleaned.csv,utility,utility,,str,0,0.0,162
+india/india_generation_cleaned.csv,station,station,,str,0,0.0,457
+india/india_generation_cleaned.csv,installed_capacity,installed_capacity,geography | generation,float64,1,0.218,218
+india/india_generation_cleaned.csv,program_generation,program_generation,generation,float64,13,2.838,239
+india/india_generation_cleaned.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,373
+india/india_generation_cleaned.csv,generation_variance,generation_variance,generation,float64,13,2.838,392
+india/india_generation_cleaned.csv,generation_achievement_pct,generation_achievement_pct,generation | units,float64,74,16.157,357
+india/india_generation_cleaned.parquet,region_name,region_name,geography,string,0,0.0,5
+india/india_generation_cleaned.parquet,reporting_month,reporting_month,time,datetime64[us],0,0.0,1
+india/india_generation_cleaned.parquet,region,region,geography,string,0,0.0,5
+india/india_generation_cleaned.parquet,state,state,geography,string,0,0.0,31
+india/india_generation_cleaned.parquet,sector,sector,,string,0,0.0,3
+india/india_generation_cleaned.parquet,category,category,fuel_or_source,string,0,0.0,3
+india/india_generation_cleaned.parquet,fuel,fuel,fuel_or_source,string,0,0.0,5
+india/india_generation_cleaned.parquet,utility,utility,,string,0,0.0,162
+india/india_generation_cleaned.parquet,station,station,,string,0,0.0,457
+india/india_generation_cleaned.parquet,installed_capacity,installed_capacity,geography | generation,float64,1,0.218,218
+india/india_generation_cleaned.parquet,program_generation,program_generation,generation,float64,13,2.838,239
+india/india_generation_cleaned.parquet,actual_generation,actual_generation,generation | forecast,float64,0,0.0,373
+india/india_generation_cleaned.parquet,generation_variance,generation_variance,generation,float64,13,2.838,392
+india/india_generation_cleaned.parquet,generation_achievement_pct,generation_achievement_pct,generation | units,float64,74,16.157,357
+india/insights/fuel_insights.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/insights/fuel_insights.csv,records,records,,int64,0,0.0,5
+india/insights/fuel_insights.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,5
+india/insights/fuel_insights.csv,planned_generation,planned_generation,generation,float64,0,0.0,5
+india/insights/fuel_insights.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,5
+india/insights/fuel_insights.csv,generation_share_pct,generation_share_pct,generation | units,float64,0,0.0,5
+india/insights/fuel_insights.csv,achievement_pct,achievement_pct,units,float64,0,0.0,5
+india/insights/region_insights.csv,region_name,region_name,geography,str,0,0.0,5
+india/insights/region_insights.csv,station_records,station_records,,int64,0,0.0,5
+india/insights/region_insights.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,5
+india/insights/region_insights.csv,planned_generation,planned_generation,generation,float64,0,0.0,5
+india/insights/region_insights.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,5
+india/insights/region_insights.csv,achievement_pct,achievement_pct,units,float64,0,0.0,5
+india/insights/state_insights.csv,state,state,geography,str,0,0.0,31
+india/insights/state_insights.csv,station_records,station_records,,int64,0,0.0,18
+india/insights/state_insights.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,31
+india/insights/state_insights.csv,planned_generation,planned_generation,generation,float64,0,0.0,30
+india/insights/state_insights.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,31
+india/insights/state_insights.csv,achievement_pct,achievement_pct,units,float64,1,3.226,30
+india/integration/india_month_coverage_comparison.csv,month,month,time,str,0,0.0,166
+india/integration/india_month_coverage_comparison.csv,present_in_generation,present_in_generation,generation,bool,0,0.0,2
+india/integration/india_month_coverage_comparison.csv,present_in_supply,present_in_supply,,bool,0,0.0,1
+india/integration/india_month_coverage_comparison.csv,present_in_both,present_in_both,,bool,0,0.0,2
+india/integration/india_state_coverage_comparison.csv,state,state,geography,str,0,0.0,38
+india/integration/india_state_coverage_comparison.csv,present_in_generation,present_in_generation,generation,bool,0,0.0,2
+india/integration/india_state_coverage_comparison.csv,present_in_supply,present_in_supply,,bool,0,0.0,2
+india/integration/india_state_coverage_comparison.csv,present_in_both,present_in_both,,bool,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,metric_id,metric_id,,str,0,0.0,9
+india/metric_contracts/india_metric_contract_registry.csv,definition,definition,,str,0,0.0,9
+india/metric_contracts/india_metric_contract_registry.csv,source_dataset,source_dataset,fuel_or_source,str,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,source_file,source_file,fuel_or_source,str,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,source_column,source_column,fuel_or_source,str,0,0.0,9
+india/metric_contracts/india_metric_contract_registry.csv,unit,unit,units,str,0,0.0,1
+india/metric_contracts/india_metric_contract_registry.csv,unit_status,unit_status,units,str,0,0.0,1
+india/metric_contracts/india_metric_contract_registry.csv,frequency,frequency,,str,0,0.0,3
+india/metric_contracts/india_metric_contract_registry.csv,time_coverage,time_coverage,time,str,0,0.0,3
+india/metric_contracts/india_metric_contract_registry.csv,geographic_level,geographic_level,,str,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,dimensions,dimensions,,str,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,data_type,data_type,,str,0,0.0,3
+india/metric_contracts/india_metric_contract_registry.csv,aggregation_semantics,aggregation_semantics,,str,0,0.0,8
+india/metric_contracts/india_metric_contract_registry.csv,quality_status,quality_status,,str,0,0.0,2
+india/metric_contracts/india_metric_contract_registry.csv,numeric_integration_status,numeric_integration_status,,str,0,0.0,1
+india/metric_contracts/india_metric_contract_registry.csv,limitations,limitations,,str,0,0.0,9
+india/metric_contracts/india_metric_integration_restrictions.csv,metric_a,metric_a,,str,0,0.0,2
+india/metric_contracts/india_metric_integration_restrictions.csv,metric_b,metric_b,,str,0,0.0,3
+india/metric_contracts/india_metric_integration_restrictions.csv,purpose,purpose,,str,0,0.0,3
+india/metric_contracts/india_metric_integration_restrictions.csv,unit_verified,unit_verified,units,bool,0,0.0,1
+india/metric_contracts/india_metric_integration_restrictions.csv,time_basis_compatible,time_basis_compatible,time,bool,0,0.0,1
+india/metric_contracts/india_metric_integration_restrictions.csv,numeric_integration_allowed,numeric_integration_allowed,,bool,0,0.0,1
+india/metric_contracts/india_metric_integration_restrictions.csv,reason,reason,,str,0,0.0,3
+india/region_summary.csv,region_name,region_name,geography,str,0,0.0,5
+india/region_summary.csv,station_records,station_records,,int64,0,0.0,5
+india/region_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,5
+india/region_summary.csv,program_generation,program_generation,generation,float64,0,0.0,5
+india/region_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,5
+india/reliability_analytics/india_annual_reliability_summary.csv,year,year,time,int64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,months_reported,months_reported,time,int64,0,0.0,2
+india/reliability_analytics/india_annual_reliability_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,maximum_peak_demand,maximum_peak_demand,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,total_peak_not_met,total_peak_not_met,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,peak_unmet_total,peak_unmet_total,demand_supply,float64,0,0.0,14
+india/reliability_analytics/india_annual_reliability_summary.csv,reliability_class,reliability_class,risk_reliability,str,0,0.0,5
+india/reliability_analytics/india_annual_reliability_summary.csv,year_coverage,year_coverage,time,str,0,0.0,2
+india/reliability_analytics/india_monthly_reliability_trends.csv,date,date,time,str,0,0.0,166
+india/reliability_analytics/india_monthly_reliability_trends.csv,year,year,time,int64,0,0.0,14
+india/reliability_analytics/india_monthly_reliability_trends.csv,month,month,time,int64,0,0.0,12
+india/reliability_analytics/india_monthly_reliability_trends.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/reliability_analytics/india_monthly_reliability_trends.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/reliability_analytics/india_monthly_reliability_trends.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/reliability_analytics/india_monthly_reliability_trends.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/reliability_analytics/india_monthly_reliability_trends.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/reliability_analytics/india_monthly_reliability_trends.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/reliability_analytics/india_monthly_reliability_trends.csv,peak_unmet_pct,peak_unmet_pct,demand_supply | units,float64,2,1.205,160
+india/reliability_analytics/india_monthly_reliability_trends.csv,reliability_class,reliability_class,risk_reliability,str,0,0.0,5
+india/reliability_analytics/india_monthly_reliability_trends.csv,shortage_change_percentage_points,shortage_change_percentage_points,demand_supply | units,float64,1,0.602,165
+india/reliability_analytics/india_monthly_reliability_trends.csv,shortage_yoy_change_percentage_points,shortage_yoy_change_percentage_points,demand_supply | units,float64,12,7.229,154
+india/reliability_analytics/india_national_reliability_monthly.csv,id,id,,int64,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,date,date,time,str,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,region,region,geography,float64,166,100.0,0
+india/reliability_analytics/india_national_reliability_monthly.csv,state_name,state_name,geography,str,0,0.0,1
+india/reliability_analytics/india_national_reliability_monthly.csv,state_code,state_code,geography,float64,0,0.0,1
+india/reliability_analytics/india_national_reliability_monthly.csv,level,level,,str,0,0.0,1
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,41
+india/reliability_analytics/india_national_reliability_monthly.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/reliability_analytics/india_national_reliability_monthly.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/reliability_analytics/india_national_reliability_monthly.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/reliability_analytics/india_national_reliability_monthly.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,2,1.205,48
+india/reliability_analytics/india_national_reliability_monthly.csv,year,year,time,int64,0,0.0,14
+india/reliability_analytics/india_national_reliability_monthly.csv,month,month,time,int64,0,0.0,12
+india/reliability_analytics/india_national_reliability_monthly.csv,year_month,year_month,time,str,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,peak_unmet_pct,peak_unmet_pct,demand_supply | units,float64,2,1.205,160
+india/reliability_analytics/india_national_reliability_monthly.csv,energy_supply_coverage_pct,energy_supply_coverage_pct,units,float64,0,0.0,166
+india/reliability_analytics/india_national_reliability_monthly.csv,reliability_class,reliability_class,risk_reliability,str,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,region,region,geography,str,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,observations,observations,,int64,0,0.0,1
+india/reliability_analytics/india_regional_reliability_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,peak_demand,peak_demand,demand_supply,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,peak_not_met,peak_not_met,demand_supply,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,5
+india/reliability_analytics/india_regional_reliability_summary.csv,reliability_class,reliability_class,risk_reliability,str,0,0.0,3
+india/reliability_analytics/india_reliability_anomaly_register.csv,id,id,,int64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,date,date,time,str,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,region,region,geography,str,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,state_name,state_name,geography,str,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,state_code,state_code,geography,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,level,level,,str,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,peak_demand,peak_demand,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,peak_met,peak_met,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,peak_not_met,peak_not_met,demand_supply,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,year,year,time,int64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,month,month,time,int64,0,0.0,1
+india/reliability_analytics/india_reliability_anomaly_register.csv,year_month,year_month,time,str,0,0.0,1
+india/reliability_analytics/india_seasonal_reliability_summary.csv,season,season,,str,0,0.0,4
+india/reliability_analytics/india_seasonal_reliability_summary.csv,observations,observations,,int64,0,0.0,4
+india/reliability_analytics/india_seasonal_reliability_summary.csv,total_energy_requirement,total_energy_requirement,demand_supply,float64,0,0.0,4
+india/reliability_analytics/india_seasonal_reliability_summary.csv,total_energy_not_supplied,total_energy_not_supplied,demand_supply,float64,0,0.0,4
+india/reliability_analytics/india_seasonal_reliability_summary.csv,average_peak_demand,average_peak_demand,demand_supply,float64,0,0.0,4
+india/reliability_analytics/india_seasonal_reliability_summary.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,4
+india/reliability_analytics/india_state_reliability_summary.csv,state_name,state_name,geography,str,0,0.0,36
+india/reliability_analytics/india_state_reliability_summary.csv,observations,observations,,int64,0,0.0,4
+india/reliability_analytics/india_state_reliability_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,36
+india/reliability_analytics/india_state_reliability_summary.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,36
+india/reliability_analytics/india_state_reliability_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,35
+india/reliability_analytics/india_state_reliability_summary.csv,peak_demand,peak_demand,demand_supply,float64,0,0.0,36
+india/reliability_analytics/india_state_reliability_summary.csv,peak_not_met,peak_not_met,demand_supply,float64,0,0.0,35
+india/reliability_analytics/india_state_reliability_summary.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,36
+india/reliability_analytics/india_state_reliability_summary.csv,peak_unmet_pct,peak_unmet_pct,demand_supply | units,float64,0,0.0,35
+india/reliability_analytics/india_state_reliability_summary.csv,reliability_class,reliability_class,risk_reliability,str,0,0.0,5
+india/renewable_analytics/india_capacity_generation_summary.csv,generation_type,generation_type,fuel_or_source | generation,str,0,0.0,2
+india/renewable_analytics/india_capacity_generation_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,2
+india/renewable_analytics/india_capacity_generation_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,2
+india/renewable_analytics/india_fuel_generation_summary.csv,fuel,fuel,fuel_or_source,str,0,0.0,5
+india/renewable_analytics/india_fuel_generation_summary.csv,stations,stations,,int64,0,0.0,5
+india/renewable_analytics/india_fuel_generation_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,5
+india/renewable_analytics/india_fuel_generation_summary.csv,average_generation,average_generation,generation,float64,0,0.0,5
+india/renewable_analytics/india_fuel_generation_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,5
+india/renewable_analytics/india_fuel_generation_summary.csv,generation_share_pct,generation_share_pct,generation | units,float64,0,0.0,5
+india/renewable_analytics/india_regional_renewable_summary.csv,region,region,geography,str,0,0.0,5
+india/renewable_analytics/india_regional_renewable_summary.csv,renewable_generation,renewable_generation,generation,float64,0,0.0,5
+india/renewable_analytics/india_regional_renewable_summary.csv,station_records,station_records,,int64,0,0.0,5
+india/renewable_analytics/india_renewable_vs_nonrenewable.csv,generation_type,generation_type,fuel_or_source | generation,str,0,0.0,2
+india/renewable_analytics/india_renewable_vs_nonrenewable.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,2
+india/renewable_analytics/india_renewable_vs_nonrenewable.csv,station_records,station_records,,int64,0,0.0,2
+india/renewable_analytics/india_renewable_vs_nonrenewable.csv,generation_share_pct,generation_share_pct,generation | units,float64,0,0.0,2
+india/renewable_analytics/india_state_renewable_fuel_breakdown.csv,state,state,geography,str,0,0.0,24
+india/renewable_analytics/india_state_renewable_fuel_breakdown.csv,fuel,fuel,fuel_or_source,str,0,0.0,1
+india/renewable_analytics/india_state_renewable_fuel_breakdown.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,24
+india/renewable_analytics/india_state_renewable_summary.csv,state,state,geography,str,0,0.0,24
+india/renewable_analytics/india_state_renewable_summary.csv,renewable_generation,renewable_generation,generation,float64,0,0.0,24
+india/renewable_analytics/india_state_renewable_summary.csv,renewable_station_records,renewable_station_records,,int64,0,0.0,14
+india/renewable_analytics/india_state_renewable_summary.csv,renewable_capacity,renewable_capacity,geography | generation,float64,0,0.0,24
+india/risk_engine/india_annual_risk_summary.csv,year,year,time,int64,0,0.0,14
+india/risk_engine/india_annual_risk_summary.csv,months_reported,months_reported,time,int64,0,0.0,2
+india/risk_engine/india_annual_risk_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,14
+india/risk_engine/india_annual_risk_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,14
+india/risk_engine/india_annual_risk_summary.csv,average_monthly_peak_shortage_pct,average_monthly_peak_shortage_pct,time | demand_supply | units,float64,0,0.0,14
+india/risk_engine/india_annual_risk_summary.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,14
+india/risk_engine/india_annual_risk_summary.csv,risk_class,risk_class,risk_reliability,str,0,0.0,4
+india/risk_engine/india_annual_risk_summary.csv,coverage_status,coverage_status,,str,0,0.0,2
+india/risk_engine/india_monthly_risk_priority.csv,date,date,time,str,0,0.0,166
+india/risk_engine/india_monthly_risk_priority.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/risk_engine/india_monthly_risk_priority.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,2,1.205,160
+india/risk_engine/india_monthly_risk_priority.csv,risk_class,risk_class,risk_reliability,str,0,0.0,4
+india/risk_engine/india_monthly_risk_priority.csv,energy_shortage_change,energy_shortage_change,demand_supply,float64,1,0.602,165
+india/risk_engine/india_monthly_risk_priority.csv,energy_shortage_yoy_change,energy_shortage_yoy_change,demand_supply,float64,12,7.229,154
+india/risk_engine/india_monthly_risk_priority.csv,risk_note,risk_note,risk_reliability,str,0,0.0,3
+india/risk_engine/india_national_monthly_risk.csv,id,id,,int64,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,date,date,time,str,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,region,region,geography,float64,166,100.0,0
+india/risk_engine/india_national_monthly_risk.csv,state_name,state_name,geography,str,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,state_code,state_code,geography,float64,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,level,level,,str,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/risk_engine/india_national_monthly_risk.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,41
+india/risk_engine/india_national_monthly_risk.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/risk_engine/india_national_monthly_risk.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/risk_engine/india_national_monthly_risk.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/risk_engine/india_national_monthly_risk.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,2,1.205,48
+india/risk_engine/india_national_monthly_risk.csv,year,year,time,int64,0,0.0,14
+india/risk_engine/india_national_monthly_risk.csv,month,month,time,int64,0,0.0,12
+india/risk_engine/india_national_monthly_risk.csv,year_month,year_month,time,str,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,level_normalized,level_normalized,,str,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,state_normalized,state_normalized,geography,str,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,region_normalized,region_normalized,geography,float64,166,100.0,0
+india/risk_engine/india_national_monthly_risk.csv,negative_energy_shortage_flag,negative_energy_shortage_flag,demand_supply,bool,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,negative_peak_shortage_flag,negative_peak_shortage_flag,demand_supply,bool,0,0.0,1
+india/risk_engine/india_national_monthly_risk.csv,energy_balance_flag,energy_balance_flag,,bool,0,0.0,2
+india/risk_engine/india_national_monthly_risk.csv,peak_balance_flag,peak_balance_flag,demand_supply,bool,0,0.0,2
+india/risk_engine/india_national_monthly_risk.csv,valid_peak_shortage,valid_peak_shortage,demand_supply,float64,2,1.205,157
+india/risk_engine/india_national_monthly_risk.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/risk_engine/india_national_monthly_risk.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,2,1.205,160
+india/risk_engine/india_national_monthly_risk.csv,risk_class,risk_class,risk_reliability,str,0,0.0,4
+india/risk_engine/india_national_monthly_risk.csv,energy_shortage_change,energy_shortage_change,demand_supply,float64,1,0.602,165
+india/risk_engine/india_national_monthly_risk.csv,energy_shortage_yoy_change,energy_shortage_yoy_change,demand_supply,float64,12,7.229,154
+india/risk_engine/india_regional_risk_ranking.csv,region_normalized,region_normalized,geography,str,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,observations,observations,,int64,0,0.0,1
+india/risk_engine/india_regional_risk_ranking.csv,energy_observations,energy_observations,,int64,0,0.0,1
+india/risk_engine/india_regional_risk_ranking.csv,peak_observations,peak_observations,demand_supply,int64,0,0.0,1
+india/risk_engine/india_regional_risk_ranking.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,average_monthly_peak_shortage_pct,average_monthly_peak_shortage_pct,time | demand_supply | units,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,negative_peak_records_excluded,negative_peak_records_excluded,demand_supply,int64,0,0.0,1
+india/risk_engine/india_regional_risk_ranking.csv,energy_balance_flags,energy_balance_flags,,int64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,peak_balance_flags,peak_balance_flags,demand_supply,int64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,energy_risk_percentile,energy_risk_percentile,risk_reliability,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,peak_risk_percentile,peak_risk_percentile,demand_supply | risk_reliability,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,risk_score,risk_score,risk_reliability,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,risk_class,risk_class,risk_reliability,str,0,0.0,3
+india/risk_engine/india_regional_risk_ranking.csv,risk_priority,risk_priority,risk_reliability,float64,0,0.0,5
+india/risk_engine/india_regional_risk_ranking.csv,risk_interpretation,risk_interpretation,risk_reliability,str,0,0.0,4
+india/risk_engine/india_risk_data_quality_register.csv,id,id,,int64,0,0.0,778
+india/risk_engine/india_risk_data_quality_register.csv,date,date,time,str,0,0.0,92
+india/risk_engine/india_risk_data_quality_register.csv,region,region,geography,str,33,4.242,5
+india/risk_engine/india_risk_data_quality_register.csv,state_name,state_name,geography,str,0,0.0,40
+india/risk_engine/india_risk_data_quality_register.csv,state_code,state_code,geography,float64,131,16.838,33
+india/risk_engine/india_risk_data_quality_register.csv,level,level,,str,0,0.0,4
+india/risk_engine/india_risk_data_quality_register.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,707
+india/risk_engine/india_risk_data_quality_register.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,699
+india/risk_engine/india_risk_data_quality_register.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,178
+india/risk_engine/india_risk_data_quality_register.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,89
+india/risk_engine/india_risk_data_quality_register.csv,peak_demand,peak_demand,demand_supply,float64,9,1.157,726
+india/risk_engine/india_risk_data_quality_register.csv,peak_met,peak_met,demand_supply,float64,9,1.157,725
+india/risk_engine/india_risk_data_quality_register.csv,peak_not_met,peak_not_met,demand_supply,float64,9,1.157,240
+india/risk_engine/india_risk_data_quality_register.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,9,1.157,104
+india/risk_engine/india_risk_data_quality_register.csv,year,year,time,int64,0,0.0,12
+india/risk_engine/india_risk_data_quality_register.csv,month,month,time,int64,0,0.0,12
+india/risk_engine/india_risk_data_quality_register.csv,year_month,year_month,time,str,0,0.0,92
+india/risk_engine/india_risk_data_quality_register.csv,level_normalized,level_normalized,,str,0,0.0,4
+india/risk_engine/india_risk_data_quality_register.csv,state_normalized,state_normalized,geography,str,0,0.0,40
+india/risk_engine/india_risk_data_quality_register.csv,region_normalized,region_normalized,geography,str,33,4.242,5
+india/risk_engine/india_risk_data_quality_register.csv,negative_energy_shortage_flag,negative_energy_shortage_flag,demand_supply,bool,0,0.0,1
+india/risk_engine/india_risk_data_quality_register.csv,negative_peak_shortage_flag,negative_peak_shortage_flag,demand_supply,bool,0,0.0,2
+india/risk_engine/india_risk_data_quality_register.csv,energy_balance_flag,energy_balance_flag,,bool,0,0.0,2
+india/risk_engine/india_risk_data_quality_register.csv,peak_balance_flag,peak_balance_flag,demand_supply,bool,0,0.0,2
+india/risk_engine/india_risk_data_quality_register.csv,valid_peak_shortage,valid_peak_shortage,demand_supply,float64,10,1.285,239
+india/risk_engine/india_risk_data_quality_register.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,592
+india/risk_engine/india_risk_data_quality_register.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,10,1.285,512
+india/risk_engine/india_state_risk_ranking.csv,state_normalized,state_normalized,geography,str,0,0.0,36
+india/risk_engine/india_state_risk_ranking.csv,observations,observations,,int64,0,0.0,4
+india/risk_engine/india_state_risk_ranking.csv,energy_observations,energy_observations,,int64,0,0.0,4
+india/risk_engine/india_state_risk_ranking.csv,peak_observations,peak_observations,demand_supply,int64,0,0.0,5
+india/risk_engine/india_state_risk_ranking.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,36
+india/risk_engine/india_state_risk_ranking.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,35
+india/risk_engine/india_state_risk_ranking.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,36
+india/risk_engine/india_state_risk_ranking.csv,average_monthly_peak_shortage_pct,average_monthly_peak_shortage_pct,time | demand_supply | units,float64,0,0.0,35
+india/risk_engine/india_state_risk_ranking.csv,negative_peak_records_excluded,negative_peak_records_excluded,demand_supply,int64,0,0.0,2
+india/risk_engine/india_state_risk_ranking.csv,energy_balance_flags,energy_balance_flags,,int64,0,0.0,20
+india/risk_engine/india_state_risk_ranking.csv,peak_balance_flags,peak_balance_flags,demand_supply,int64,0,0.0,10
+india/risk_engine/india_state_risk_ranking.csv,energy_risk_percentile,energy_risk_percentile,risk_reliability,float64,0,0.0,36
+india/risk_engine/india_state_risk_ranking.csv,peak_risk_percentile,peak_risk_percentile,demand_supply | risk_reliability,float64,0,0.0,35
+india/risk_engine/india_state_risk_ranking.csv,risk_score,risk_score,risk_reliability,float64,0,0.0,33
+india/risk_engine/india_state_risk_ranking.csv,risk_class,risk_class,risk_reliability,str,0,0.0,4
+india/risk_engine/india_state_risk_ranking.csv,risk_priority,risk_priority,risk_reliability,float64,0,0.0,33
+india/risk_engine/india_state_risk_ranking.csv,risk_interpretation,risk_interpretation,risk_reliability,str,0,0.0,4
+india/seasonality_analytics/india_monthly_seasonality.csv,month,month,time,int64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,month_name,month_name,time,str,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,observations,observations,,int64,0,0.0,2
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_energy_requirement,avg_energy_requirement,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_energy_supplied,avg_energy_supplied,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_energy_not_supplied,avg_energy_not_supplied,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_energy_shortage_pct,avg_energy_shortage_pct,demand_supply | units,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_peak_demand,avg_peak_demand,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_peak_met,avg_peak_met,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_peak_not_met,avg_peak_not_met,demand_supply,float64,0,0.0,12
+india/seasonality_analytics/india_monthly_seasonality.csv,avg_peak_shortage_pct,avg_peak_shortage_pct,demand_supply | units,float64,0,0.0,12
+india/seasonality_analytics/india_seasonal_supply_summary.csv,season,season,,str,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,months_observed,months_observed,time,int64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_energy_requirement,avg_energy_requirement,demand_supply,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_energy_supplied,avg_energy_supplied,demand_supply,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_energy_not_supplied,avg_energy_not_supplied,demand_supply,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_energy_shortage_pct,avg_energy_shortage_pct,demand_supply | units,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_peak_demand,avg_peak_demand,demand_supply,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_peak_not_met,avg_peak_not_met,demand_supply,float64,0,0.0,4
+india/seasonality_analytics/india_seasonal_supply_summary.csv,avg_peak_shortage_pct,avg_peak_shortage_pct,demand_supply | units,float64,0,0.0,4
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,date,date,time,str,0,0.0,166
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,year,year,time,int64,0,0.0,14
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,month,month,time,int64,0,0.0,12
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,month_name,month_name,time,str,0,0.0,12
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,energy_shortage_pct,energy_shortage_pct,demand_supply | units,float64,0,0.0,166
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,peak_shortage_pct,peak_shortage_pct,demand_supply | units,float64,2,1.205,160
+india/seasonality_analytics/india_yearly_monthly_supply_patterns.csv,season,season,,str,0,0.0,4
+india/sector_summary.csv,sector,sector,,str,0,0.0,3
+india/sector_summary.csv,station_records,station_records,,int64,0,0.0,3
+india/sector_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,3
+india/sector_summary.csv,program_generation,program_generation,generation,float64,0,0.0,3
+india/sector_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,3
+india/state_summary.csv,state,state,geography,str,0,0.0,31
+india/state_summary.csv,station_records,station_records,,int64,0,0.0,18
+india/state_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,31
+india/state_summary.csv,program_generation,program_generation,generation,float64,0,0.0,30
+india/state_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,31
+india/station_summary.csv,station,station,,str,0,0.0,457
+india/station_summary.csv,station_records,station_records,,int64,0,0.0,2
+india/station_summary.csv,installed_capacity,installed_capacity,geography | generation,float64,0,0.0,217
+india/station_summary.csv,program_generation,program_generation,generation,float64,0,0.0,239
+india/station_summary.csv,actual_generation,actual_generation,generation | forecast,float64,0,0.0,372
+india/supply_analytics/india_annual_national_supply_summary.csv,year,year,time,int64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,months_reported,months_reported,time,int64,0,0.0,2
+india/supply_analytics/india_annual_national_supply_summary.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,energy_shortage_pct_calculated,energy_shortage_pct_calculated,demand_supply | units,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,maximum_monthly_peak_demand,maximum_monthly_peak_demand,time | demand_supply,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,maximum_monthly_peak_met,maximum_monthly_peak_met,time | demand_supply,float64,0,0.0,14
+india/supply_analytics/india_annual_national_supply_summary.csv,maximum_monthly_peak_not_met,maximum_monthly_peak_not_met,time | demand_supply,float64,0,0.0,14
+india/supply_analytics/india_monthly_national_supply_trends.csv,date,date,time,str,0,0.0,166
+india/supply_analytics/india_monthly_national_supply_trends.csv,year,year,time,int64,0,0.0,14
+india/supply_analytics/india_monthly_national_supply_trends.csv,month,month,time,int64,0,0.0,12
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_requirement,energy_requirement,demand_supply,float64,0,0.0,166
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_supplied,energy_supplied,demand_supply,float64,0,0.0,166
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_not_supplied,energy_not_supplied,demand_supply,float64,0,0.0,161
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_not_supplied_pct,energy_not_supplied_pct,demand_supply | units,float64,0,0.0,41
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_shortage_pct_calculated,energy_shortage_pct_calculated,demand_supply | units,float64,0,0.0,166
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_demand,peak_demand,demand_supply,float64,2,1.205,164
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_met,peak_met,demand_supply,float64,2,1.205,163
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_not_met,peak_not_met,demand_supply,float64,2,1.205,157
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_not_met_pct,peak_not_met_pct,demand_supply | units,float64,2,1.205,48
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_shortage_pct_calculated,peak_shortage_pct_calculated,demand_supply | units,float64,2,1.205,160
+india/supply_analytics/india_monthly_national_supply_trends.csv,energy_shortage_flag,energy_shortage_flag,demand_supply,bool,0,0.0,1
+india/supply_analytics/india_monthly_national_supply_trends.csv,peak_shortage_flag,peak_shortage_flag,demand_supply,bool,0,0.0,2

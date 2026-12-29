@@ -1,0 +1,48 @@
+{
+    "total_checks": 8,
+    "passed": 8,
+    "failed": 0,
+    "status": "PASS",
+    "checks": [
+        {
+            "check": "Catalog dataset count preserved",
+            "status": "PASS",
+            "details": "Catalog=121, Classified=121"
+        },
+        {
+            "check": "Dataset IDs unique",
+            "status": "PASS",
+            "details": "Unique IDs=121"
+        },
+        {
+            "check": "No missing classifications",
+            "status": "PASS",
+            "details": "Missing=0"
+        },
+        {
+            "check": "No missing dataset paths",
+            "status": "PASS",
+            "details": "Missing=0"
+        },
+        {
+            "check": "Catalog and classification IDs match",
+            "status": "PASS",
+            "details": "Missing=0, Extra=0"
+        },
+        {
+            "check": "Both metric contract datasets classified",
+            "status": "PASS",
+            "details": "Found=['india/metric_contracts/india_metric_contract_registry.csv', 'india/metric_contracts/india_metric_integration_restrictions.csv']"
+        },
+        {
+            "check": "Classification method documented",
+            "status": "PASS",
+            "details": "All records should identify the provisional classification method."
+        },
+        {
+            "check": "At least one classification category",
+            "status": "PASS",
+            "details": "Categories=8"
+        }
+    ]
+}

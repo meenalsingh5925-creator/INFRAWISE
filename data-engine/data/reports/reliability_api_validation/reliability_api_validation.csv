@@ -1,0 +1,13 @@
+test,status,details
+Reliability API overview,PASS,HTTP 200; registered=7; available=7
+Complete reliability catalog,PASS,HTTP 200; datasets=7
+Dataset access: annual_summary,PASS,HTTP 200; total_rows=14; returned=5
+Dataset access: monthly_trends,PASS,HTTP 200; total_rows=166; returned=5
+Dataset access: national_monthly,PASS,HTTP 200; total_rows=166; returned=5
+Dataset access: regional_summary,PASS,HTTP 200; total_rows=5; returned=5
+Dataset access: anomaly_register,PASS,HTTP 200; total_rows=1; returned=1
+Dataset access: seasonal_summary,PASS,HTTP 200; total_rows=4; returned=4
+Dataset access: state_summary,PASS,HTTP 200; total_rows=36; returned=5
+State reliability metadata,PASS,HTTP 200; rows=36; columns=10; validated_columns=10
+Pagination,PASS,HTTP 200; returned=3; offset=2
+Invalid dataset handling,PASS,HTTP 404; expected HTTP 404

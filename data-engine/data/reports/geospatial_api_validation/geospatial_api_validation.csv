@@ -1,0 +1,16 @@
+test,status,details
+Regional overview,PASS,HTTP 200; available=8/8
+Complete dataset catalog,PASS,HTTP 200; datasets=8
+India domain filter,PASS,HTTP 200; datasets=7
+Global domain filter,PASS,HTTP 200; datasets=1
+Dataset endpoint: india_region_summary,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: india_demand_summary,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: india_monthly_demand_supply,PASS,HTTP 200; rows=2012; returned=5
+Dataset endpoint: india_region_insights,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: india_reliability_summary,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: india_renewable_summary,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: india_risk_ranking,PASS,HTTP 200; rows=5; returned=5
+Dataset endpoint: global_regional_generation,PASS,HTTP 200; rows=390; returned=5
+Dataset metadata,PASS,HTTP 200; rows=5; columns=17; validated_columns=17
+Pagination,PASS,HTTP 200; returned=5; offset=10
+Invalid dataset handling,PASS,HTTP 404; response={'detail': 'Unknown regional dataset: invalid_regional_dataset'}
